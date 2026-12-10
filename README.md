@@ -23,17 +23,17 @@ Contact: Carly Scott, cabscott@unc.edu
 
 1. Published supplemental data, figure-derived records, and raw ITS2
    datasets are standardized into the longitudinal database.
-2. SymPortal DIV abundance tables are harmonized, linked to colony metadata,
+2. SymPortal DIV abundance tables are cleaned, linked to colony metadata,
    and converted into sequential Bray-Curtis and weighted UniFrac distances.
 3. Satellite sea-surface temperature, heat-stress, ocean-color, and
    precipitation data are summarized around each sampling location and date.
    Environmental variables are reduced to three principal components.
-4. Sequential genus observations are classified as no change, emergent
+4. Sequential genus observations are classified as no change, emergent genus-level
    co-dominance, or complete genus replacement.
 5. Bayesian hierarchical models estimate environmental effects and partition
    host-species variance among phylogenetic, trait-associated, and residual
    components. The main community-distance model uses DIV-level Bray-Curtis
-   distance, with weighted UniFrac as a sensitivity analysis.
+   distance and genus-level turnovers, with weighted UniFrac as a sensitivity analysis.
 6. Multistate Markov models estimate annual turnover and reversion
    probabilities and pairwise transition rates among dominant symbiont genera.
 
