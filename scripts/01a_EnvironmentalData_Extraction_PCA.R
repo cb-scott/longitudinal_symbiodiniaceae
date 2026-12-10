@@ -16,8 +16,8 @@ library(missForest)
 
 # Create the script-specific results directory before writing outputs.
 dir.create("results/01a_EnvironmentalData_Extraction_PCA", recursive = TRUE, showWarnings = FALSE)
-
 source("scripts/helpers.R")
+set_script_plot_device("results/01a_EnvironmentalData_Extraction_PCA")
 
 #####################################################
 # PREPARE SAMPLING LOCATIONS AND EXTRACTION WINDOWS #
@@ -25,10 +25,15 @@ source("scripts/helpers.R")
 # Combine database and DIV sampling dates, standardize coordinates, and define
 # the temporal window for each environmental query.
 
-all_datapoints = readxl::read_excel("data/Long_Symbiont_Manual.xlsx") %>%
+all_datapoints = readr::read_csv(
+  "raw_data/Long_Symbiont_Manual.csv",
+  na = "", guess_max = 100000, show_col_types = FALSE,
+  col_types = readr::cols(DATE = readr::col_datetime(), NOTES2 = readr::col_character())
+) %>%
   mutate(DATE = as.Date(DATE))
 
-load("data/ColonyDistances.Rdata")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata")
 
 bray_datapoints = all.colonydists %>%
   select(FROM_DATE, TO_DATE, LONGITUDE, LATITUDE) %>%
@@ -111,7 +116,7 @@ to_grab %>%
 search_radius = 1 #let's make a large radius
 n_nearest_cells = 3L
 
-dir.create("data/envdata", showWarnings = FALSE, recursive = TRUE)
+dir.create("intermediate_data/01a_EnvironmentalData_Extraction_PCA/envdata", showWarnings = FALSE, recursive = TRUE)
 
 safe_mean = function(x) if (all(is.na(x))) NA_real_ else mean(x, na.rm = TRUE)
 safe_min  = function(x) if (all(is.na(x))) NA_real_ else min(x, na.rm = TRUE)
@@ -197,11 +202,13 @@ make_id = function(i) {
 #if your final data has many NAs, it's worth reruning this script 2-3 times to see if they fill
 #the script includes a check to make sure you only rerun it for lon/lat/date combos that do not yet exist in the data
 #(this will make subsequent runs much faster)
-future::plan(future::multisession, workers = 11)
+refresh_environment <- Sys.getenv("REFRESH_ENV_DATA", unset = "1") != "0"
 
-furrr::future_map(seq_len(nrow(to_grab)), function(row) {
+if (refresh_environment) future::plan(future::multisession, workers = 11)
+
+if (refresh_environment) furrr::future_map(seq_len(nrow(to_grab)), function(row) {
   site_id = make_id(row)
-  outfile = paste0("data/envdata/sst_v2_", site_id, ".csv")
+  outfile = paste0("intermediate_data/01a_EnvironmentalData_Extraction_PCA/envdata/sst_v2_", site_id, ".csv")
   if (file.exists(outfile) && file.size(outfile) > 0) {
     old = tryCatch(readr::read_csv(outfile, show_col_types = FALSE),
                    error = function(e) NULL)
@@ -260,15 +267,15 @@ furrr::future_map(seq_len(nrow(to_grab)), function(row) {
   })
 }, .options = furrr::furrr_options(seed = TRUE))
 
-future::plan(future::sequential)
+if (refresh_environment) future::plan(future::sequential)
 
 #-------- Extract chlorophyll and light-attenuation data ------------
 
-future::plan(future::multisession, workers = 11)
+if (refresh_environment) future::plan(future::multisession, workers = 11)
 
-furrr::future_map(seq_len(nrow(to_grab)), function(row) {
+if (refresh_environment) furrr::future_map(seq_len(nrow(to_grab)), function(row) {
   site_id = make_id(row)
-  outfile = paste0("data/envdata/color_v2_", site_id, ".csv")
+  outfile = paste0("intermediate_data/01a_EnvironmentalData_Extraction_PCA/envdata/color_v2_", site_id, ".csv")
   if (file.exists(outfile) && file.size(outfile) > 0) {
     old = tryCatch(readr::read_csv(outfile, show_col_types = FALSE),
                    error = function(e) NULL)
@@ -322,15 +329,15 @@ furrr::future_map(seq_len(nrow(to_grab)), function(row) {
   })
 }, .options = furrr::furrr_options(seed = TRUE))
 
-future::plan(future::sequential)
+if (refresh_environment) future::plan(future::sequential)
 
 #-------- Extract monthly precipitation data ------------
 
-future::plan(future::multisession, workers = 11)
+if (refresh_environment) future::plan(future::multisession, workers = 11)
 
-furrr::future_map(seq_len(nrow(to_grab)), function(row) {
+if (refresh_environment) furrr::future_map(seq_len(nrow(to_grab)), function(row) {
   site_id = make_id(row)
-  outfile = paste0("data/envdata/precip_v2_", site_id, ".csv")
+  outfile = paste0("intermediate_data/01a_EnvironmentalData_Extraction_PCA/envdata/precip_v2_", site_id, ".csv")
   if (file.exists(outfile) && file.size(outfile) > 0) {
     old = tryCatch(readr::read_csv(outfile, show_col_types = FALSE),
                    error = function(e) NULL)
@@ -381,7 +388,7 @@ furrr::future_map(seq_len(nrow(to_grab)), function(row) {
   })
 }, .options = furrr::furrr_options(seed = TRUE))
 
-future::plan(future::sequential)
+if (refresh_environment) future::plan(future::sequential)
 
 #######################################
 # BUILD THE ENVIRONMENTAL PCA DATASET #
@@ -390,7 +397,7 @@ future::plan(future::sequential)
 # gaps, and derive the environmental PC scores used downstream.
 
 read_product = function(pattern) {
-  files = list.files("data/envdata", full.names = TRUE, pattern = pattern)
+  files = list.files("intermediate_data/01a_EnvironmentalData_Extraction_PCA/envdata", full.names = TRUE, pattern = pattern)
   if (!length(files)) stop("No files found for: ", pattern)
   purrr::map_dfr(files, readr::read_csv, show_col_types = FALSE) %>%
     mutate(date = as.Date(date)) %>%
@@ -488,7 +495,7 @@ env.data.final = bind_cols(
   select(!date) %>%
   distinct()
 
-save(env.data.final, file = "data/EnvData_PCs.Rdata")
+save(env.data.final, file = "intermediate_data/01a_EnvironmentalData_Extraction_PCA/EnvData_PCs.Rdata")
 
 # Optional loadings heatmap
 mat = env.pc$rotation[, 1:3]
@@ -771,7 +778,7 @@ site_coords <- all_datapoints %>%
   distinct(LONGITUDE, LATITUDE) %>%
   filter(!is.na(LONGITUDE), !is.na(LATITUDE))
 
-aims_region_path <- "data/World_AIMS_Reef-regions-main/finaldata/World_AIMS_Reef-regions_V1.shp"
+aims_region_path <- "raw_data/01a_EnvironmentalData_Extraction_PCA/World_AIMS_Reef-regions_V1.shp"
 if (file.exists(aims_region_path)) {
   if (!requireNamespace("sf", quietly = TRUE)) {
     stop("Package 'sf' is required for the region join. Install it with install.packages('sf').")
@@ -795,7 +802,7 @@ if (file.exists(aims_region_path)) {
 } else {
   message(aims_region_path, " not found -- site_region will be NA for all sites. ",
           "Clone https://github.com/eatlas/World_AIMS_Reef-regions and copy finaldata/* to ",
-          "data/World_AIMS_Reef-regions/ to enable this.")
+          "raw_data/01a_EnvironmentalData_Extraction_PCA/ to enable this.")
   site_coords$site_region <- NA_character_
 }
 

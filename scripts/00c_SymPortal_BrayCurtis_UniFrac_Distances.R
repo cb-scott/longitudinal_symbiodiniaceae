@@ -6,12 +6,13 @@
 
 #-------- Load required packages ------------
 library(tidyverse)
-library(readxl)
 library(phyloseq)
+
+dir.create("intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances", recursive = TRUE, showWarnings = FALSE)
 
 #-------- Load phylogeny ------------
 
-div.tree <- ape::read.tree("data/SymPortal_DIVs_tree.nwk")
+div.tree <- ape::read.tree("intermediate_data/00a_RawReads_SymPortal_Preprocessing/SymPortal_DIVs_tree.nwk")
 div.tree <- phangorn::midpoint(div.tree)
 
 stopifnot(
@@ -725,8 +726,12 @@ recalibrate_colony_distances <- function(df, alpha) {
 # Lee observations are represented in the longitudinal database; this block
 # reconstructs the corresponding DIV-level intervals.
 
-lee.divs <- read.table("data/symportal_profiles/Lee2026_DIVs_corr.txt", sep = "\t", header = T, check.names = FALSE)
-lee.meta <- read_xlsx("data/symportal_profiles/Lee_Symportal_Metadata.xlsx", skip=1)
+lee.divs <- read.table("intermediate_data/00a_RawReads_SymPortal_Preprocessing/Lee2026_DIVs_corr.txt", sep = "\t", header = T, check.names = FALSE)
+lee.meta <- readr::read_csv(
+  "raw_data/00b_00c_Study_Source_Data/Lee_Symportal_Metadata__table.csv",
+  na = "", guess_max = 100000, show_col_types = FALSE,
+  col_types = readr::cols(collection_date = readr::col_character(), collection_depth = readr::col_character())
+)
 head(lee.meta)
 relevant.meta = lee.meta %>% select(sample_name, colonyID, collection_date) %>%
   mutate(collection_date = as.Date(collection_date, format = "%Y%m%d"))
@@ -763,9 +768,13 @@ lee.colonydists <- calculate_colony_distances(
 lee.colonydists
 
 #-------- Terraneo et al., 2026 ------------
-terr.divs <- read.table("data/symportal_profiles/Terraneo_DIVs.txt", sep = "\t", header = T, check.names = FALSE)
-terr.meta <- read_xlsx("data/symportal_profiles/Terraneo_SymPortal_Metadata.xlsx", skip=1)
-terr.meta2 <- read_excel("data/Tarraneo_Meta.xlsx")
+terr.divs <- read.table("intermediate_data/00a_RawReads_SymPortal_Preprocessing/Terraneo_DIVs.txt", sep = "\t", header = T, check.names = FALSE)
+terr.meta <- readr::read_csv(
+  "raw_data/00b_00c_Study_Source_Data/Terraneo_SymPortal_Metadata__table.csv",
+  na = "", guess_max = 100000, show_col_types = FALSE,
+  col_types = readr::cols(collection_date = readr::col_character(), collection_depth = readr::col_character(), replicate = readr::col_character())
+)
+terr.meta2 <- readr::read_csv("raw_data/00b_00c_Study_Source_Data/Tarraneo_Meta.csv", na = "", guess_max = 100000, show_col_types = FALSE)
 terr.meta2 = terr.meta2[-1,]
 terr.meta2 = janitor::clean_names(terr.meta2)
 
@@ -802,8 +811,8 @@ terrcolonydists
 # block reconstructs the corresponding DIV-level intervals.
 
 
-buzz.divs <- read.csv("data/symportal_profiles/Buzzoni2026_DIVs.csv", check.names = FALSE)
-buzz.meta <- read.csv("data/symportal_profiles/Buzzoni2026_metadata.csv")
+buzz.divs <- read.csv("raw_data/00b_00c_Study_Source_Data/Buzzoni2026_DIVs.csv", check.names = FALSE)
+buzz.meta <- read.csv("raw_data/00b_00c_Study_Source_Data/Buzzoni2026_metadata.csv")
 
 # Only retain samples with both metadata and DIVs
 shared.samps <- intersect(buzz.divs$sample_name, buzz.meta$sample_name)
@@ -851,13 +860,14 @@ buzzcolonydists
 #some overlap with Buzzoni; keep only Favites, worried about double counting platygyra
 
 claar.divs <- read.table(
-  "data/symportal_profiles/Claar_DIVs.txt",
+  "intermediate_data/00a_RawReads_SymPortal_Preprocessing/Claar_DIVs.txt",
   sep = "\t", header = TRUE, check.names = FALSE
 )
 
-claar.meta <- read_xlsx(
-  "data/symportal_profiles/Claar_Symportal_BioPRJ_Meta.xlsx",
-  skip = 1
+claar.meta <- readr::read_csv(
+  "raw_data/00b_00c_Study_Source_Data/Claar_Symportal_BioPRJ_Meta__table.csv",
+  na = "", guess_max = 100000, show_col_types = FALSE,
+  col_types = readr::cols(collection_date = readr::col_character(), site = readr::col_character())
 )
 
 # Prepare metadata, excluding Platygyra
@@ -908,14 +918,14 @@ claarcolonydists
 #-------- Van Nynatten et al., 2025 ------------
 
 vn.divs <- read.table(
-  "data/symportal_profiles/van_nynatten_DIVs_corr.txt",
+  "intermediate_data/00a_RawReads_SymPortal_Preprocessing/van_nynatten_DIVs_corr.txt",
   sep = "\t", header = TRUE, check.names = FALSE
 )
 
-vn.seqid <- read.csv("data/van_nynatten_sample_metadata.csv")
-vn.sites <- read.csv("data/van_nynatten_survey_metadata.csv")
+vn.seqid <- read.csv("raw_data/00b_00c_Study_Source_Data/van_nynatten_sample_metadata.csv")
+vn.sites <- read.csv("raw_data/00b_00c_Study_Source_Data/van_nynatten_survey_metadata.csv")
 
-vn.exps <- read.csv("data/van_nynatten_expeditions.csv") %>%
+vn.exps <- read.csv("raw_data/00b_00c_Study_Source_Data/van_nynatten_expeditions.csv") %>%
   select(Expedition.code, Mean.date) %>%
   rename(
     expedition = Expedition.code,
@@ -982,10 +992,10 @@ vncolonydists
 #-------- Leinbach et al., 2023 ------------
 
 
-lbach.meta <- read.csv("data/Leinbach_profs.csv")
+lbach.meta <- read.csv("raw_data/00b_00c_Study_Source_Data/Leinbach_profs.csv")
 
 lbach.divs <- read.table(
-  "data/symportal_profiles/Leinbach_DIVs.txt",
+  "raw_data/00b_00c_Study_Source_Data/Leinbach_DIVs.txt",
   sep = "\t", header = TRUE, check.names = FALSE
 )
 
@@ -1041,10 +1051,7 @@ lbachcolonydists
 
 #-------- Howells et al. 2020 ------------
 
-how.divs <- read_xlsx(
-  "data/symportal_profiles/Howells_DIVs_Meta.xlsx",
-  skip = 1
-)
+how.divs <- readr::read_csv("raw_data/00b_00c_Study_Source_Data/Howells_DIVs_Meta__table.csv", na = "", guess_max = 100000, show_col_types = FALSE)
 
 # Prepare metadata
 
@@ -1118,9 +1125,7 @@ howcolonydists
 
 #-------- Jung et al. 2021 ------------
 
-jung.divs <- readxl::read_excel(
-  "data/Jung_2021_Symportal_post_med_absolut abundances_meta.xlsx"
-)
+jung.divs <- readr::read_csv("raw_data/00b_00c_Study_Source_Data/Jung_2021_Symportal_post_med_absolut abundances_meta.csv", na = "", guess_max = 100000, show_col_types = FALSE)
 
 # Prepare metadata
 jung.meta.full <- jung.divs %>%
@@ -1179,7 +1184,7 @@ jungcolonydists
 
 #-------- Alessi et al. 2024 ------------
 
-alessi.divs <- read.csv("data/Alessi_ITS2_results.csv", check.names = FALSE)
+alessi.divs <- read.csv("raw_data/00b_00c_Study_Source_Data/Alessi_ITS2_results.csv", check.names = FALSE)
 
 # Prepare metadata
 alessi.meta.full <- alessi.divs %>%
@@ -1231,7 +1236,7 @@ alessicolonydists
 #-------- Glass et al., 2026 ------------
 
 glass.divs <- read.csv(
-  "data/Glass_2026/PostMED_relative_abundance.csv", check.names = FALSE
+  "raw_data/00b_00c_Study_Source_Data/Glass_2026_PostMED_relative_abundance.csv", check.names = FALSE
 )
 
 # Prepare metadata
@@ -1292,13 +1297,13 @@ glasscolonydists
 #-------- Powell et al. 2026 ------------
 
 powell.divs <- read.csv(
-  "data/symportal_profiles/Powell_DIVs.csv",
+  "raw_data/00b_00c_Study_Source_Data/Powell_DIVs.csv",
   check.names = FALSE,
   fileEncoding = "UTF-8-BOM"
 )
 
 powell.meta <- read.csv(
-  "data/symportal_profiles/Powell_sample_info_curacao_2020.csv",
+  "raw_data/00b_00c_Study_Source_Data/Powell_sample_info_curacao_2020.csv",
   fileEncoding = "latin1",
   colClasses = c(number = "character")
 )
@@ -1475,7 +1480,7 @@ powellcolonydists
 
 
 huff.divs <- read.table(
-  "data/Huffmyer-Symportal.txt",
+  "raw_data/00b_00c_Study_Source_Data/Huffmyer-Symportal.txt",
   sep = "\t", header = TRUE, check.names = FALSE
 )
 
@@ -1552,7 +1557,7 @@ huffcolonydists
 
 
 cun.divs <- read.table(
-  "data/Cunning_Symportal_111_20200624_2020-06-24_03-40-50.238182.seqs.absolute.abund_and_meta.txt",
+  "raw_data/00b_00c_Study_Source_Data/Cunning_Symportal_111_20200624_2020-06-24_03-40-50.238182.seqs.absolute.abund_and_meta.txt",
   sep = "\t", header = TRUE, check.names = FALSE
 )
 
@@ -1637,9 +1642,7 @@ cuncolonydists
 
 #-------- de Souza et al., 2023 ------------
 
-desouza.divs <- readxl::read_excel(
-  "data/deSouza_Symportal.xlsx"
-)
+desouza.divs <- readr::read_csv("raw_data/00b_00c_Study_Source_Data/deSouza_Symportal.csv", na = "", guess_max = 100000, show_col_types = FALSE)
 
 # Prepare metadata
 desouza.meta.full <- desouza.divs %>%
@@ -1694,7 +1697,8 @@ desouzacolonydists <- calculate_colony_distances(
 desouzacolonydists
 
 #-------- Starko et al., 2023 ------------
-load("data/Starko_Porites_DIV.RData")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("raw_data/00b_00c_Study_Source_Data/Starko_Porites_DIV.RData")
 
 # Extract metadata
 stark.meta.full <- data.frame(sample_data(Porites_DIV)) %>% dplyr::select(!sample_name) %>%
@@ -1819,8 +1823,9 @@ starkcolonydists
 
 
 
-load("data/get.taxa.nunez.Rdata")
-load("data/Nunez_OTUtable.ITS2.Rdata")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("intermediate_data/00a_RawReads_SymPortal_Preprocessing/get.taxa.nunez.Rdata")
+load("intermediate_data/00a_RawReads_SymPortal_Preprocessing/Nunez_OTUtable.ITS2.Rdata")
 
 otus <- as.matrix(seqtab.nochim)
 
@@ -1857,14 +1862,14 @@ stopifnot(ncol(otus) > 0)
 
 
 srr_2_samn <- read.csv(
-  "data/PRJNA794042_meta.csv",
+  "intermediate_data/00a_RawReads_SymPortal_Preprocessing/PRJNA794042_meta.csv",
   stringsAsFactors = FALSE
 ) %>%
   select(Run, BioSample, SampleName) %>%
   distinct()
 
 nunez.meta <- read.table(
-  "data/NunezMeta.tsv",
+  "raw_data/00b_00c_Study_Source_Data/NunezMeta.tsv",
   sep = "\t",
   header = FALSE,
   stringsAsFactors = FALSE
@@ -2189,7 +2194,7 @@ save(
   all.colonydists,
   alpha,
   method.summary,
-  file = "data/ColonyDistances.Rdata"
+  file = "intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata"
 )
 
 ggplot(all.colonydists, aes(x=DIST, y=UNIFRAC, color= UNIFRAC_METHOD)) + geom_point()

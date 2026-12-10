@@ -1,0 +1,18 @@
+item,definition
+Scope,Digitized from the two supplied main-figure JPEGs and their supplied captions. The lower-resolution supplementary figure image(2).png was not merged into these data.
+Source,User-supplied mec15372-fig-0003-m.jpg and mec15372-fig-0004-m.jpg; associated DOI 10.1111/mec.15372.
+Colony IDs,"Assigned from top to bottom within each species/site panel. These are extraction IDs, not the original tagged-colony IDs. Same horizontal row is treated as the same colony across dates, following the captions."
+ID prefixes,DE = Delma; SA = Saadiyat; RG = Ras Ghanada; DA = combined Dibba–Al Aqah. AD = Acropora downingi; CM = Cyphastrea microphthalma; PD = Platygyra daedalea.
+Sites,Figure 3 shows Persian Gulf sites. Figure 4 labels its single site grouping Dibba - Al Aqah. Individual Oman Sea colonies cannot be assigned to either component site from this figure.
+Profile observations,"The Colonies sheet is tidy: one row per colony, date, and visible ITS2 profile, plus one row for a blank displayed position. It contains 128 colonies, 467 colony-date positions, and 468 rows because one colony-date has two profiles. Full profile strings appear directly in the table."
+Profile codes,"C01–C19 and D01–D08 are extraction codes in legend order, not original biological profile IDs. Exact transcribed legend strings appear in Profile key and Profile observations."
+Image measurements,"At each bar center, the median RGB of three image scanlines was matched to the figure legend. Runs of at least three matching pixels were retained. Pixel coordinates are zero-based in the original supplied JPEGs."
+Normalized width,"Segment width divided by the largest observed total bar span in the same figure, coral species, and date. This is an image-relative measurement, NOT a verified relative abundance or percentage of symbionts. The captions provide no numerical scale or denominator."
+Precision,"Normalized widths are shown to two decimal places. JPEG antialiasing, boundary choice, and reference-width calibration can shift widths by several pixels. No statistical confidence intervals are implied."
+Blank positions,"No bar shown is not interpreted as zero abundance, failed sampling, colony mortality, or absence of the symbiont genus. Unshown profiles were not filled with zeros."
+Dates,date in Colonies and sample_month in Profile observations are YYYY-MM text values because exact sampling days are not provided. February 2014 is not displayed for Acropora. Figure 4 Acropora shows only September 2012; later dates are not inferred.
+Bleaching,"Figure 3: no symbol = None, circle = Moderate, triangle = Severe, at the initial time point. Figure 4 has no bleaching information, recorded as Not reported."
+Mixed-profile observation,DA_CM_10 in September 2013 contains D06 (D5/D1/D4-D5a) plus a narrow D04 (D17a) segment. Both are retained.
+Short-bar observation,"RG_AD_01 in September 2012 has a very short C02 bar. Its profile is visible, but its width is especially sensitive to pixel boundaries."
+Completeness,"These are genus-specific figure data, not complete colony symbiont communities. Subpixel or approximately <3-pixel segments may be unresolved. The C15 associations and other minor associations described in supplementary figures are outside this extraction."
+Legend transcription,"Profile strings preserve slash and hyphen structure. In C10–C12, the character after C3 is transcribed as lowercase l (C3l). Verify against the original profile table before sequence-level joins."

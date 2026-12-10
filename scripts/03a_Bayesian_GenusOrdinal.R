@@ -27,8 +27,10 @@ library(writexl)
 
 # Create the script-specific results directory before writing outputs.
 dir.create("results/03a_Bayesian_GenusOrdinal", recursive = TRUE, showWarnings = FALSE)
+dir.create("intermediate_data/03a_Bayesian_GenusOrdinal", recursive = TRUE, showWarnings = FALSE)
 
 source("scripts/helpers.R")
+set_script_plot_device("results/03a_Bayesian_GenusOrdinal")
 
 ##################################
 # PREPARE GENUS-LEVEL MODEL DATA #
@@ -37,7 +39,8 @@ source("scripts/helpers.R")
 # site, and colony identifiers required by the hierarchical model.
 
 # Load the genus-level interval dataset created by script 02a.
-load("data/LongZooxInputData_wEnv.Rdata")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("intermediate_data/02a_AnalysisDataset_Cleaning/LongZooxInputData_wEnv.Rdata")
 # Contains: genlevel (symbiont genus-level summary)
 #           all_datapoints (all observations with environmental merge)
 
@@ -110,7 +113,7 @@ dat <- dat %>%
 # photosymbiosis. Science Advances. https://doi.org/10.1126/sciadv.abh4243
 # Data:   https://datadryad.org/dataset/doi:10.5061/dryad.tdz08kq0p
 
-trees     <- read.nexus("data/mtree.trees")
+trees     <- read.nexus("raw_data/mtree.trees")
 tree      <- maxCladeCred(trees)
 
 # Inspect coverage
@@ -150,7 +153,8 @@ plot(tree_final)
 # McWilliam, Hoogenboom & Baird (2018) trait PCs
 # Source: https://github.com/mikemcwilliam/biogeographical_disparity
 
-load("data/McMillianTraitPCs.Rdata")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("intermediate_data/McWilliam_2018_analysis/McMillianTraitPCs.Rdata")
 
 mcmillian.sc <- mcmillian.sc %>%
   mutate(species = gsub(" ", "_", species))
@@ -223,7 +227,7 @@ stan_dat_delta <- standata(
 names(stan_dat_delta)[grep("^Z_[123]", names(stan_dat_delta))]
 
 #-------- Compile and sample the custom ordinal Stan model ------------
-mod_within <- cmdstan_model("scripts/coral_dirichlet_partition_site.stan", force_recompile = T)
+mod_within <- cmdstan_model("scripts/coral_dirichlet_partition_site.stan", dir = "intermediate_data/03a_Bayesian_GenusOrdinal", force_recompile = T)
 
 stan_dat_delta$prior_only <- 0L
 
@@ -239,10 +243,10 @@ fit_dirichlet_partition_within <- mod_within$sample(
 )
 
 fit_dirichlet_partition_within$save_object(
-  file = "data/stan_dirichlet_explicit_delta.RDS"
+  file = "intermediate_data/03a_Bayesian_GenusOrdinal/stan_dirichlet_explicit_delta.RDS"
 )
 
-fit_dirichlet_partition_within = readRDS("data/stan_dirichlet_explicit_delta.RDS")
+fit_dirichlet_partition_within = readRDS("intermediate_data/03a_Bayesian_GenusOrdinal/stan_dirichlet_explicit_delta.RDS")
 
 #########################################
 # SUMMARIZE THE ORDINAL MODEL POSTERIOR #

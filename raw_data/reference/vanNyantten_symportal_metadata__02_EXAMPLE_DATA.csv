@@ -1,0 +1,10 @@
+...1,...2,...3,...4,host_info,...6,...7,...8,...9,...10,sampling info,...12,...13,...14,...15,...16
+sample_name,fastq_fwd_file_name,fastq_rev_file_name,sample_type,host_phylum,host_class,host_order,host_family,host_genus,host_species,collection_latitude,collection_longitude,collection_date,collection_depth,user_defined_coral_nickname,user_defined_site_name
+A01,A01.1_its2_only.fastq.gz,A01.2_its2_only.fastq.gz,coral_field,cnidaria,anthozoa,scleractinia,poritidae,porites,lobata,24.339216,53.059162999999998,20200618,0-12,Xi,island1
+A02,A02.1_its2_only.fastq.gz,A02.2_its2_only.fastq.gz,coral_field,cnidaria,anthozoa,scleractinia,poritidae,porites,lobata,24.339216,53.059162999999998,20200618,0-13,Mary,island2
+A03,A03.1_its2_only.fastq.gz,A03.2_its2_only.fastq.gz,coral_field,cnidaria,anthozoa,scleractinia,poritidae,porites,lobata,24.339216,53.059162999999998,20200618,0-14,Peaches,island3
+A04,A04.1_its2_only.fastq.gz,A04.2_its2_only.fastq.gz,coral_field,cnidaria,anthozoa,scleractinia,poritidae,porites,lobata,24.339216,53.059162999999998,20200618,0-15,John,island4
+Y01,Y01.1_its2_only.fastq.gz,Y01.2_its2_only.fastq.gz,coral_field,cnidaria,anthozoa,scleractinia,poritidae,porites,lobata,24.339216,53.059162999999998,20200618,0-16,Nick,island5
+Y02,Y02.1_its2_only.fastq.gz,Y02.2_its2_only.fastq.gz,coral_field,cnidaria,anthozoa,scleractinia,poritidae,porites,lobata,24.339216,53.059162999999998,20200618,0-17,Sally,island6
+Y03,Y03.1_its2_only.fastq.gz,Y03.2_its2_only.fastq.gz,coral_field,cnidaria,anthozoa,scleractinia,poritidae,porites,lobata,24.339216,53.059162999999998,20200618,0-18,Claire,island7
+Y04,Y04.1_its2_only.fastq.gz,Y04.2_its2_only.fastq.gz,coral_field,cnidaria,anthozoa,scleractinia,poritidae,porites,lobata,24.339216,53.059162999999998,20200618,0-19,McGee,island8

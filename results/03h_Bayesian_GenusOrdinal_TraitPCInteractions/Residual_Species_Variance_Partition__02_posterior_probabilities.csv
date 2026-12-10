@@ -1,0 +1,9 @@
+coefficient,source,p_larger_half
+Baseline turnover,Phylogenetic,0.26825
+Baseline turnover,Idiosyncratic,0.73175
+Delta PC1 sensitivity,Phylogenetic,0.796
+Delta PC1 sensitivity,Idiosyncratic,0.204
+Delta PC2 sensitivity,Phylogenetic,0.89525
+Delta PC2 sensitivity,Idiosyncratic,0.10475
+Delta PC3 sensitivity,Phylogenetic,0.79125
+Delta PC3 sensitivity,Idiosyncratic,0.20875

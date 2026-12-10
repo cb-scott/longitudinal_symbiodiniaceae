@@ -6,6 +6,14 @@
 # original full helper file.
 
 
+# Route implicit diagnostic plots from Rscript runs to the stage's results.
+set_script_plot_device <- function(results_dir) {
+  if (!interactive()) {
+    path <- file.path(results_dir, "Diagnostics.pdf")
+    options(device = function(...) grDevices::pdf(file = path, ...))
+  }
+}
+
 #############################
 # GEOGRAPHIC CLASSIFICATION #
 #############################

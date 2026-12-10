@@ -27,10 +27,12 @@
 ###############################################################################
 # The publication did not provide sufficient metadata for the modeling
 # framework, so metadata were retrieved from NCBI BioProject PRJNA794042.
+# The repository copy of the downloaded run metadata is
+#   intermediate_data/00a_RawReads_SymPortal_Preprocessing/PRJNA794042_meta.csv
 # The resulting OTU and taxonomy objects are used by the downstream cleaning
-# and distance scripts:
-#   data/Nunez_OTUtable.ITS2.Rdata
-#   data/get.taxa.nunez.Rdata
+# and distance scripts. Copy the outputs from Longleaf to:
+#   intermediate_data/00a_RawReads_SymPortal_Preprocessing/Nunez_OTUtable.ITS2.Rdata
+#   intermediate_data/00a_RawReads_SymPortal_Preprocessing/get.taxa.nunez.Rdata
 
 mamba activate ncbi
 export num=PRJNA794042
@@ -62,8 +64,9 @@ flexlaunch.py \
   --max-parallel 100
 
 # These project-specific R scripts were run interactively on Longleaf and are
-# not stored in this repository. DADA2 must be installed in the R environment.
-echo "Rscript Nunez2023.ITS2.R" > run.dada2
+# stored in remote_run_resources/; use those copies on Longleaf.
+# DADA2 must be installed in the R environment.
+echo "Rscript Nunez_2023.ITS2.R" > run.dada2
 module load r
 echo "Rscript Nunez_2023asstax.ITS2.R" > run.taxonomy
 
@@ -306,7 +309,8 @@ flexlaunch.py \
 ###############################################################################
 # SymPortal_unique_DIVs.fasta contains the unique DIV sequences assembled from
 # the reruns above. MAFFT creates the alignment and FastTree creates the tree
-# consumed by 00c_SymPortal_BrayCurtis_UniFrac_Distances.R.
+# consumed by 00c_SymPortal_BrayCurtis_UniFrac_Distances.R. Copy the tree to
+# intermediate_data/00a_RawReads_SymPortal_Preprocessing/SymPortal_DIVs_tree.nwk.
 cd /hickory/users/c/a/cabscott/from_work/long_coral
 
 mamba activate phylogenetics

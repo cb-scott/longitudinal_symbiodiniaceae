@@ -18,8 +18,10 @@ library(ggdist)
 
 # Create the script-specific results directory before writing outputs.
 dir.create("results/03d_Bayesian_DIVBrayCurtis", recursive = TRUE, showWarnings = FALSE)
+dir.create("intermediate_data/03d_Bayesian_DIVBrayCurtis", recursive = TRUE, showWarnings = FALSE)
 
 source("scripts/helpers.R")
+set_script_plot_device("results/03d_Bayesian_DIVBrayCurtis")
 
 ######################################
 # PREPARE THE BRAY-CURTIS MODEL DATA #
@@ -28,8 +30,10 @@ source("scripts/helpers.R")
 # site, and colony identifiers required by the hierarchical model.
 # Join environmental PCs to sequential Bray-Curtis distances. Lee observations
 # use the standardized coordinates assigned during environmental extraction.
-load("data/ColonyDistances.Rdata")
-load("data/EnvData_PCs.Rdata")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("intermediate_data/01a_EnvironmentalData_Extraction_PCA/EnvData_PCs.Rdata")
 
 tomerge.env = env.data.final %>%
   select(lat, lon, DATE, PC1:PC3) %>%
@@ -87,7 +91,7 @@ dat = c.dists
 # photosymbiosis. Science Advances. https://doi.org/10.1126/sciadv.abh4243
 # Data:   https://datadryad.org/dataset/doi:10.5061/dryad.tdz08kq0p
 
-trees     <- read.nexus("data/mtree.trees")
+trees     <- read.nexus("raw_data/mtree.trees")
 tree      <- maxCladeCred(trees)
 
 # Inspect coverage
@@ -125,7 +129,8 @@ plot(tree_final)
 # McWilliam, Hoogenboom & Baird (2018) trait PCs
 # Source: https://github.com/mikemcwilliam/biogeographical_disparity
 
-load("data/McMillianTraitPCs.Rdata")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("intermediate_data/McWilliam_2018_analysis/McMillianTraitPCs.Rdata")
 
 mcmillian.sc <- mcmillian.sc %>%
   mutate(species = gsub(" ", "_", species))
@@ -198,8 +203,8 @@ stan_dat_distances <- standata(
 
 
 mod_dists <- cmdstanr::cmdstan_model(
-  "scripts/coral_dirichlet_partition_distance_beta.stan"#,
-  #force_recompile = TRUE
+  "scripts/coral_dirichlet_partition_distance_beta.stan",
+  dir = "intermediate_data/03d_Bayesian_DIVBrayCurtis"
 )
 
 stan_dat_distances$prior_only <- 0L
@@ -216,10 +221,10 @@ fit_dirichlet_partition_distances <- mod_dists$sample(
 )
 
 fit_dirichlet_partition_distances$save_object(
-  file = "data/stan_dirichlet_distances_bray.RDS"
+  file = "intermediate_data/03d_Bayesian_DIVBrayCurtis/stan_dirichlet_distances_bray.RDS"
 )
 
-fit_dirichlet_partition_distances <- readRDS("data/stan_dirichlet_distances_bray.RDS")
+fit_dirichlet_partition_distances <- readRDS("intermediate_data/03d_Bayesian_DIVBrayCurtis/stan_dirichlet_distances_bray.RDS")
 
 # Summarize the fitted beta-distance model and generate posterior diagnostics.
 # Posterior visualization for the continuous beta DIST model

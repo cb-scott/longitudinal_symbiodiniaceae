@@ -25,8 +25,10 @@ library(writexl)
 
 results_dir <- "results/03h_Bayesian_GenusOrdinal_TraitPCInteractions"
 dir.create(results_dir, recursive = TRUE, showWarnings = FALSE)
+dir.create("intermediate_data/03h_Bayesian_GenusOrdinal_TraitPCInteractions", recursive = TRUE, showWarnings = FALSE)
 
 source("scripts/helpers.R")
+set_script_plot_device("results/03h_Bayesian_GenusOrdinal_TraitPCInteractions")
 
 
 ##########################################
@@ -36,7 +38,8 @@ source("scripts/helpers.R")
 # attach one standardized set of TraitPC1-TraitPC3 scores to each host species.
 
 #-------- Build sequential genus-level outcomes ------------
-load("data/LongZooxInputData_wEnv.Rdata")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("intermediate_data/02a_AnalysisDataset_Cleaning/LongZooxInputData_wEnv.Rdata")
 # Contains: genlevel (symbiont genus-level summary)
 #           all_datapoints (all observations with environmental merge)
 
@@ -103,7 +106,7 @@ dat <- dat |>
 
 #-------- Build and graft the host phylogeny ------------
 # Source: Gault et al. (2021), https://doi.org/10.1126/sciadv.abh4243
-trees <- read.nexus("data/mtree.trees")
+trees <- read.nexus("raw_data/mtree.trees")
 tree <- maxCladeCred(trees)
 
 poc_dam_node <- getMRCA(tree, c("Pocillopora_damicornis", "Pocillopora_effusa"))
@@ -131,7 +134,8 @@ tree <- bind.tip(
 #-------- Prepare equal-weighted species trait scores ------------
 # Standardize trait PCs across the modeled host species, rather than across
 # observations, so heavily sampled species do not determine the scale.
-load("data/McMillianTraitPCs.Rdata")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("intermediate_data/McWilliam_2018_analysis/McMillianTraitPCs.Rdata")
 
 mcmillian.sc <- mcmillian.sc |>
   mutate(species = gsub(" ", "_", species))
@@ -239,12 +243,12 @@ stan_dat_trait$prior_only <- 0L
 
 
 #-------- Load the saved model or sample it when absent ------------
-model_file <- "data/stan_dirichlet_traitpc_interactions_ordinal.RDS"
+model_file <- "intermediate_data/03h_Bayesian_GenusOrdinal_TraitPCInteractions/stan_dirichlet_traitpc_interactions_ordinal.RDS"
 
-if (file.exists(model_file)) {
+if (file.exists(model_file) && Sys.getenv("REFIT_MODELS") != "1") {
   fit_traitpc_interactions <- readRDS(model_file)
 } else {
-  mod_trait <- cmdstan_model("scripts/coral_traitpc_interactions_ordinal.stan")
+  mod_trait <- cmdstan_model("scripts/coral_traitpc_interactions_ordinal.stan", dir = "intermediate_data/03h_Bayesian_GenusOrdinal_TraitPCInteractions")
 
   fit_traitpc_interactions <- mod_trait$sample(
     data = stan_dat_trait,

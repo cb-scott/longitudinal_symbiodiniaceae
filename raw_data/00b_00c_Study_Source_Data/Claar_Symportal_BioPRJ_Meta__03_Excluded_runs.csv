@@ -1,0 +1,6 @@
+Run,BioSample,Sample alias,BioSample coral_tag,Decision
+SRR9092471,SAMN11761600,G131,389,Previously excluded; not in REAL_DATA
+SRR9092518,SAMN11761409,BG25,656,Previously excluded; not in REAL_DATA
+SRR9092519,SAMN11761408,G102,656,Previously excluded; not in REAL_DATA
+SRR9092556,SAMN11761462,P81,4b_Rep2,Previously excluded; not in REAL_DATA
+SRR9092559,SAMN11761461,P2,4b,Previously excluded; not in REAL_DATA

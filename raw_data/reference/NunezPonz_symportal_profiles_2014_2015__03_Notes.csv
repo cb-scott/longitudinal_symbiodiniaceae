@@ -1,0 +1,17 @@
+item,definition
+Source,"User-supplied image 1-s2.0-S004896972302661X-gr4_lrg.jpg, Figure 4, and the caption supplied in this conversation. Only the lower bars labeled Profiles were extracted."
+Scope,"183 displayed samples from 46 coral colonies: Montipora capitata, 72 samples / 18 colonies; Porites compressa, 80 samples / 20 colonies; Pocillopora acuta, 31 samples / 8 colonies."
+Tidy structure,"One row per displayed sample and ITS2 type profile. Multi-profile samples have multiple rows. Full profile strings appear directly in ITS2_type_profile. Rows are sorted by coral species, colony number, and date."
+Colony identifiers,colony_number is transcribed from the leading digits of the sample label. colony_id adds the species code for uniqueness (for example Mcap_51). Original sample labels are retained in sample_label.
+Dates,date is YYYY-MM text because exact sampling days are not given. Oct.14 = 2014-10; Nov.14 = 2014-11; Jan.15 = 2015-01; May.15 = 2015-05. No day was imputed.
+Time since bleaching,"months_after_bleaching preserves the panel labels M0, M1, M3, M6 as 0, 1, 3, 6. It is not calculated from dates: October 2014 to May 2015 spans seven calendar months, while the figure labels May M6."
+Phenotype,"B = Bleaching susceptible; NB = Bleaching resistant, as defined by the supplied caption. All Pocillopora acuta samples are in B panels."
+Estimated proportions,The caption states that profile bars are normalized to 1. Segment heights were measured from the image and divided by the total resolved segment height in each sample. Proportions are approximate and displayed to two decimal places.
+Measurement method,"Within each lower bar, the median of three central pixel columns was compared with its panel-specific legend colors. Vertical color runs were counted; one-pixel transition artifacts were omitted and resolved heights renormalized to sum to 1."
+Small segments,Segments shorter than five pixels are flagged. A visually confirmed purple cap in Mcap_72Nov.14 is about one pixel high and was retained with an uncertainty note. Its exact proportion cannot be measured reliably at this resolution.
+Precision,Profiles occupy approximately 92–96 vertical pixels. Edge placement and JPEG compression can shift proportions by roughly one to a few percentage points; this is not a statistical confidence interval. Subpixel profiles may be unresolved.
+Missing sample,Pacu_89 has no displayed sample in January 2015 (M3). No zero or missing-data row was invented. The reason for the absent bar cannot be determined from the figure.
+Profiles versus sequences,The upper ITS2 sequence bars were excluded. The >3% detection statement in the caption refers to the upper sequence bars and was not applied as a filter to the lower predicted profiles.
+Profile labels,"Slash, hyphen, decimal, and letter structure is retained from the lower-bar legends. Profile codes such as Mcap_01 are lookup labels assigned for this extraction, not original biological identifiers."
+Letter transcription,"The last tokens of Mcap_09 and Mcap_12 are transcribed as C31i and C31l-C21ac, respectively. C15l uses lowercase l. Small-font i/l distinctions should be checked against original profile output before sequence-level joins."
+Interpretation,Values represent the predicted ITS2 profile composition shown in the figure. They are not direct estimates of symbiont cell counts.

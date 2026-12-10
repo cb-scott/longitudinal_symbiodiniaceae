@@ -15,6 +15,7 @@ library(tidyverse)
 
 # Create the script-specific results directory before writing outputs.
 dir.create("results/02a_AnalysisDataset_Cleaning", recursive = TRUE, showWarnings = FALSE)
+dir.create("intermediate_data/02a_AnalysisDataset_Cleaning", recursive = TRUE, showWarnings = FALSE)
 
 #################################
 # LOAD AND SUMMARIZE INPUT DATA #
@@ -23,8 +24,13 @@ dir.create("results/02a_AnalysisDataset_Cleaning", recursive = TRUE, showWarning
 
 #-------- Load the curated database and environmental PCs ------------
 # Load the environmental principal components and manually curated database.
-load("data/EnvData_PCs.Rdata")
-all_datapoints = readxl::read_excel("data/Long_Symbiont_Manual.xlsx")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("intermediate_data/01a_EnvironmentalData_Extraction_PCA/EnvData_PCs.Rdata")
+all_datapoints = readr::read_csv(
+  "raw_data/Long_Symbiont_Manual.csv",
+  na = "", guess_max = 100000, show_col_types = FALSE,
+  col_types = readr::cols(DATE = readr::col_datetime(), NOTES2 = readr::col_character())
+)
 
 # Report core dataset dimensions before applying analysis-specific cleaning.
 paste("Number Unique Colonies =", length(unique(all_datapoints$COLONY_ID)))
@@ -113,7 +119,7 @@ genlevel <- all_datapoints %>%
   ) %>%
   select(-lag_GENUS, -lag_SUBTYPE, -is_minor)
 
-save(genlevel, all_datapoints, file = "data/LongZooxInputData_wEnv.Rdata")
+save(genlevel, all_datapoints, file = "intermediate_data/02a_AnalysisDataset_Cleaning/LongZooxInputData_wEnv.Rdata")
 
 
 

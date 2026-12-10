@@ -402,8 +402,8 @@ genera.</li>
 <div id="repository-structure" class="section level2">
 <h2>Repository structure</h2>
 <pre class="text"><code>db/                       dated releases of the longitudinal database
-data/                     working database, source data, intermediate objects,
-                          environmental extractions, and saved model fits
+raw_data/                 raw inputs grouped by the script that reads them
+intermediate_data/        generated data grouped by producing script
 Figures/                  final figures published with the paper
 remote_run_resources/     resources used for remote preprocessing
 results/                  figures and tables grouped by producing script
@@ -421,9 +421,10 @@ through April 2024.</p>
 <li><code>db/LongitudinalSymbiontDB_Nov172026.xlsx</code> is the dated
 version of the database which was used in this analysis (current
 release).</li>
-<li><code>data/Long_Symbiont_Manual.xlsx</code> is the working copy read
-by the analysis pipeline.</li>
+<li><code>raw_data/Long_Symbiont_Manual.xlsx</code> is the curated working copy.
+The analysis reads <code>raw_data/Long_Symbiont_Manual.csv</code>.</li>
 </ul>
+<p>See the <a href="README.md#csv-exports">CSV export and saved R object reference</a> for input paths and provenance.</p>
 <div id="genus-level-database-columns" class="section level3">
 <h3>Genus-level database columns</h3>
 <table>
@@ -536,7 +537,7 @@ Bray-Curtis and weighted UniFrac distances.</p>
 </div>
 <div id="div-level-database" class="section level2">
 <h2>DIV-level database</h2>
-<p><code>data/ColonyDistances.Rdata</code> is a second data product for
+<p><code>intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata</code> is a second data product for
 analyses on finer-scale Symbiodiniaceae community turnover. Its primary
 object, <code>all.colonydists</code>, contains 3,127 sequential colony
 intervals and includes the following columns:</p>
@@ -751,23 +752,23 @@ inputs</td>
 <td><code>00b_RawData_Cleaning.R</code></td>
 <td>Study supplemental data and metadata</td>
 <td>Study-specific cleaned tables used to assemble
-<code>data/Long_Symbiont_Manual.xlsx</code></td>
+<code>raw_data/Long_Symbiont_Manual.xlsx</code></td>
 </tr>
 <tr class="odd">
 <td><code>00c_SymPortal_BrayCurtis_UniFrac_Distances.R</code></td>
 <td>SymPortal abundance tables, sample metadata, and DIV phylogeny</td>
-<td><code>data/ColonyDistances.Rdata</code></td>
+<td><code>intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata</code></td>
 </tr>
 <tr class="even">
 <td><code>01a_EnvironmentalData_Extraction_PCA.R</code></td>
 <td>Longitudinal database, DIV intervals, and satellite products</td>
-<td><code>data/EnvData_PCs.Rdata</code> and
+<td><code>intermediate_data/01a_EnvironmentalData_Extraction_PCA/EnvData_PCs.Rdata</code> and
 <code>results/01a_EnvironmentalData_Extraction_PCA/</code></td>
 </tr>
 <tr class="odd">
 <td><code>02a_AnalysisDataset_Cleaning.R</code></td>
 <td>Longitudinal database and environmental PCs</td>
-<td><code>data/LongZooxInputData_wEnv.Rdata</code> and
+<td><code>intermediate_data/02a_AnalysisDataset_Cleaning/LongZooxInputData_wEnv.Rdata</code> and
 <code>results/02a_AnalysisDataset_Cleaning/</code></td>
 </tr>
 <tr class="even">
@@ -831,7 +832,7 @@ SymPortal, MAFFT, and FastTree.</p>
 database schema. Only colonies observed more than once are retained for
 longitudinal analysis. Some studies were extracted manually from figures
 and therefore do not have a corresponding automated cleaning block.</p>
-<p>R dependencies: <code>tidyverse</code>, <code>readxl</code>,
+<p>R dependencies: <code>tidyverse</code>, <code>readr</code>,
 <code>writexl</code>, <code>phyloseq</code>, <code>janitor</code>,
 <code>vegan</code>, and <code>pheatmap</code>.</p>
 </div>
@@ -841,8 +842,8 @@ and therefore do not have a corresponding automated cleaning block.</p>
 genera, checks phylogenetic coverage, identifies sequential samples from
 the same colony, and computes Bray-Curtis and weighted UniFrac community
 distances. It also retains the underlying start/end DIV identities and
-relative abundances in <code>data/ColonyDistances.Rdata</code>.</p>
-<p>R dependencies: <code>tidyverse</code>, <code>readxl</code>,
+relative abundances in <code>intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata</code>.</p>
+<p>R dependencies: <code>tidyverse</code>, <code>readr</code>,
 <code>phyloseq</code>, <code>ape</code>, <code>phangorn</code>,
 <code>vegan</code>, and <code>janitor</code>.</p>
 </div>
@@ -871,7 +872,7 @@ constructs sequential genus-level intervals. The current switching
 outcome distinguishes no genus change, emergent co-dominance, and
 complete genus replacement; legacy subtype differences are not treated
 as modeled switching events.</p>
-<p>R dependencies: <code>tidyverse</code>, <code>readxl</code>, and
+<p>R dependencies: <code>tidyverse</code>, <code>readr</code>, and
 <code>writexl</code>.</p>
 </div>
 <div id="bayesian-hierarchical-models-03a-03e" class="section level3">
@@ -883,7 +884,7 @@ custom Stan programs for fitting. Shared dependencies include
 <code>phangorn</code>, <code>phytools</code>, <code>Matrix</code>,
 <code>ggdist</code>, <code>ggtree</code>, <code>patchwork</code>,
 <code>Ternary</code>, <code>viridisLite</code>, and
-<code>writexl</code>. Saved model-fit objects in <code>data/</code>
+<code>writexl</code>. Saved model-fit objects in <code>intermediate_data/</code>
 allow post-processing to be reproduced without refitting every
 model.</p>
 <div id="a_bayesian_genusordinal.r" class="section level4">
@@ -910,7 +911,7 @@ comparison with annual transition probabilities from the Markov models.
 It uses the same fixed effects, hierarchical grouping structure, and
 phylogenetic, trait-associated, and residual species-variance partition
 as the ordinal model. The script loads the saved fit from
-<code>data/stan_dirichlet_explicit_bernoulli_first.RDS</code> when
+<code>intermediate_data/03c_Bayesian_FirstTurnoverBernoulli/stan_dirichlet_explicit_bernoulli_first.RDS</code> when
 available, so the posterior summaries and figures can be reproduced
 without refitting the model.</p>
 </div>

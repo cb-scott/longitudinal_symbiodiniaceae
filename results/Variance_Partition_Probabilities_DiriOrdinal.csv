@@ -1,0 +1,5 @@
+coefficient,p_phylo_above_third,p_trait_above_third,p_resid_above_third,p_phylo_leads,p_trait_leads,p_resid_leads
+Baseline turnover,0.4055,0.35675,0.62925,0.26625,0.253,0.48075
+PC1 sensitivity,0.529,0.6235,0.14175,0.41975,0.498,0.08225
+PC2 sensitivity,0.5165,0.5975,0.1695,0.40725,0.486,0.10675
+PC3 sensitivity,0.4355,0.49475,0.41575,0.31375,0.39075,0.2955

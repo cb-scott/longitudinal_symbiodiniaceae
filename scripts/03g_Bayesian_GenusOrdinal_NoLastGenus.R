@@ -28,8 +28,10 @@ library(writexl)
 # Create the script-specific results directory before writing outputs.
 results_dir <- "results/03g_Bayesian_GenusOrdinal_NoLastGenus"
 dir.create(results_dir, recursive = TRUE, showWarnings = FALSE)
+dir.create("intermediate_data/03g_Bayesian_GenusOrdinal_NoLastGenus", recursive = TRUE, showWarnings = FALSE)
 
 source("scripts/helpers.R")
+set_script_plot_device("results/03g_Bayesian_GenusOrdinal_NoLastGenus")
 
 ##################################################
 # PREPARE FULL GENUS-LEVEL MODEL DATA #
@@ -38,7 +40,8 @@ source("scripts/helpers.R")
 # site, and colony identifiers required by the hierarchical model.
 
 # Load the genus-level interval dataset created by script 02a.
-load("data/LongZooxInputData_wEnv.Rdata")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("intermediate_data/02a_AnalysisDataset_Cleaning/LongZooxInputData_wEnv.Rdata")
 # Contains: genlevel (symbiont genus-level summary)
 #           all_datapoints (all observations with environmental merge)
 
@@ -107,7 +110,7 @@ dat <- dat %>%
 # photosymbiosis. Science Advances. https://doi.org/10.1126/sciadv.abh4243
 # Data:   https://datadryad.org/dataset/doi:10.5061/dryad.tdz08kq0p
 
-trees     <- read.nexus("data/mtree.trees")
+trees     <- read.nexus("raw_data/mtree.trees")
 tree      <- maxCladeCred(trees)
 
 # Inspect coverage
@@ -147,7 +150,8 @@ plot(tree_final)
 # McWilliam, Hoogenboom & Baird (2018) trait PCs
 # Source: https://github.com/mikemcwilliam/biogeographical_disparity
 
-load("data/McMillianTraitPCs.Rdata")
+# Saved objects, CSV paths, and source inputs are listed in README.md.
+load("intermediate_data/McWilliam_2018_analysis/McMillianTraitPCs.Rdata")
 
 mcmillian.sc <- mcmillian.sc %>%
   mutate(species = gsub(" ", "_", species))
@@ -230,14 +234,14 @@ stopifnot(
 
 #-------- Compile and sample the custom ordinal Stan model ------------
 stan_dat_delta$prior_only <- 0L
-model_file <- "data/stan_dirichlet_explicit_delta_NO_LAST_GENUS.RDS"
+model_file <- "intermediate_data/03g_Bayesian_GenusOrdinal_NoLastGenus/stan_dirichlet_explicit_delta_NO_LAST_GENUS.RDS"
 
 # Reuse the saved sensitivity fit when available; otherwise compile and sample.
-if (file.exists(model_file)) {
+if (file.exists(model_file) && Sys.getenv("REFIT_MODELS") != "1") {
   fit_dirichlet_partition_within <- readRDS(model_file)
 } else {
   mod_within <- cmdstan_model(
-    "scripts/coral_dirichlet_partition_site_no_last_genus.stan"
+    "scripts/coral_dirichlet_partition_site_no_last_genus.stan", dir = "intermediate_data/03g_Bayesian_GenusOrdinal_NoLastGenus"
   )
 
   fit_dirichlet_partition_within <- mod_within$sample(

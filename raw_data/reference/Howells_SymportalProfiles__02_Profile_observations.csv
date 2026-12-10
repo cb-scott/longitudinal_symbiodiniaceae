@@ -1,0 +1,469 @@
+colony_id,coral_species,region,site_label,row_top_to_bottom,initial_bleaching,sample_month,symbiont_genus,profile_code,ITS2_type_profile,figure_status,segment_width_px,reference_width_px,x_start_px,x_end_px,y_center_px,source_image,extraction_note,normalized_width
+DE_AD_01,Acropora downingi,Persian Gulf,Delma,1,None,2012-09,Cladocopium,C03,C3-C3gulf-C3c-C3b,Visible,122,122,68,189,68,mec15372-fig-0003-m.jpg,,1
+DE_AD_01,Acropora downingi,Persian Gulf,Delma,1,None,2013-04,Cladocopium,C04,C3/C3gulf-C3c,Visible,122,123,197,318,68,mec15372-fig-0003-m.jpg,,0.991869918699187
+DE_AD_01,Acropora downingi,Persian Gulf,Delma,1,None,2013-09,Cladocopium,,,No bar shown,,122,,,68,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_AD_02,Acropora downingi,Persian Gulf,Delma,2,None,2012-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,122,122,68,189,88,mec15372-fig-0003-m.jpg,,1
+DE_AD_02,Acropora downingi,Persian Gulf,Delma,2,None,2013-04,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,122,123,197,318,88,mec15372-fig-0003-m.jpg,,0.991869918699187
+DE_AD_02,Acropora downingi,Persian Gulf,Delma,2,None,2013-09,Cladocopium,,,No bar shown,,122,,,88,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_AD_03,Acropora downingi,Persian Gulf,Delma,3,None,2012-09,Cladocopium,C03,C3-C3gulf-C3c-C3b,Visible,122,122,68,189,107,mec15372-fig-0003-m.jpg,,1
+DE_AD_03,Acropora downingi,Persian Gulf,Delma,3,None,2013-04,Cladocopium,C04,C3/C3gulf-C3c,Visible,122,123,197,318,107,mec15372-fig-0003-m.jpg,,0.991869918699187
+DE_AD_03,Acropora downingi,Persian Gulf,Delma,3,None,2013-09,Cladocopium,,,No bar shown,,122,,,107,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_AD_04,Acropora downingi,Persian Gulf,Delma,4,None,2012-09,Cladocopium,C03,C3-C3gulf-C3c-C3b,Visible,122,122,68,189,127,mec15372-fig-0003-m.jpg,,1
+DE_AD_04,Acropora downingi,Persian Gulf,Delma,4,None,2013-04,Cladocopium,C04,C3/C3gulf-C3c,Visible,122,123,197,318,127,mec15372-fig-0003-m.jpg,,0.991869918699187
+DE_AD_04,Acropora downingi,Persian Gulf,Delma,4,None,2013-09,Cladocopium,,,No bar shown,,122,,,127,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_AD_05,Acropora downingi,Persian Gulf,Delma,5,None,2012-09,Cladocopium,C03,C3-C3gulf-C3c-C3b,Visible,122,122,68,189,146,mec15372-fig-0003-m.jpg,,1
+DE_AD_05,Acropora downingi,Persian Gulf,Delma,5,None,2013-04,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,122,123,197,318,146,mec15372-fig-0003-m.jpg,,0.991869918699187
+DE_AD_05,Acropora downingi,Persian Gulf,Delma,5,None,2013-09,Cladocopium,,,No bar shown,,122,,,146,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_AD_06,Acropora downingi,Persian Gulf,Delma,6,None,2012-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,122,122,68,189,167,mec15372-fig-0003-m.jpg,,1
+DE_AD_06,Acropora downingi,Persian Gulf,Delma,6,None,2013-04,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,122,123,197,318,167,mec15372-fig-0003-m.jpg,,0.991869918699187
+DE_AD_06,Acropora downingi,Persian Gulf,Delma,6,None,2013-09,Cladocopium,,,No bar shown,,122,,,167,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_AD_07,Acropora downingi,Persian Gulf,Delma,7,None,2012-09,Cladocopium,C03,C3-C3gulf-C3c-C3b,Visible,122,122,68,189,185,mec15372-fig-0003-m.jpg,,1
+DE_AD_07,Acropora downingi,Persian Gulf,Delma,7,None,2013-04,Cladocopium,C03,C3-C3gulf-C3c-C3b,Visible,122,123,197,318,185,mec15372-fig-0003-m.jpg,,0.991869918699187
+DE_AD_07,Acropora downingi,Persian Gulf,Delma,7,None,2013-09,Cladocopium,,,No bar shown,,122,,,185,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_AD_08,Acropora downingi,Persian Gulf,Delma,8,None,2012-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,122,122,68,189,205,mec15372-fig-0003-m.jpg,,1
+DE_AD_08,Acropora downingi,Persian Gulf,Delma,8,None,2013-04,Cladocopium,C03,C3-C3gulf-C3c-C3b,Visible,122,123,197,318,205,mec15372-fig-0003-m.jpg,,0.991869918699187
+DE_AD_08,Acropora downingi,Persian Gulf,Delma,8,None,2013-09,Cladocopium,,,No bar shown,,122,,,205,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_AD_09,Acropora downingi,Persian Gulf,Delma,9,None,2012-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,122,122,68,189,226,mec15372-fig-0003-m.jpg,,1
+DE_AD_09,Acropora downingi,Persian Gulf,Delma,9,None,2013-04,Cladocopium,C03,C3-C3gulf-C3c-C3b,Visible,122,123,197,318,226,mec15372-fig-0003-m.jpg,,0.991869918699187
+DE_AD_09,Acropora downingi,Persian Gulf,Delma,9,None,2013-09,Cladocopium,,,No bar shown,,122,,,226,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+SA_AD_01,Acropora downingi,Persian Gulf,Saadiyat,1,Severe,2012-09,Cladocopium,C05,C3-C3gulf-C3c-C3aq,Visible,122,122,68,189,397,mec15372-fig-0003-m.jpg,,1
+SA_AD_01,Acropora downingi,Persian Gulf,Saadiyat,1,Severe,2013-04,Cladocopium,C05,C3-C3gulf-C3c-C3aq,Visible,123,123,197,319,397,mec15372-fig-0003-m.jpg,,1
+SA_AD_01,Acropora downingi,Persian Gulf,Saadiyat,1,Severe,2013-09,Cladocopium,C05,C3-C3gulf-C3c-C3aq,Visible,122,122,325,446,397,mec15372-fig-0003-m.jpg,,1
+RG_AD_01,Acropora downingi,Persian Gulf,Ras Ghanada,1,Moderate,2012-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,5,122,69,73,683,mec15372-fig-0003-m.jpg,Very short bar; width especially uncertain.,0.040983606557377046
+RG_AD_01,Acropora downingi,Persian Gulf,Ras Ghanada,1,Moderate,2013-04,Cladocopium,,,No bar shown,,123,,,683,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_AD_01,Acropora downingi,Persian Gulf,Ras Ghanada,1,Moderate,2013-09,Cladocopium,,,No bar shown,,122,,,683,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_AD_02,Acropora downingi,Persian Gulf,Ras Ghanada,2,Moderate,2012-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,122,122,69,190,703,mec15372-fig-0003-m.jpg,,1
+RG_AD_02,Acropora downingi,Persian Gulf,Ras Ghanada,2,Moderate,2013-04,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,123,123,199,321,703,mec15372-fig-0003-m.jpg,,1
+RG_AD_02,Acropora downingi,Persian Gulf,Ras Ghanada,2,Moderate,2013-09,Cladocopium,,,No bar shown,,122,,,703,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_AD_03,Acropora downingi,Persian Gulf,Ras Ghanada,3,Moderate,2012-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,122,122,69,190,722,mec15372-fig-0003-m.jpg,,1
+RG_AD_03,Acropora downingi,Persian Gulf,Ras Ghanada,3,Moderate,2013-04,Cladocopium,,,No bar shown,,123,,,722,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_AD_03,Acropora downingi,Persian Gulf,Ras Ghanada,3,Moderate,2013-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,122,122,327,448,722,mec15372-fig-0003-m.jpg,,1
+RG_AD_04,Acropora downingi,Persian Gulf,Ras Ghanada,4,Severe,2012-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,122,122,69,190,742,mec15372-fig-0003-m.jpg,,1
+RG_AD_04,Acropora downingi,Persian Gulf,Ras Ghanada,4,Severe,2013-04,Cladocopium,,,No bar shown,,123,,,742,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_AD_04,Acropora downingi,Persian Gulf,Ras Ghanada,4,Severe,2013-09,Cladocopium,,,No bar shown,,122,,,742,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_AD_05,Acropora downingi,Persian Gulf,Ras Ghanada,5,Severe,2012-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,122,122,69,190,762,mec15372-fig-0003-m.jpg,,1
+RG_AD_05,Acropora downingi,Persian Gulf,Ras Ghanada,5,Severe,2013-04,Cladocopium,,,No bar shown,,123,,,762,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_AD_05,Acropora downingi,Persian Gulf,Ras Ghanada,5,Severe,2013-09,Cladocopium,,,No bar shown,,122,,,762,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_01,Cyphastrea microphthalma,Persian Gulf,Delma,1,None,2012-09,Cladocopium,C06,C3-C3an-C3t,Visible,119,121,504,622,72,mec15372-fig-0003-m.jpg,,0.9834710743801653
+DE_CM_01,Cyphastrea microphthalma,Persian Gulf,Delma,1,None,2013-04,Cladocopium,C06,C3-C3an-C3t,Visible,119,120,631,749,72,mec15372-fig-0003-m.jpg,,0.9916666666666667
+DE_CM_01,Cyphastrea microphthalma,Persian Gulf,Delma,1,None,2013-09,Cladocopium,,,No bar shown,,122,,,72,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_01,Cyphastrea microphthalma,Persian Gulf,Delma,1,None,2014-02,Cladocopium,,,No bar shown,,123,,,72,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_02,Cyphastrea microphthalma,Persian Gulf,Delma,2,None,2012-09,Cladocopium,C06,C3-C3an-C3t,Visible,116,121,504,619,94,mec15372-fig-0003-m.jpg,,0.9586776859504132
+DE_CM_02,Cyphastrea microphthalma,Persian Gulf,Delma,2,None,2013-04,Cladocopium,C06,C3-C3an-C3t,Visible,119,120,631,749,94,mec15372-fig-0003-m.jpg,,0.9916666666666667
+DE_CM_02,Cyphastrea microphthalma,Persian Gulf,Delma,2,None,2013-09,Cladocopium,,,No bar shown,,122,,,94,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_02,Cyphastrea microphthalma,Persian Gulf,Delma,2,None,2014-02,Cladocopium,,,No bar shown,,123,,,94,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_03,Cyphastrea microphthalma,Persian Gulf,Delma,3,None,2012-09,Cladocopium,C07,C3-C3c-C3gulf-C3bs-C3b,Visible,119,121,504,622,114,mec15372-fig-0003-m.jpg,,0.9834710743801653
+DE_CM_03,Cyphastrea microphthalma,Persian Gulf,Delma,3,None,2013-04,Cladocopium,C07,C3-C3c-C3gulf-C3bs-C3b,Visible,116,120,631,746,114,mec15372-fig-0003-m.jpg,,0.9666666666666667
+DE_CM_03,Cyphastrea microphthalma,Persian Gulf,Delma,3,None,2013-09,Cladocopium,,,No bar shown,,122,,,114,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_03,Cyphastrea microphthalma,Persian Gulf,Delma,3,None,2014-02,Cladocopium,,,No bar shown,,123,,,114,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_04,Cyphastrea microphthalma,Persian Gulf,Delma,4,None,2012-09,Cladocopium,C06,C3-C3an-C3t,Visible,119,121,504,622,137,mec15372-fig-0003-m.jpg,,0.9834710743801653
+DE_CM_04,Cyphastrea microphthalma,Persian Gulf,Delma,4,None,2013-04,Cladocopium,C06,C3-C3an-C3t,Visible,119,120,631,749,137,mec15372-fig-0003-m.jpg,,0.9916666666666667
+DE_CM_04,Cyphastrea microphthalma,Persian Gulf,Delma,4,None,2013-09,Cladocopium,,,No bar shown,,122,,,137,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_04,Cyphastrea microphthalma,Persian Gulf,Delma,4,None,2014-02,Cladocopium,,,No bar shown,,123,,,137,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_05,Cyphastrea microphthalma,Persian Gulf,Delma,5,None,2012-09,Cladocopium,C07,C3-C3c-C3gulf-C3bs-C3b,Visible,119,121,504,622,157,mec15372-fig-0003-m.jpg,,0.9834710743801653
+DE_CM_05,Cyphastrea microphthalma,Persian Gulf,Delma,5,None,2013-04,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,119,120,631,749,157,mec15372-fig-0003-m.jpg,,0.9916666666666667
+DE_CM_05,Cyphastrea microphthalma,Persian Gulf,Delma,5,None,2013-09,Cladocopium,,,No bar shown,,122,,,157,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_05,Cyphastrea microphthalma,Persian Gulf,Delma,5,None,2014-02,Cladocopium,,,No bar shown,,123,,,157,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_06,Cyphastrea microphthalma,Persian Gulf,Delma,6,None,2012-09,Cladocopium,C06,C3-C3an-C3t,Visible,109,121,505,613,178,mec15372-fig-0003-m.jpg,,0.9008264462809917
+DE_CM_06,Cyphastrea microphthalma,Persian Gulf,Delma,6,None,2013-04,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,119,120,631,749,178,mec15372-fig-0003-m.jpg,,0.9916666666666667
+DE_CM_06,Cyphastrea microphthalma,Persian Gulf,Delma,6,None,2013-09,Cladocopium,,,No bar shown,,122,,,178,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_06,Cyphastrea microphthalma,Persian Gulf,Delma,6,None,2014-02,Cladocopium,,,No bar shown,,123,,,178,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_07,Cyphastrea microphthalma,Persian Gulf,Delma,7,None,2012-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,120,121,504,623,201,mec15372-fig-0003-m.jpg,,0.9917355371900827
+DE_CM_07,Cyphastrea microphthalma,Persian Gulf,Delma,7,None,2013-04,Cladocopium,C07,C3-C3c-C3gulf-C3bs-C3b,Visible,119,120,631,749,201,mec15372-fig-0003-m.jpg,,0.9916666666666667
+DE_CM_07,Cyphastrea microphthalma,Persian Gulf,Delma,7,None,2013-09,Cladocopium,,,No bar shown,,122,,,201,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_07,Cyphastrea microphthalma,Persian Gulf,Delma,7,None,2014-02,Cladocopium,,,No bar shown,,123,,,201,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_08,Cyphastrea microphthalma,Persian Gulf,Delma,8,None,2012-09,Cladocopium,C06,C3-C3an-C3t,Visible,119,121,504,622,222,mec15372-fig-0003-m.jpg,,0.9834710743801653
+DE_CM_08,Cyphastrea microphthalma,Persian Gulf,Delma,8,None,2013-04,Cladocopium,C06,C3-C3an-C3t,Visible,119,120,631,749,222,mec15372-fig-0003-m.jpg,,0.9916666666666667
+DE_CM_08,Cyphastrea microphthalma,Persian Gulf,Delma,8,None,2013-09,Cladocopium,,,No bar shown,,122,,,222,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_08,Cyphastrea microphthalma,Persian Gulf,Delma,8,None,2014-02,Cladocopium,,,No bar shown,,123,,,222,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_09,Cyphastrea microphthalma,Persian Gulf,Delma,9,None,2012-09,Cladocopium,C08,C3/C3c/C3bs-C3gulf,Visible,120,121,504,623,244,mec15372-fig-0003-m.jpg,,0.9917355371900827
+DE_CM_09,Cyphastrea microphthalma,Persian Gulf,Delma,9,None,2013-04,Cladocopium,C08,C3/C3c/C3bs-C3gulf,Visible,119,120,631,749,244,mec15372-fig-0003-m.jpg,,0.9916666666666667
+DE_CM_09,Cyphastrea microphthalma,Persian Gulf,Delma,9,None,2013-09,Cladocopium,,,No bar shown,,122,,,244,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_09,Cyphastrea microphthalma,Persian Gulf,Delma,9,None,2014-02,Cladocopium,,,No bar shown,,123,,,244,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_10,Cyphastrea microphthalma,Persian Gulf,Delma,10,None,2012-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,120,121,504,623,265,mec15372-fig-0003-m.jpg,,0.9917355371900827
+DE_CM_10,Cyphastrea microphthalma,Persian Gulf,Delma,10,None,2013-04,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,119,120,631,749,265,mec15372-fig-0003-m.jpg,,0.9916666666666667
+DE_CM_10,Cyphastrea microphthalma,Persian Gulf,Delma,10,None,2013-09,Cladocopium,,,No bar shown,,122,,,265,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_10,Cyphastrea microphthalma,Persian Gulf,Delma,10,None,2014-02,Cladocopium,,,No bar shown,,123,,,265,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_11,Cyphastrea microphthalma,Persian Gulf,Delma,11,None,2012-09,Cladocopium,C06,C3-C3an-C3t,Visible,119,121,504,622,286,mec15372-fig-0003-m.jpg,,0.9834710743801653
+DE_CM_11,Cyphastrea microphthalma,Persian Gulf,Delma,11,None,2013-04,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,119,120,631,749,286,mec15372-fig-0003-m.jpg,,0.9916666666666667
+DE_CM_11,Cyphastrea microphthalma,Persian Gulf,Delma,11,None,2013-09,Cladocopium,,,No bar shown,,122,,,286,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_11,Cyphastrea microphthalma,Persian Gulf,Delma,11,None,2014-02,Cladocopium,,,No bar shown,,123,,,286,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_12,Cyphastrea microphthalma,Persian Gulf,Delma,12,None,2012-09,Cladocopium,C06,C3-C3an-C3t,Visible,119,121,504,622,307,mec15372-fig-0003-m.jpg,,0.9834710743801653
+DE_CM_12,Cyphastrea microphthalma,Persian Gulf,Delma,12,None,2013-04,Cladocopium,C06,C3-C3an-C3t,Visible,119,120,631,749,307,mec15372-fig-0003-m.jpg,,0.9916666666666667
+DE_CM_12,Cyphastrea microphthalma,Persian Gulf,Delma,12,None,2013-09,Cladocopium,,,No bar shown,,122,,,307,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_CM_12,Cyphastrea microphthalma,Persian Gulf,Delma,12,None,2014-02,Cladocopium,,,No bar shown,,123,,,307,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+SA_CM_01,Cyphastrea microphthalma,Persian Gulf,Saadiyat,1,None,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,121,502,620,401,mec15372-fig-0003-m.jpg,,0.9834710743801653
+SA_CM_01,Cyphastrea microphthalma,Persian Gulf,Saadiyat,1,None,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,118,120,634,751,401,mec15372-fig-0003-m.jpg,,0.9833333333333333
+SA_CM_01,Cyphastrea microphthalma,Persian Gulf,Saadiyat,1,None,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,106,122,761,866,401,mec15372-fig-0003-m.jpg,,0.8688524590163934
+SA_CM_01,Cyphastrea microphthalma,Persian Gulf,Saadiyat,1,None,2014-02,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,123,123,893,1015,401,mec15372-fig-0003-m.jpg,,1
+SA_CM_02,Cyphastrea microphthalma,Persian Gulf,Saadiyat,2,None,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,121,502,620,422,mec15372-fig-0003-m.jpg,,0.9834710743801653
+SA_CM_02,Cyphastrea microphthalma,Persian Gulf,Saadiyat,2,None,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,120,634,752,422,mec15372-fig-0003-m.jpg,,0.9916666666666667
+SA_CM_02,Cyphastrea microphthalma,Persian Gulf,Saadiyat,2,None,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,120,122,761,880,422,mec15372-fig-0003-m.jpg,,0.9836065573770492
+SA_CM_02,Cyphastrea microphthalma,Persian Gulf,Saadiyat,2,None,2014-02,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,108,123,893,1000,422,mec15372-fig-0003-m.jpg,,0.8780487804878049
+SA_CM_03,Cyphastrea microphthalma,Persian Gulf,Saadiyat,3,Moderate,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,94,121,502,595,444,mec15372-fig-0003-m.jpg,,0.7768595041322314
+SA_CM_03,Cyphastrea microphthalma,Persian Gulf,Saadiyat,3,Moderate,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,120,634,752,444,mec15372-fig-0003-m.jpg,,0.9916666666666667
+SA_CM_03,Cyphastrea microphthalma,Persian Gulf,Saadiyat,3,Moderate,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,120,122,761,880,444,mec15372-fig-0003-m.jpg,,0.9836065573770492
+SA_CM_03,Cyphastrea microphthalma,Persian Gulf,Saadiyat,3,Moderate,2014-02,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,123,123,893,1015,444,mec15372-fig-0003-m.jpg,,1
+SA_CM_04,Cyphastrea microphthalma,Persian Gulf,Saadiyat,4,Moderate,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,79,121,502,580,465,mec15372-fig-0003-m.jpg,,0.6528925619834711
+SA_CM_04,Cyphastrea microphthalma,Persian Gulf,Saadiyat,4,Moderate,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,120,634,752,465,mec15372-fig-0003-m.jpg,,0.9916666666666667
+SA_CM_04,Cyphastrea microphthalma,Persian Gulf,Saadiyat,4,Moderate,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,122,761,879,465,mec15372-fig-0003-m.jpg,,0.9754098360655737
+SA_CM_04,Cyphastrea microphthalma,Persian Gulf,Saadiyat,4,Moderate,2014-02,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,123,123,893,1015,465,mec15372-fig-0003-m.jpg,,1
+SA_CM_05,Cyphastrea microphthalma,Persian Gulf,Saadiyat,5,Moderate,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,121,502,620,486,mec15372-fig-0003-m.jpg,,0.9834710743801653
+SA_CM_05,Cyphastrea microphthalma,Persian Gulf,Saadiyat,5,Moderate,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,120,634,752,486,mec15372-fig-0003-m.jpg,,0.9916666666666667
+SA_CM_05,Cyphastrea microphthalma,Persian Gulf,Saadiyat,5,Moderate,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,120,122,761,880,486,mec15372-fig-0003-m.jpg,,0.9836065573770492
+SA_CM_05,Cyphastrea microphthalma,Persian Gulf,Saadiyat,5,Moderate,2014-02,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,123,123,893,1015,486,mec15372-fig-0003-m.jpg,,1
+SA_CM_06,Cyphastrea microphthalma,Persian Gulf,Saadiyat,6,Moderate,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,113,121,502,614,507,mec15372-fig-0003-m.jpg,,0.9338842975206612
+SA_CM_06,Cyphastrea microphthalma,Persian Gulf,Saadiyat,6,Moderate,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,118,120,634,751,507,mec15372-fig-0003-m.jpg,,0.9833333333333333
+SA_CM_06,Cyphastrea microphthalma,Persian Gulf,Saadiyat,6,Moderate,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,120,122,761,880,507,mec15372-fig-0003-m.jpg,,0.9836065573770492
+SA_CM_06,Cyphastrea microphthalma,Persian Gulf,Saadiyat,6,Moderate,2014-02,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,123,123,893,1015,507,mec15372-fig-0003-m.jpg,,1
+SA_CM_07,Cyphastrea microphthalma,Persian Gulf,Saadiyat,7,Moderate,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,121,502,620,529,mec15372-fig-0003-m.jpg,,0.9834710743801653
+SA_CM_07,Cyphastrea microphthalma,Persian Gulf,Saadiyat,7,Moderate,2013-04,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,115,120,634,748,529,mec15372-fig-0003-m.jpg,,0.9583333333333334
+SA_CM_07,Cyphastrea microphthalma,Persian Gulf,Saadiyat,7,Moderate,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,120,122,761,880,529,mec15372-fig-0003-m.jpg,,0.9836065573770492
+SA_CM_07,Cyphastrea microphthalma,Persian Gulf,Saadiyat,7,Moderate,2014-02,Cladocopium,C08,C3/C3c/C3bs-C3gulf,Visible,123,123,893,1015,529,mec15372-fig-0003-m.jpg,,1
+SA_CM_08,Cyphastrea microphthalma,Persian Gulf,Saadiyat,8,Moderate,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,121,502,620,550,mec15372-fig-0003-m.jpg,,0.9834710743801653
+SA_CM_08,Cyphastrea microphthalma,Persian Gulf,Saadiyat,8,Moderate,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,118,120,634,751,550,mec15372-fig-0003-m.jpg,,0.9833333333333333
+SA_CM_08,Cyphastrea microphthalma,Persian Gulf,Saadiyat,8,Moderate,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,120,122,761,880,550,mec15372-fig-0003-m.jpg,,0.9836065573770492
+SA_CM_08,Cyphastrea microphthalma,Persian Gulf,Saadiyat,8,Moderate,2014-02,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,123,123,893,1015,550,mec15372-fig-0003-m.jpg,,1
+SA_CM_09,Cyphastrea microphthalma,Persian Gulf,Saadiyat,9,Severe,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,121,502,620,572,mec15372-fig-0003-m.jpg,,0.9834710743801653
+SA_CM_09,Cyphastrea microphthalma,Persian Gulf,Saadiyat,9,Severe,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,118,120,634,751,572,mec15372-fig-0003-m.jpg,,0.9833333333333333
+SA_CM_09,Cyphastrea microphthalma,Persian Gulf,Saadiyat,9,Severe,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,120,122,761,880,572,mec15372-fig-0003-m.jpg,,0.9836065573770492
+SA_CM_09,Cyphastrea microphthalma,Persian Gulf,Saadiyat,9,Severe,2014-02,Cladocopium,,,No bar shown,,123,,,572,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+SA_CM_10,Cyphastrea microphthalma,Persian Gulf,Saadiyat,10,Severe,2012-09,Cladocopium,C01,C3-C3gulf,Visible,120,121,502,621,594,mec15372-fig-0003-m.jpg,,0.9917355371900827
+SA_CM_10,Cyphastrea microphthalma,Persian Gulf,Saadiyat,10,Severe,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,86,120,634,719,594,mec15372-fig-0003-m.jpg,,0.7166666666666667
+SA_CM_10,Cyphastrea microphthalma,Persian Gulf,Saadiyat,10,Severe,2013-09,Cladocopium,C02,C3/C3gulf/C3c-C115d,Visible,120,122,761,880,594,mec15372-fig-0003-m.jpg,,0.9836065573770492
+SA_CM_10,Cyphastrea microphthalma,Persian Gulf,Saadiyat,10,Severe,2014-02,Cladocopium,C01,C3-C3gulf,Visible,123,123,893,1015,594,mec15372-fig-0003-m.jpg,,1
+RG_CM_01,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,1,None,2012-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,117,121,500,616,684,mec15372-fig-0003-m.jpg,,0.9669421487603306
+RG_CM_01,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,1,None,2013-04,Cladocopium,,,No bar shown,,120,,,684,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_01,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,1,None,2013-09,Cladocopium,,,No bar shown,,122,,,684,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_01,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,1,None,2014-02,Cladocopium,,,No bar shown,,123,,,684,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_02,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,2,None,2012-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,121,121,500,620,706,mec15372-fig-0003-m.jpg,,1
+RG_CM_02,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,2,None,2013-04,Cladocopium,,,No bar shown,,120,,,706,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_02,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,2,None,2013-09,Cladocopium,,,No bar shown,,122,,,706,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_02,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,2,None,2014-02,Cladocopium,,,No bar shown,,123,,,706,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_03,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,3,None,2012-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,120,121,500,619,728,mec15372-fig-0003-m.jpg,,0.9917355371900827
+RG_CM_03,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,3,None,2013-04,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,113,120,631,743,728,mec15372-fig-0003-m.jpg,,0.9416666666666667
+RG_CM_03,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,3,None,2013-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,122,122,758,879,728,mec15372-fig-0003-m.jpg,,1
+RG_CM_03,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,3,None,2014-02,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,123,123,893,1015,728,mec15372-fig-0003-m.jpg,,1
+RG_CM_04,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,4,None,2012-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,121,121,500,620,749,mec15372-fig-0003-m.jpg,,1
+RG_CM_04,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,4,None,2013-04,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,120,120,631,750,749,mec15372-fig-0003-m.jpg,,1
+RG_CM_04,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,4,None,2013-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,114,122,758,871,749,mec15372-fig-0003-m.jpg,,0.9344262295081968
+RG_CM_04,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,4,None,2014-02,Cladocopium,C11,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible,93,123,893,985,749,mec15372-fig-0003-m.jpg,,0.7560975609756098
+RG_CM_05,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,5,Moderate,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,93,121,501,593,770,mec15372-fig-0003-m.jpg,,0.768595041322314
+RG_CM_05,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,5,Moderate,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,112,120,631,742,770,mec15372-fig-0003-m.jpg,,0.9333333333333333
+RG_CM_05,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,5,Moderate,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,93,122,759,851,770,mec15372-fig-0003-m.jpg,,0.7622950819672131
+RG_CM_05,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,5,Moderate,2014-02,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,109,123,893,1001,770,mec15372-fig-0003-m.jpg,,0.8861788617886179
+RG_CM_06,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,6,Moderate,2012-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,121,121,500,620,792,mec15372-fig-0003-m.jpg,,1
+RG_CM_06,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,6,Moderate,2013-04,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,120,120,631,750,792,mec15372-fig-0003-m.jpg,,1
+RG_CM_06,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,6,Moderate,2013-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,121,122,759,879,792,mec15372-fig-0003-m.jpg,,0.9918032786885246
+RG_CM_06,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,6,Moderate,2014-02,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,123,123,893,1015,792,mec15372-fig-0003-m.jpg,,1
+RG_CM_07,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,7,Moderate,2012-09,Cladocopium,C11,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible,119,121,501,619,813,mec15372-fig-0003-m.jpg,,0.9834710743801653
+RG_CM_07,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,7,Moderate,2013-04,Cladocopium,C11,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible,119,120,631,749,813,mec15372-fig-0003-m.jpg,,0.9916666666666667
+RG_CM_07,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,7,Moderate,2013-09,Cladocopium,C11,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible,118,122,759,876,813,mec15372-fig-0003-m.jpg,,0.9672131147540983
+RG_CM_07,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,7,Moderate,2014-02,Cladocopium,C11,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible,113,123,893,1005,813,mec15372-fig-0003-m.jpg,,0.9186991869918699
+RG_CM_08,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,8,Moderate,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,108,121,501,608,834,mec15372-fig-0003-m.jpg,,0.8925619834710744
+RG_CM_08,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,8,Moderate,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,120,631,749,834,mec15372-fig-0003-m.jpg,,0.9916666666666667
+RG_CM_08,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,8,Moderate,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,74,122,759,832,834,mec15372-fig-0003-m.jpg,,0.6065573770491803
+RG_CM_08,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,8,Moderate,2014-02,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,95,123,893,987,834,mec15372-fig-0003-m.jpg,,0.7723577235772358
+RG_CM_09,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,9,Moderate,2012-09,Cladocopium,C11,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible,119,121,501,619,856,mec15372-fig-0003-m.jpg,,0.9834710743801653
+RG_CM_09,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,9,Moderate,2013-04,Cladocopium,C11,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible,119,120,631,749,856,mec15372-fig-0003-m.jpg,,0.9916666666666667
+RG_CM_09,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,9,Moderate,2013-09,Cladocopium,C11,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible,94,122,759,852,856,mec15372-fig-0003-m.jpg,,0.7704918032786885
+RG_CM_09,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,9,Moderate,2014-02,Cladocopium,C11,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible,123,123,893,1015,856,mec15372-fig-0003-m.jpg,,1
+RG_CM_10,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,10,Moderate,2012-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,121,121,500,620,878,mec15372-fig-0003-m.jpg,,1
+RG_CM_10,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,10,Moderate,2013-04,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,120,120,631,750,878,mec15372-fig-0003-m.jpg,,1
+RG_CM_10,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,10,Moderate,2013-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,121,122,759,879,878,mec15372-fig-0003-m.jpg,,0.9918032786885246
+RG_CM_10,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,10,Moderate,2014-02,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,122,123,893,1014,878,mec15372-fig-0003-m.jpg,,0.991869918699187
+RG_CM_11,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,11,Moderate,2012-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,121,121,500,620,899,mec15372-fig-0003-m.jpg,,1
+RG_CM_11,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,11,Moderate,2013-04,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,118,120,631,748,899,mec15372-fig-0003-m.jpg,,0.9833333333333333
+RG_CM_11,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,11,Moderate,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,109,122,759,867,899,mec15372-fig-0003-m.jpg,,0.8934426229508197
+RG_CM_11,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,11,Moderate,2014-02,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,123,123,893,1015,899,mec15372-fig-0003-m.jpg,,1
+RG_CM_12,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,12,Severe,2012-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,100,121,500,599,921,mec15372-fig-0003-m.jpg,,0.8264462809917356
+RG_CM_12,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,12,Severe,2013-04,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,110,120,631,740,921,mec15372-fig-0003-m.jpg,,0.9166666666666666
+RG_CM_12,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,12,Severe,2013-09,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,100,122,759,858,921,mec15372-fig-0003-m.jpg,,0.819672131147541
+RG_CM_12,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,12,Severe,2014-02,Cladocopium,,,No bar shown,,123,,,921,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_13,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,13,Severe,2012-09,Cladocopium,C11,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible,94,121,501,594,942,mec15372-fig-0003-m.jpg,,0.7768595041322314
+RG_CM_13,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,13,Severe,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,115,120,631,745,942,mec15372-fig-0003-m.jpg,,0.9583333333333334
+RG_CM_13,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,13,Severe,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,112,122,759,870,942,mec15372-fig-0003-m.jpg,,0.9180327868852459
+RG_CM_13,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,13,Severe,2014-02,Cladocopium,,,No bar shown,,123,,,942,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_14,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,14,Severe,2012-09,Cladocopium,C11,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible,119,121,501,619,963,mec15372-fig-0003-m.jpg,,0.9834710743801653
+RG_CM_14,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,14,Severe,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,119,120,631,749,963,mec15372-fig-0003-m.jpg,,0.9916666666666667
+RG_CM_14,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,14,Severe,2013-09,Cladocopium,C10,C3-C3gulf-C3c-C3l-C83-C3bs,Visible,121,122,759,879,963,mec15372-fig-0003-m.jpg,,0.9918032786885246
+RG_CM_14,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,14,Severe,2014-02,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,123,123,893,1015,963,mec15372-fig-0003-m.jpg,,1
+RG_CM_15,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,15,Severe,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,98,121,501,598,984,mec15372-fig-0003-m.jpg,,0.8099173553719008
+RG_CM_15,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,15,Severe,2013-04,Cladocopium,,,No bar shown,,120,,,984,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_15,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,15,Severe,2013-09,Cladocopium,,,No bar shown,,122,,,984,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_15,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,15,Severe,2014-02,Cladocopium,,,No bar shown,,123,,,984,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_16,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,16,Severe,2012-09,Cladocopium,C10,C3-C3gulf-C3c-C3l-C83-C3bs,Visible,119,121,501,619,1006,mec15372-fig-0003-m.jpg,,0.9834710743801653
+RG_CM_16,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,16,Severe,2013-04,Cladocopium,C10,C3-C3gulf-C3c-C3l-C83-C3bs,Visible,119,120,631,749,1006,mec15372-fig-0003-m.jpg,,0.9916666666666667
+RG_CM_16,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,16,Severe,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,93,122,759,851,1006,mec15372-fig-0003-m.jpg,,0.7622950819672131
+RG_CM_16,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,16,Severe,2014-02,Cladocopium,,,No bar shown,,123,,,1006,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_17,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,17,Severe,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,100,121,501,600,1027,mec15372-fig-0003-m.jpg,,0.8264462809917356
+RG_CM_17,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,17,Severe,2013-04,Cladocopium,C10,C3-C3gulf-C3c-C3l-C83-C3bs,Visible,119,120,631,749,1027,mec15372-fig-0003-m.jpg,,0.9916666666666667
+RG_CM_17,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,17,Severe,2013-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,121,122,759,879,1027,mec15372-fig-0003-m.jpg,,0.9918032786885246
+RG_CM_17,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,17,Severe,2014-02,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,123,123,893,1015,1027,mec15372-fig-0003-m.jpg,,1
+RG_CM_18,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,18,Severe,2012-09,Cladocopium,C11,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible,103,121,501,603,1049,mec15372-fig-0003-m.jpg,,0.8512396694214877
+RG_CM_18,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,18,Severe,2013-04,Cladocopium,C12,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible,120,120,631,750,1049,mec15372-fig-0003-m.jpg,,1
+RG_CM_18,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,18,Severe,2013-09,Cladocopium,,,No bar shown,,122,,,1049,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_18,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,18,Severe,2014-02,Cladocopium,,,No bar shown,,123,,,1049,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_19,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,19,Severe,2012-09,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,88,121,501,588,1070,mec15372-fig-0003-m.jpg,,0.7272727272727273
+RG_CM_19,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,19,Severe,2013-04,Cladocopium,C09,C3-C3gulf-C3c-C3am-C3aj,Visible,114,120,631,744,1070,mec15372-fig-0003-m.jpg,,0.95
+RG_CM_19,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,19,Severe,2013-09,Cladocopium,,,No bar shown,,122,,,1070,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+RG_CM_19,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,19,Severe,2014-02,Cladocopium,,,No bar shown,,123,,,1070,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_01,Platygyra daedalea,Persian Gulf,Delma,1,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,123,124,1069,1191,71,mec15372-fig-0003-m.jpg,,0.9919354838709677
+DE_PD_01,Platygyra daedalea,Persian Gulf,Delma,1,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,123,125,1199,1321,71,mec15372-fig-0003-m.jpg,,0.984
+DE_PD_01,Platygyra daedalea,Persian Gulf,Delma,1,None,2013-09,Cladocopium,,,No bar shown,,123,,,71,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_01,Platygyra daedalea,Persian Gulf,Delma,1,None,2014-02,Cladocopium,,,No bar shown,,124,,,71,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_02,Platygyra daedalea,Persian Gulf,Delma,2,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,115,124,1069,1183,93,mec15372-fig-0003-m.jpg,,0.9274193548387096
+DE_PD_02,Platygyra daedalea,Persian Gulf,Delma,2,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,124,125,1199,1322,93,mec15372-fig-0003-m.jpg,,0.992
+DE_PD_02,Platygyra daedalea,Persian Gulf,Delma,2,None,2013-09,Cladocopium,,,No bar shown,,123,,,93,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_02,Platygyra daedalea,Persian Gulf,Delma,2,None,2014-02,Cladocopium,,,No bar shown,,124,,,93,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_03,Platygyra daedalea,Persian Gulf,Delma,3,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,115,124,1069,1183,114,mec15372-fig-0003-m.jpg,,0.9274193548387096
+DE_PD_03,Platygyra daedalea,Persian Gulf,Delma,3,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,123,125,1199,1321,114,mec15372-fig-0003-m.jpg,,0.984
+DE_PD_03,Platygyra daedalea,Persian Gulf,Delma,3,None,2013-09,Cladocopium,,,No bar shown,,123,,,114,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_03,Platygyra daedalea,Persian Gulf,Delma,3,None,2014-02,Cladocopium,,,No bar shown,,124,,,114,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_04,Platygyra daedalea,Persian Gulf,Delma,4,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,122,124,1069,1190,135,mec15372-fig-0003-m.jpg,,0.9838709677419355
+DE_PD_04,Platygyra daedalea,Persian Gulf,Delma,4,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,120,125,1199,1318,135,mec15372-fig-0003-m.jpg,,0.96
+DE_PD_04,Platygyra daedalea,Persian Gulf,Delma,4,None,2013-09,Cladocopium,,,No bar shown,,123,,,135,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_04,Platygyra daedalea,Persian Gulf,Delma,4,None,2014-02,Cladocopium,,,No bar shown,,124,,,135,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_05,Platygyra daedalea,Persian Gulf,Delma,5,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,119,124,1069,1187,156,mec15372-fig-0003-m.jpg,,0.9596774193548387
+DE_PD_05,Platygyra daedalea,Persian Gulf,Delma,5,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,106,125,1199,1304,156,mec15372-fig-0003-m.jpg,,0.848
+DE_PD_05,Platygyra daedalea,Persian Gulf,Delma,5,None,2013-09,Cladocopium,,,No bar shown,,123,,,156,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_05,Platygyra daedalea,Persian Gulf,Delma,5,None,2014-02,Cladocopium,,,No bar shown,,124,,,156,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_06,Platygyra daedalea,Persian Gulf,Delma,6,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,123,124,1069,1191,177,mec15372-fig-0003-m.jpg,,0.9919354838709677
+DE_PD_06,Platygyra daedalea,Persian Gulf,Delma,6,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,104,125,1199,1302,177,mec15372-fig-0003-m.jpg,,0.832
+DE_PD_06,Platygyra daedalea,Persian Gulf,Delma,6,None,2013-09,Cladocopium,,,No bar shown,,123,,,177,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_06,Platygyra daedalea,Persian Gulf,Delma,6,None,2014-02,Cladocopium,,,No bar shown,,124,,,177,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_07,Platygyra daedalea,Persian Gulf,Delma,7,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,122,124,1069,1190,198,mec15372-fig-0003-m.jpg,,0.9838709677419355
+DE_PD_07,Platygyra daedalea,Persian Gulf,Delma,7,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,124,125,1199,1322,198,mec15372-fig-0003-m.jpg,,0.992
+DE_PD_07,Platygyra daedalea,Persian Gulf,Delma,7,None,2013-09,Cladocopium,,,No bar shown,,123,,,198,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_07,Platygyra daedalea,Persian Gulf,Delma,7,None,2014-02,Cladocopium,,,No bar shown,,124,,,198,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_08,Platygyra daedalea,Persian Gulf,Delma,8,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,122,124,1069,1190,220,mec15372-fig-0003-m.jpg,,0.9838709677419355
+DE_PD_08,Platygyra daedalea,Persian Gulf,Delma,8,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,124,125,1199,1322,220,mec15372-fig-0003-m.jpg,,0.992
+DE_PD_08,Platygyra daedalea,Persian Gulf,Delma,8,None,2013-09,Cladocopium,,,No bar shown,,123,,,220,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_08,Platygyra daedalea,Persian Gulf,Delma,8,None,2014-02,Cladocopium,,,No bar shown,,124,,,220,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_09,Platygyra daedalea,Persian Gulf,Delma,9,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,122,124,1069,1190,241,mec15372-fig-0003-m.jpg,,0.9838709677419355
+DE_PD_09,Platygyra daedalea,Persian Gulf,Delma,9,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,124,125,1199,1322,241,mec15372-fig-0003-m.jpg,,0.992
+DE_PD_09,Platygyra daedalea,Persian Gulf,Delma,9,None,2013-09,Cladocopium,,,No bar shown,,123,,,241,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_09,Platygyra daedalea,Persian Gulf,Delma,9,None,2014-02,Cladocopium,,,No bar shown,,124,,,241,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_10,Platygyra daedalea,Persian Gulf,Delma,10,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,123,124,1069,1191,262,mec15372-fig-0003-m.jpg,,0.9919354838709677
+DE_PD_10,Platygyra daedalea,Persian Gulf,Delma,10,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,123,125,1199,1321,262,mec15372-fig-0003-m.jpg,,0.984
+DE_PD_10,Platygyra daedalea,Persian Gulf,Delma,10,None,2013-09,Cladocopium,,,No bar shown,,123,,,262,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_10,Platygyra daedalea,Persian Gulf,Delma,10,None,2014-02,Cladocopium,,,No bar shown,,124,,,262,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_11,Platygyra daedalea,Persian Gulf,Delma,11,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,123,124,1069,1191,283,mec15372-fig-0003-m.jpg,,0.9919354838709677
+DE_PD_11,Platygyra daedalea,Persian Gulf,Delma,11,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,124,125,1199,1322,283,mec15372-fig-0003-m.jpg,,0.992
+DE_PD_11,Platygyra daedalea,Persian Gulf,Delma,11,None,2013-09,Cladocopium,,,No bar shown,,123,,,283,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_11,Platygyra daedalea,Persian Gulf,Delma,11,None,2014-02,Cladocopium,,,No bar shown,,124,,,283,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_12,Platygyra daedalea,Persian Gulf,Delma,12,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,123,124,1069,1191,304,mec15372-fig-0003-m.jpg,,0.9919354838709677
+DE_PD_12,Platygyra daedalea,Persian Gulf,Delma,12,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,123,125,1199,1321,304,mec15372-fig-0003-m.jpg,,0.984
+DE_PD_12,Platygyra daedalea,Persian Gulf,Delma,12,None,2013-09,Cladocopium,,,No bar shown,,123,,,304,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_12,Platygyra daedalea,Persian Gulf,Delma,12,None,2014-02,Cladocopium,,,No bar shown,,124,,,304,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_13,Platygyra daedalea,Persian Gulf,Delma,13,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,122,124,1069,1190,327,mec15372-fig-0003-m.jpg,,0.9838709677419355
+DE_PD_13,Platygyra daedalea,Persian Gulf,Delma,13,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,124,125,1199,1322,327,mec15372-fig-0003-m.jpg,,0.992
+DE_PD_13,Platygyra daedalea,Persian Gulf,Delma,13,None,2013-09,Cladocopium,,,No bar shown,,123,,,327,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_13,Platygyra daedalea,Persian Gulf,Delma,13,None,2014-02,Cladocopium,,,No bar shown,,124,,,327,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_14,Platygyra daedalea,Persian Gulf,Delma,14,None,2012-09,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,123,124,1069,1191,347,mec15372-fig-0003-m.jpg,,0.9919354838709677
+DE_PD_14,Platygyra daedalea,Persian Gulf,Delma,14,None,2013-04,Cladocopium,C13,C3/C3u-C3gulf-C3c,Visible,124,125,1199,1322,347,mec15372-fig-0003-m.jpg,,0.992
+DE_PD_14,Platygyra daedalea,Persian Gulf,Delma,14,None,2013-09,Cladocopium,,,No bar shown,,123,,,347,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DE_PD_14,Platygyra daedalea,Persian Gulf,Delma,14,None,2014-02,Cladocopium,,,No bar shown,,124,,,347,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+SA_PD_01,Platygyra daedalea,Persian Gulf,Saadiyat,1,None,2012-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,122,124,1070,1191,397,mec15372-fig-0003-m.jpg,,0.9838709677419355
+SA_PD_01,Platygyra daedalea,Persian Gulf,Saadiyat,1,None,2013-04,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,116,125,1201,1316,397,mec15372-fig-0003-m.jpg,,0.928
+SA_PD_01,Platygyra daedalea,Persian Gulf,Saadiyat,1,None,2013-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,112,123,1334,1445,397,mec15372-fig-0003-m.jpg,,0.9105691056910569
+SA_PD_01,Platygyra daedalea,Persian Gulf,Saadiyat,1,None,2014-02,Cladocopium,,,No bar shown,,124,,,397,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+SA_PD_02,Platygyra daedalea,Persian Gulf,Saadiyat,2,Moderate,2012-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,122,124,1070,1191,419,mec15372-fig-0003-m.jpg,,0.9838709677419355
+SA_PD_02,Platygyra daedalea,Persian Gulf,Saadiyat,2,Moderate,2013-04,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,114,125,1201,1314,419,mec15372-fig-0003-m.jpg,,0.912
+SA_PD_02,Platygyra daedalea,Persian Gulf,Saadiyat,2,Moderate,2013-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,122,123,1334,1455,419,mec15372-fig-0003-m.jpg,,0.991869918699187
+SA_PD_02,Platygyra daedalea,Persian Gulf,Saadiyat,2,Moderate,2014-02,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,121,124,1465,1585,419,mec15372-fig-0003-m.jpg,,0.9758064516129032
+SA_PD_03,Platygyra daedalea,Persian Gulf,Saadiyat,3,Moderate,2012-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,122,124,1070,1191,440,mec15372-fig-0003-m.jpg,,0.9838709677419355
+SA_PD_03,Platygyra daedalea,Persian Gulf,Saadiyat,3,Moderate,2013-04,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,124,125,1201,1324,440,mec15372-fig-0003-m.jpg,,0.992
+SA_PD_03,Platygyra daedalea,Persian Gulf,Saadiyat,3,Moderate,2013-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,123,123,1334,1456,440,mec15372-fig-0003-m.jpg,,1
+SA_PD_03,Platygyra daedalea,Persian Gulf,Saadiyat,3,Moderate,2014-02,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,123,124,1465,1587,440,mec15372-fig-0003-m.jpg,,0.9919354838709677
+SA_PD_04,Platygyra daedalea,Persian Gulf,Saadiyat,4,Moderate,2012-09,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,123,124,1069,1191,462,mec15372-fig-0003-m.jpg,,0.9919354838709677
+SA_PD_04,Platygyra daedalea,Persian Gulf,Saadiyat,4,Moderate,2013-04,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,124,125,1201,1324,462,mec15372-fig-0003-m.jpg,,0.992
+SA_PD_04,Platygyra daedalea,Persian Gulf,Saadiyat,4,Moderate,2013-09,Cladocopium,,,No bar shown,,123,,,462,mec15372-fig-0003-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+SA_PD_04,Platygyra daedalea,Persian Gulf,Saadiyat,4,Moderate,2014-02,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,123,124,1465,1587,462,mec15372-fig-0003-m.jpg,,0.9919354838709677
+SA_PD_05,Platygyra daedalea,Persian Gulf,Saadiyat,5,Moderate,2012-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,122,124,1070,1191,483,mec15372-fig-0003-m.jpg,,0.9838709677419355
+SA_PD_05,Platygyra daedalea,Persian Gulf,Saadiyat,5,Moderate,2013-04,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,124,125,1201,1324,483,mec15372-fig-0003-m.jpg,,0.992
+SA_PD_05,Platygyra daedalea,Persian Gulf,Saadiyat,5,Moderate,2013-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,123,123,1334,1456,483,mec15372-fig-0003-m.jpg,,1
+SA_PD_05,Platygyra daedalea,Persian Gulf,Saadiyat,5,Moderate,2014-02,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,123,124,1465,1587,483,mec15372-fig-0003-m.jpg,,0.9919354838709677
+SA_PD_06,Platygyra daedalea,Persian Gulf,Saadiyat,6,Moderate,2012-09,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,123,124,1069,1191,504,mec15372-fig-0003-m.jpg,,0.9919354838709677
+SA_PD_06,Platygyra daedalea,Persian Gulf,Saadiyat,6,Moderate,2013-04,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,124,125,1201,1324,504,mec15372-fig-0003-m.jpg,,0.992
+SA_PD_06,Platygyra daedalea,Persian Gulf,Saadiyat,6,Moderate,2013-09,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,123,123,1334,1456,504,mec15372-fig-0003-m.jpg,,1
+SA_PD_06,Platygyra daedalea,Persian Gulf,Saadiyat,6,Moderate,2014-02,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,123,124,1465,1587,504,mec15372-fig-0003-m.jpg,,0.9919354838709677
+SA_PD_07,Platygyra daedalea,Persian Gulf,Saadiyat,7,Severe,2012-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,111,124,1069,1179,525,mec15372-fig-0003-m.jpg,,0.8951612903225806
+SA_PD_07,Platygyra daedalea,Persian Gulf,Saadiyat,7,Severe,2013-04,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,118,125,1201,1318,525,mec15372-fig-0003-m.jpg,,0.944
+SA_PD_07,Platygyra daedalea,Persian Gulf,Saadiyat,7,Severe,2013-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,119,123,1334,1452,525,mec15372-fig-0003-m.jpg,,0.967479674796748
+SA_PD_07,Platygyra daedalea,Persian Gulf,Saadiyat,7,Severe,2014-02,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,84,124,1465,1548,525,mec15372-fig-0003-m.jpg,,0.6774193548387096
+SA_PD_08,Platygyra daedalea,Persian Gulf,Saadiyat,8,Severe,2012-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,122,124,1070,1191,546,mec15372-fig-0003-m.jpg,,0.9838709677419355
+SA_PD_08,Platygyra daedalea,Persian Gulf,Saadiyat,8,Severe,2013-04,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,124,125,1201,1324,546,mec15372-fig-0003-m.jpg,,0.992
+SA_PD_08,Platygyra daedalea,Persian Gulf,Saadiyat,8,Severe,2013-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,123,123,1334,1456,546,mec15372-fig-0003-m.jpg,,1
+SA_PD_08,Platygyra daedalea,Persian Gulf,Saadiyat,8,Severe,2014-02,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,123,124,1465,1587,546,mec15372-fig-0003-m.jpg,,0.9919354838709677
+SA_PD_09,Platygyra daedalea,Persian Gulf,Saadiyat,9,Severe,2012-09,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,116,124,1069,1184,568,mec15372-fig-0003-m.jpg,,0.9354838709677419
+SA_PD_09,Platygyra daedalea,Persian Gulf,Saadiyat,9,Severe,2013-04,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,124,125,1201,1324,568,mec15372-fig-0003-m.jpg,,0.992
+SA_PD_09,Platygyra daedalea,Persian Gulf,Saadiyat,9,Severe,2013-09,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,120,123,1334,1453,568,mec15372-fig-0003-m.jpg,,0.975609756097561
+SA_PD_09,Platygyra daedalea,Persian Gulf,Saadiyat,9,Severe,2014-02,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,123,124,1465,1587,568,mec15372-fig-0003-m.jpg,,0.9919354838709677
+SA_PD_10,Platygyra daedalea,Persian Gulf,Saadiyat,10,Severe,2012-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,122,124,1070,1191,589,mec15372-fig-0003-m.jpg,,0.9838709677419355
+SA_PD_10,Platygyra daedalea,Persian Gulf,Saadiyat,10,Severe,2013-04,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,124,125,1201,1324,589,mec15372-fig-0003-m.jpg,,0.992
+SA_PD_10,Platygyra daedalea,Persian Gulf,Saadiyat,10,Severe,2013-09,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,123,123,1334,1456,589,mec15372-fig-0003-m.jpg,,1
+SA_PD_10,Platygyra daedalea,Persian Gulf,Saadiyat,10,Severe,2014-02,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,123,124,1465,1587,589,mec15372-fig-0003-m.jpg,,0.9919354838709677
+SA_PD_11,Platygyra daedalea,Persian Gulf,Saadiyat,11,Severe,2012-09,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,116,124,1069,1184,610,mec15372-fig-0003-m.jpg,,0.9354838709677419
+SA_PD_11,Platygyra daedalea,Persian Gulf,Saadiyat,11,Severe,2013-04,Cladocopium,C14,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible,124,125,1201,1324,610,mec15372-fig-0003-m.jpg,,0.992
+SA_PD_11,Platygyra daedalea,Persian Gulf,Saadiyat,11,Severe,2013-09,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,123,123,1334,1456,610,mec15372-fig-0003-m.jpg,,1
+SA_PD_11,Platygyra daedalea,Persian Gulf,Saadiyat,11,Severe,2014-02,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,123,124,1465,1587,610,mec15372-fig-0003-m.jpg,,0.9919354838709677
+SA_PD_12,Platygyra daedalea,Persian Gulf,Saadiyat,12,Severe,2012-09,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,116,124,1069,1184,631,mec15372-fig-0003-m.jpg,,0.9354838709677419
+SA_PD_12,Platygyra daedalea,Persian Gulf,Saadiyat,12,Severe,2013-04,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,124,125,1201,1324,631,mec15372-fig-0003-m.jpg,,0.992
+SA_PD_12,Platygyra daedalea,Persian Gulf,Saadiyat,12,Severe,2013-09,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,123,123,1334,1456,631,mec15372-fig-0003-m.jpg,,1
+SA_PD_12,Platygyra daedalea,Persian Gulf,Saadiyat,12,Severe,2014-02,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,123,124,1465,1587,631,mec15372-fig-0003-m.jpg,,0.9919354838709677
+RG_PD_01,Platygyra daedalea,Persian Gulf,Ras Ghanada,1,Moderate,2012-09,Cladocopium,C16,C3-C3gulf-C115b-C3ai-C3d-C18a,Visible,49,124,1068,1116,684,mec15372-fig-0003-m.jpg,,0.3951612903225806
+RG_PD_01,Platygyra daedalea,Persian Gulf,Ras Ghanada,1,Moderate,2013-04,Cladocopium,C16,C3-C3gulf-C115b-C3ai-C3d-C18a,Visible,111,125,1200,1310,684,mec15372-fig-0003-m.jpg,,0.888
+RG_PD_01,Platygyra daedalea,Persian Gulf,Ras Ghanada,1,Moderate,2013-09,Cladocopium,C15,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible,99,123,1334,1432,684,mec15372-fig-0003-m.jpg,,0.8048780487804879
+RG_PD_01,Platygyra daedalea,Persian Gulf,Ras Ghanada,1,Moderate,2014-02,Cladocopium,C16,C3-C3gulf-C115b-C3ai-C3d-C18a,Visible,123,124,1464,1586,684,mec15372-fig-0003-m.jpg,,0.9919354838709677
+RG_PD_02,Platygyra daedalea,Persian Gulf,Ras Ghanada,2,Moderate,2012-09,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,70,124,1068,1137,705,mec15372-fig-0003-m.jpg,,0.5645161290322581
+RG_PD_02,Platygyra daedalea,Persian Gulf,Ras Ghanada,2,Moderate,2013-04,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,124,125,1200,1323,705,mec15372-fig-0003-m.jpg,,0.992
+RG_PD_02,Platygyra daedalea,Persian Gulf,Ras Ghanada,2,Moderate,2013-09,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,123,123,1334,1456,705,mec15372-fig-0003-m.jpg,,1
+RG_PD_02,Platygyra daedalea,Persian Gulf,Ras Ghanada,2,Moderate,2014-02,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,123,124,1464,1586,705,mec15372-fig-0003-m.jpg,,0.9919354838709677
+RG_PD_03,Platygyra daedalea,Persian Gulf,Ras Ghanada,3,Moderate,2012-09,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,123,124,1068,1190,727,mec15372-fig-0003-m.jpg,,0.9919354838709677
+RG_PD_03,Platygyra daedalea,Persian Gulf,Ras Ghanada,3,Moderate,2013-04,Cladocopium,C19,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible,125,125,1200,1324,727,mec15372-fig-0003-m.jpg,,1
+RG_PD_03,Platygyra daedalea,Persian Gulf,Ras Ghanada,3,Moderate,2013-09,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,123,123,1334,1456,727,mec15372-fig-0003-m.jpg,,1
+RG_PD_03,Platygyra daedalea,Persian Gulf,Ras Ghanada,3,Moderate,2014-02,Cladocopium,C19,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible,124,124,1464,1587,727,mec15372-fig-0003-m.jpg,,1
+RG_PD_04,Platygyra daedalea,Persian Gulf,Ras Ghanada,4,Moderate,2012-09,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,63,124,1068,1130,747,mec15372-fig-0003-m.jpg,,0.5080645161290323
+RG_PD_04,Platygyra daedalea,Persian Gulf,Ras Ghanada,4,Moderate,2013-04,Cladocopium,C01,C3-C3gulf,Visible,124,125,1200,1323,747,mec15372-fig-0003-m.jpg,,0.992
+RG_PD_04,Platygyra daedalea,Persian Gulf,Ras Ghanada,4,Moderate,2013-09,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,123,123,1334,1456,747,mec15372-fig-0003-m.jpg,,1
+RG_PD_04,Platygyra daedalea,Persian Gulf,Ras Ghanada,4,Moderate,2014-02,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,123,124,1464,1586,747,mec15372-fig-0003-m.jpg,,0.9919354838709677
+RG_PD_05,Platygyra daedalea,Persian Gulf,Ras Ghanada,5,Moderate,2012-09,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,116,124,1068,1183,768,mec15372-fig-0003-m.jpg,,0.9354838709677419
+RG_PD_05,Platygyra daedalea,Persian Gulf,Ras Ghanada,5,Moderate,2013-04,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,124,125,1200,1323,768,mec15372-fig-0003-m.jpg,,0.992
+RG_PD_05,Platygyra daedalea,Persian Gulf,Ras Ghanada,5,Moderate,2013-09,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,123,123,1334,1456,768,mec15372-fig-0003-m.jpg,,1
+RG_PD_05,Platygyra daedalea,Persian Gulf,Ras Ghanada,5,Moderate,2014-02,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,123,124,1464,1586,768,mec15372-fig-0003-m.jpg,,0.9919354838709677
+RG_PD_06,Platygyra daedalea,Persian Gulf,Ras Ghanada,6,Moderate,2012-09,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,55,124,1068,1122,790,mec15372-fig-0003-m.jpg,,0.4435483870967742
+RG_PD_06,Platygyra daedalea,Persian Gulf,Ras Ghanada,6,Moderate,2013-04,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,124,125,1200,1323,790,mec15372-fig-0003-m.jpg,,0.992
+RG_PD_06,Platygyra daedalea,Persian Gulf,Ras Ghanada,6,Moderate,2013-09,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,119,123,1334,1452,790,mec15372-fig-0003-m.jpg,,0.967479674796748
+RG_PD_06,Platygyra daedalea,Persian Gulf,Ras Ghanada,6,Moderate,2014-02,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,123,124,1464,1586,790,mec15372-fig-0003-m.jpg,,0.9919354838709677
+RG_PD_07,Platygyra daedalea,Persian Gulf,Ras Ghanada,7,Severe,2012-09,Cladocopium,C19,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible,124,124,1068,1191,811,mec15372-fig-0003-m.jpg,,1
+RG_PD_07,Platygyra daedalea,Persian Gulf,Ras Ghanada,7,Severe,2013-04,Cladocopium,C19,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible,125,125,1200,1324,811,mec15372-fig-0003-m.jpg,,1
+RG_PD_07,Platygyra daedalea,Persian Gulf,Ras Ghanada,7,Severe,2013-09,Cladocopium,C19,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible,123,123,1334,1456,811,mec15372-fig-0003-m.jpg,,1
+RG_PD_07,Platygyra daedalea,Persian Gulf,Ras Ghanada,7,Severe,2014-02,Cladocopium,C19,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible,124,124,1464,1587,811,mec15372-fig-0003-m.jpg,,1
+RG_PD_08,Platygyra daedalea,Persian Gulf,Ras Ghanada,8,Severe,2012-09,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,105,124,1068,1172,832,mec15372-fig-0003-m.jpg,,0.8467741935483871
+RG_PD_08,Platygyra daedalea,Persian Gulf,Ras Ghanada,8,Severe,2013-04,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,124,125,1200,1323,832,mec15372-fig-0003-m.jpg,,0.992
+RG_PD_08,Platygyra daedalea,Persian Gulf,Ras Ghanada,8,Severe,2013-09,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,111,123,1334,1444,832,mec15372-fig-0003-m.jpg,,0.9024390243902439
+RG_PD_08,Platygyra daedalea,Persian Gulf,Ras Ghanada,8,Severe,2014-02,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,107,124,1464,1570,832,mec15372-fig-0003-m.jpg,,0.8629032258064516
+RG_PD_09,Platygyra daedalea,Persian Gulf,Ras Ghanada,9,Severe,2012-09,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,111,124,1068,1178,853,mec15372-fig-0003-m.jpg,,0.8951612903225806
+RG_PD_09,Platygyra daedalea,Persian Gulf,Ras Ghanada,9,Severe,2013-04,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,107,125,1200,1306,853,mec15372-fig-0003-m.jpg,,0.856
+RG_PD_09,Platygyra daedalea,Persian Gulf,Ras Ghanada,9,Severe,2013-09,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,109,123,1334,1442,853,mec15372-fig-0003-m.jpg,,0.8861788617886179
+RG_PD_09,Platygyra daedalea,Persian Gulf,Ras Ghanada,9,Severe,2014-02,Cladocopium,C17,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible,123,124,1464,1586,853,mec15372-fig-0003-m.jpg,,0.9919354838709677
+RG_PD_10,Platygyra daedalea,Persian Gulf,Ras Ghanada,10,Severe,2012-09,Cladocopium,C19,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible,96,124,1068,1163,874,mec15372-fig-0003-m.jpg,,0.7741935483870968
+RG_PD_10,Platygyra daedalea,Persian Gulf,Ras Ghanada,10,Severe,2013-04,Cladocopium,C19,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible,125,125,1200,1324,874,mec15372-fig-0003-m.jpg,,1
+RG_PD_10,Platygyra daedalea,Persian Gulf,Ras Ghanada,10,Severe,2013-09,Cladocopium,C19,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible,123,123,1334,1456,874,mec15372-fig-0003-m.jpg,,1
+RG_PD_10,Platygyra daedalea,Persian Gulf,Ras Ghanada,10,Severe,2014-02,Cladocopium,C19,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible,120,124,1464,1583,874,mec15372-fig-0003-m.jpg,,0.967741935483871
+RG_PD_11,Platygyra daedalea,Persian Gulf,Ras Ghanada,11,Severe,2012-09,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,120,124,1068,1187,896,mec15372-fig-0003-m.jpg,,0.967741935483871
+RG_PD_11,Platygyra daedalea,Persian Gulf,Ras Ghanada,11,Severe,2013-04,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,124,125,1200,1323,896,mec15372-fig-0003-m.jpg,,0.992
+RG_PD_11,Platygyra daedalea,Persian Gulf,Ras Ghanada,11,Severe,2013-09,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,123,123,1334,1456,896,mec15372-fig-0003-m.jpg,,1
+RG_PD_11,Platygyra daedalea,Persian Gulf,Ras Ghanada,11,Severe,2014-02,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,123,124,1464,1586,896,mec15372-fig-0003-m.jpg,,0.9919354838709677
+RG_PD_12,Platygyra daedalea,Persian Gulf,Ras Ghanada,12,Severe,2012-09,Cladocopium,C16,C3-C3gulf-C115b-C3ai-C3d-C18a,Visible,123,124,1068,1190,917,mec15372-fig-0003-m.jpg,,0.9919354838709677
+RG_PD_12,Platygyra daedalea,Persian Gulf,Ras Ghanada,12,Severe,2013-04,Cladocopium,C16,C3-C3gulf-C115b-C3ai-C3d-C18a,Visible,124,125,1200,1323,917,mec15372-fig-0003-m.jpg,,0.992
+RG_PD_12,Platygyra daedalea,Persian Gulf,Ras Ghanada,12,Severe,2013-09,Cladocopium,C18,C3-C3gulf-C3ap-C115b-C3ai,Visible,123,123,1334,1456,917,mec15372-fig-0003-m.jpg,,1
+RG_PD_12,Platygyra daedalea,Persian Gulf,Ras Ghanada,12,Severe,2014-02,Cladocopium,C16,C3-C3gulf-C115b-C3ai-C3d-C18a,Visible,122,124,1464,1585,917,mec15372-fig-0003-m.jpg,,0.9838709677419355
+DA_AD_01,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2012-09,Durusdinium,D03,D5-D4a-D4-D2-D5d,Visible,135,135,60,194,77,mec15372-fig-0004-m.jpg,,1
+DA_AD_02,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2012-09,Durusdinium,D01,D5-D4-D4a-D2-D5d-D5g-D5h,Visible,134,135,60,193,97,mec15372-fig-0004-m.jpg,,0.9925925925925926
+DA_AD_03,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2012-09,Durusdinium,D02,D5-D5a-D4-D4a,Visible,135,135,60,194,119,mec15372-fig-0004-m.jpg,,1
+DA_AD_04,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2012-09,Durusdinium,D03,D5-D4a-D4-D2-D5d,Visible,135,135,60,194,140,mec15372-fig-0004-m.jpg,,1
+DA_AD_05,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2012-09,Durusdinium,D01,D5-D4-D4a-D2-D5d-D5g-D5h,Visible,134,135,60,193,161,mec15372-fig-0004-m.jpg,,0.9925925925925926
+DA_AD_06,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2012-09,Durusdinium,D02,D5-D5a-D4-D4a,Visible,135,135,60,194,182,mec15372-fig-0004-m.jpg,,1
+DA_AD_07,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2012-09,Durusdinium,D01,D5-D4-D4a-D2-D5d-D5g-D5h,Visible,134,135,60,193,204,mec15372-fig-0004-m.jpg,,0.9925925925925926
+DA_AD_08,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2012-09,Durusdinium,D01,D5-D4-D4a-D2-D5d-D5g-D5h,Visible,134,135,60,193,224,mec15372-fig-0004-m.jpg,,0.9925925925925926
+DA_AD_09,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2012-09,Durusdinium,D01,D5-D4-D4a-D2-D5d-D5g-D5h,Visible,134,135,60,193,246,mec15372-fig-0004-m.jpg,,0.9925925925925926
+DA_AD_10,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2012-09,Durusdinium,D02,D5-D5a-D4-D4a,Visible,135,135,60,194,267,mec15372-fig-0004-m.jpg,,1
+DA_CM_01,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2012-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,395,527,76,mec15372-fig-0004-m.jpg,,1
+DA_CM_01,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2013-04,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,132,538,669,76,mec15372-fig-0004-m.jpg,,1
+DA_CM_01,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2013-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,133,681,812,76,mec15372-fig-0004-m.jpg,,0.9924812030075187
+DA_CM_01,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2014-02,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,823,955,76,mec15372-fig-0004-m.jpg,,1
+DA_CM_02,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2012-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,130,133,395,524,100,mec15372-fig-0004-m.jpg,,0.9774436090225563
+DA_CM_02,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2013-04,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,132,538,669,100,mec15372-fig-0004-m.jpg,,1
+DA_CM_02,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2013-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,88,133,681,768,100,mec15372-fig-0004-m.jpg,,0.6616541353383458
+DA_CM_02,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2014-02,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,125,133,823,947,100,mec15372-fig-0004-m.jpg,,0.9398496240601504
+DA_CM_03,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2012-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,395,527,123,mec15372-fig-0004-m.jpg,,1
+DA_CM_03,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2013-04,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,126,132,538,663,123,mec15372-fig-0004-m.jpg,,0.9545454545454546
+DA_CM_03,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2013-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,107,133,681,787,123,mec15372-fig-0004-m.jpg,,0.8045112781954887
+DA_CM_03,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2014-02,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,124,133,823,946,123,mec15372-fig-0004-m.jpg,,0.9323308270676691
+DA_CM_04,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2012-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,85,133,395,479,147,mec15372-fig-0004-m.jpg,,0.6390977443609023
+DA_CM_04,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2013-04,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,99,132,538,636,147,mec15372-fig-0004-m.jpg,,0.75
+DA_CM_04,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2013-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,133,681,812,147,mec15372-fig-0004-m.jpg,,0.9924812030075187
+DA_CM_04,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2014-02,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,88,133,823,910,147,mec15372-fig-0004-m.jpg,,0.6616541353383458
+DA_CM_05,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2012-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,110,133,395,504,170,mec15372-fig-0004-m.jpg,,0.8270676691729323
+DA_CM_05,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2013-04,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,116,132,538,653,170,mec15372-fig-0004-m.jpg,,0.8787878787878788
+DA_CM_05,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2013-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,110,133,681,790,170,mec15372-fig-0004-m.jpg,,0.8270676691729323
+DA_CM_05,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2014-02,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,125,133,823,947,170,mec15372-fig-0004-m.jpg,,0.9398496240601504
+DA_CM_06,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2012-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,395,527,193,mec15372-fig-0004-m.jpg,,1
+DA_CM_06,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2013-04,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,96,132,538,633,193,mec15372-fig-0004-m.jpg,,0.7272727272727273
+DA_CM_06,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2013-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,68,133,681,748,193,mec15372-fig-0004-m.jpg,,0.5112781954887218
+DA_CM_06,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2014-02,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,130,133,823,952,193,mec15372-fig-0004-m.jpg,,0.9774436090225563
+DA_CM_07,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2012-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,395,527,217,mec15372-fig-0004-m.jpg,,1
+DA_CM_07,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2013-04,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,132,538,669,217,mec15372-fig-0004-m.jpg,,1
+DA_CM_07,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2013-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,129,133,681,809,217,mec15372-fig-0004-m.jpg,,0.9699248120300752
+DA_CM_07,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2014-02,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,823,955,217,mec15372-fig-0004-m.jpg,,1
+DA_CM_08,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2012-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,395,527,240,mec15372-fig-0004-m.jpg,,1
+DA_CM_08,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2013-04,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,132,538,669,240,mec15372-fig-0004-m.jpg,,1
+DA_CM_08,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2013-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,133,681,812,240,mec15372-fig-0004-m.jpg,,0.9924812030075187
+DA_CM_08,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2014-02,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,823,955,240,mec15372-fig-0004-m.jpg,,1
+DA_CM_09,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2012-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,130,133,395,524,264,mec15372-fig-0004-m.jpg,,0.9774436090225563
+DA_CM_09,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2013-04,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,132,538,669,264,mec15372-fig-0004-m.jpg,,1
+DA_CM_09,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2013-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,133,681,812,264,mec15372-fig-0004-m.jpg,,0.9924812030075187
+DA_CM_09,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2014-02,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,823,955,264,mec15372-fig-0004-m.jpg,,1
+DA_CM_10,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2012-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,395,527,287,mec15372-fig-0004-m.jpg,,1
+DA_CM_10,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2013-04,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,132,538,669,287,mec15372-fig-0004-m.jpg,,1
+DA_CM_10,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2013-09,Durusdinium,D06,D5/D1/D4-D5a,Visible,123,133,680,802,287,mec15372-fig-0004-m.jpg,Multiple profiles in this colony-date.,0.924812030075188
+DA_CM_10,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2013-09,Durusdinium,D04,D17a,Visible,9,133,804,812,287,mec15372-fig-0004-m.jpg,Multiple profiles in this colony-date.,0.06766917293233082
+DA_CM_10,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2014-02,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,823,955,287,mec15372-fig-0004-m.jpg,,1
+DA_CM_11,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2012-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,395,527,310,mec15372-fig-0004-m.jpg,,1
+DA_CM_11,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2013-04,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,132,538,669,310,mec15372-fig-0004-m.jpg,,1
+DA_CM_11,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2013-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,133,681,812,310,mec15372-fig-0004-m.jpg,,0.9924812030075187
+DA_CM_11,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2014-02,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,823,955,310,mec15372-fig-0004-m.jpg,,1
+DA_CM_12,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2012-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,133,133,395,527,334,mec15372-fig-0004-m.jpg,,1
+DA_CM_12,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2013-04,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,132,132,538,669,334,mec15372-fig-0004-m.jpg,,1
+DA_CM_12,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2013-09,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,129,133,681,809,334,mec15372-fig-0004-m.jpg,,0.9699248120300752
+DA_CM_12,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2014-02,Durusdinium,D05,D1/D17a-D4-D17-D1g,Visible,128,133,823,950,334,mec15372-fig-0004-m.jpg,,0.9624060150375939
+DA_PD_01,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2012-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1004,1140,75,mec15372-fig-0004-m.jpg,,1
+DA_PD_01,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2013-04,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1149,1285,75,mec15372-fig-0004-m.jpg,,1
+DA_PD_01,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2013-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1293,1429,75,mec15372-fig-0004-m.jpg,,1
+DA_PD_01,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2014-02,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,136,136,1438,1573,75,mec15372-fig-0004-m.jpg,,1
+DA_PD_02,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2012-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1004,1140,98,mec15372-fig-0004-m.jpg,,1
+DA_PD_02,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2013-04,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1149,1285,98,mec15372-fig-0004-m.jpg,,1
+DA_PD_02,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2013-09,Durusdinium,,,No bar shown,,137,,,98,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_02,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2014-02,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,136,136,1438,1573,98,mec15372-fig-0004-m.jpg,,1
+DA_PD_03,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2012-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1004,1140,121,mec15372-fig-0004-m.jpg,,1
+DA_PD_03,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2013-04,Durusdinium,D08,D5-D5c-D4a-D5b-D4-D5j,Visible,137,137,1149,1285,121,mec15372-fig-0004-m.jpg,,1
+DA_PD_03,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2013-09,Durusdinium,,,No bar shown,,137,,,121,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_03,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2014-02,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,136,136,1438,1573,121,mec15372-fig-0004-m.jpg,,1
+DA_PD_04,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2012-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1004,1140,144,mec15372-fig-0004-m.jpg,,1
+DA_PD_04,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2013-04,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1149,1285,144,mec15372-fig-0004-m.jpg,,1
+DA_PD_04,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2013-09,Durusdinium,,,No bar shown,,137,,,144,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_04,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2014-02,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,136,136,1438,1573,144,mec15372-fig-0004-m.jpg,,1
+DA_PD_05,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2012-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1004,1140,167,mec15372-fig-0004-m.jpg,,1
+DA_PD_05,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2013-04,Durusdinium,D08,D5-D5c-D4a-D5b-D4-D5j,Visible,137,137,1149,1285,167,mec15372-fig-0004-m.jpg,,1
+DA_PD_05,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2013-09,Durusdinium,D08,D5-D5c-D4a-D5b-D4-D5j,Visible,137,137,1293,1429,167,mec15372-fig-0004-m.jpg,,1
+DA_PD_05,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2014-02,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,136,136,1438,1573,167,mec15372-fig-0004-m.jpg,,1
+DA_PD_06,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2012-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1004,1140,190,mec15372-fig-0004-m.jpg,,1
+DA_PD_06,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2013-04,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1149,1285,190,mec15372-fig-0004-m.jpg,,1
+DA_PD_06,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2013-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1293,1429,190,mec15372-fig-0004-m.jpg,,1
+DA_PD_06,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2014-02,Durusdinium,D08,D5-D5c-D4a-D5b-D4-D5j,Visible,136,136,1438,1573,190,mec15372-fig-0004-m.jpg,,1
+DA_PD_07,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2012-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1004,1140,213,mec15372-fig-0004-m.jpg,,1
+DA_PD_07,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2013-04,Durusdinium,,,No bar shown,,137,,,213,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_07,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2013-09,Durusdinium,,,No bar shown,,137,,,213,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_07,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2014-02,Durusdinium,,,No bar shown,,136,,,213,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_08,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2012-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1004,1140,237,mec15372-fig-0004-m.jpg,,1
+DA_PD_08,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2013-04,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1149,1285,237,mec15372-fig-0004-m.jpg,,1
+DA_PD_08,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2013-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1293,1429,237,mec15372-fig-0004-m.jpg,,1
+DA_PD_08,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2014-02,Durusdinium,,,No bar shown,,136,,,237,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_09,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2012-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1004,1140,259,mec15372-fig-0004-m.jpg,,1
+DA_PD_09,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2013-04,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1149,1285,259,mec15372-fig-0004-m.jpg,,1
+DA_PD_09,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2013-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1293,1429,259,mec15372-fig-0004-m.jpg,,1
+DA_PD_09,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2014-02,Durusdinium,,,No bar shown,,136,,,259,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_10,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2012-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,136,137,1004,1139,282,mec15372-fig-0004-m.jpg,,0.9927007299270073
+DA_PD_10,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2013-04,Durusdinium,,,No bar shown,,137,,,282,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_10,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2013-09,Durusdinium,,,No bar shown,,137,,,282,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_10,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2014-02,Durusdinium,,,No bar shown,,136,,,282,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_11,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2012-09,Durusdinium,D07,D5-D5a-D4-D5f-D4a,Visible,137,137,1004,1140,306,mec15372-fig-0004-m.jpg,,1
+DA_PD_11,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2013-04,Durusdinium,,,No bar shown,,137,,,306,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_11,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2013-09,Durusdinium,,,No bar shown,,137,,,306,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_11,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2014-02,Durusdinium,,,No bar shown,,136,,,306,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_12,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2012-09,Durusdinium,D08,D5-D5c-D4a-D5b-D4-D5j,Visible,137,137,1004,1140,329,mec15372-fig-0004-m.jpg,,1
+DA_PD_12,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2013-04,Durusdinium,,,No bar shown,,137,,,329,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",
+DA_PD_12,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2013-09,Durusdinium,D08,D5-D5c-D4a-D5b-D4-D5j,Visible,137,137,1293,1429,329,mec15372-fig-0004-m.jpg,,1
+DA_PD_12,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2014-02,Durusdinium,,,No bar shown,,136,,,329,mec15372-fig-0004-m.jpg,"Blank is not interpreted as zero, mortality, or missing sampling.",

@@ -1,0 +1,469 @@
+colony_id,coral_species,region,site_label,row_top_to_bottom,initial_bleaching,date,ITS2_type_profile,figure_status
+DE_AD_01,Acropora downingi,Persian Gulf,Delma,1,None,2012-09,C3-C3gulf-C3c-C3b,Visible
+DE_AD_01,Acropora downingi,Persian Gulf,Delma,1,None,2013-04,C3/C3gulf-C3c,Visible
+DE_AD_01,Acropora downingi,Persian Gulf,Delma,1,None,2013-09,,No bar shown
+DE_AD_02,Acropora downingi,Persian Gulf,Delma,2,None,2012-09,C3/C3gulf/C3c-C115d,Visible
+DE_AD_02,Acropora downingi,Persian Gulf,Delma,2,None,2013-04,C3/C3gulf/C3c-C115d,Visible
+DE_AD_02,Acropora downingi,Persian Gulf,Delma,2,None,2013-09,,No bar shown
+DE_AD_03,Acropora downingi,Persian Gulf,Delma,3,None,2012-09,C3-C3gulf-C3c-C3b,Visible
+DE_AD_03,Acropora downingi,Persian Gulf,Delma,3,None,2013-04,C3/C3gulf-C3c,Visible
+DE_AD_03,Acropora downingi,Persian Gulf,Delma,3,None,2013-09,,No bar shown
+DE_AD_04,Acropora downingi,Persian Gulf,Delma,4,None,2012-09,C3-C3gulf-C3c-C3b,Visible
+DE_AD_04,Acropora downingi,Persian Gulf,Delma,4,None,2013-04,C3/C3gulf-C3c,Visible
+DE_AD_04,Acropora downingi,Persian Gulf,Delma,4,None,2013-09,,No bar shown
+DE_AD_05,Acropora downingi,Persian Gulf,Delma,5,None,2012-09,C3-C3gulf-C3c-C3b,Visible
+DE_AD_05,Acropora downingi,Persian Gulf,Delma,5,None,2013-04,C3/C3gulf/C3c-C115d,Visible
+DE_AD_05,Acropora downingi,Persian Gulf,Delma,5,None,2013-09,,No bar shown
+DE_AD_06,Acropora downingi,Persian Gulf,Delma,6,None,2012-09,C3/C3gulf/C3c-C115d,Visible
+DE_AD_06,Acropora downingi,Persian Gulf,Delma,6,None,2013-04,C3/C3gulf/C3c-C115d,Visible
+DE_AD_06,Acropora downingi,Persian Gulf,Delma,6,None,2013-09,,No bar shown
+DE_AD_07,Acropora downingi,Persian Gulf,Delma,7,None,2012-09,C3-C3gulf-C3c-C3b,Visible
+DE_AD_07,Acropora downingi,Persian Gulf,Delma,7,None,2013-04,C3-C3gulf-C3c-C3b,Visible
+DE_AD_07,Acropora downingi,Persian Gulf,Delma,7,None,2013-09,,No bar shown
+DE_AD_08,Acropora downingi,Persian Gulf,Delma,8,None,2012-09,C3/C3gulf/C3c-C115d,Visible
+DE_AD_08,Acropora downingi,Persian Gulf,Delma,8,None,2013-04,C3-C3gulf-C3c-C3b,Visible
+DE_AD_08,Acropora downingi,Persian Gulf,Delma,8,None,2013-09,,No bar shown
+DE_AD_09,Acropora downingi,Persian Gulf,Delma,9,None,2012-09,C3/C3gulf/C3c-C115d,Visible
+DE_AD_09,Acropora downingi,Persian Gulf,Delma,9,None,2013-04,C3-C3gulf-C3c-C3b,Visible
+DE_AD_09,Acropora downingi,Persian Gulf,Delma,9,None,2013-09,,No bar shown
+SA_AD_01,Acropora downingi,Persian Gulf,Saadiyat,1,Severe,2012-09,C3-C3gulf-C3c-C3aq,Visible
+SA_AD_01,Acropora downingi,Persian Gulf,Saadiyat,1,Severe,2013-04,C3-C3gulf-C3c-C3aq,Visible
+SA_AD_01,Acropora downingi,Persian Gulf,Saadiyat,1,Severe,2013-09,C3-C3gulf-C3c-C3aq,Visible
+RG_AD_01,Acropora downingi,Persian Gulf,Ras Ghanada,1,Moderate,2012-09,C3/C3gulf/C3c-C115d,Visible
+RG_AD_01,Acropora downingi,Persian Gulf,Ras Ghanada,1,Moderate,2013-04,,No bar shown
+RG_AD_01,Acropora downingi,Persian Gulf,Ras Ghanada,1,Moderate,2013-09,,No bar shown
+RG_AD_02,Acropora downingi,Persian Gulf,Ras Ghanada,2,Moderate,2012-09,C3/C3gulf/C3c-C115d,Visible
+RG_AD_02,Acropora downingi,Persian Gulf,Ras Ghanada,2,Moderate,2013-04,C3/C3gulf/C3c-C115d,Visible
+RG_AD_02,Acropora downingi,Persian Gulf,Ras Ghanada,2,Moderate,2013-09,,No bar shown
+RG_AD_03,Acropora downingi,Persian Gulf,Ras Ghanada,3,Moderate,2012-09,C3/C3gulf/C3c-C115d,Visible
+RG_AD_03,Acropora downingi,Persian Gulf,Ras Ghanada,3,Moderate,2013-04,,No bar shown
+RG_AD_03,Acropora downingi,Persian Gulf,Ras Ghanada,3,Moderate,2013-09,C3/C3gulf/C3c-C115d,Visible
+RG_AD_04,Acropora downingi,Persian Gulf,Ras Ghanada,4,Severe,2012-09,C3/C3gulf/C3c-C115d,Visible
+RG_AD_04,Acropora downingi,Persian Gulf,Ras Ghanada,4,Severe,2013-04,,No bar shown
+RG_AD_04,Acropora downingi,Persian Gulf,Ras Ghanada,4,Severe,2013-09,,No bar shown
+RG_AD_05,Acropora downingi,Persian Gulf,Ras Ghanada,5,Severe,2012-09,C3/C3gulf/C3c-C115d,Visible
+RG_AD_05,Acropora downingi,Persian Gulf,Ras Ghanada,5,Severe,2013-04,,No bar shown
+RG_AD_05,Acropora downingi,Persian Gulf,Ras Ghanada,5,Severe,2013-09,,No bar shown
+DE_CM_01,Cyphastrea microphthalma,Persian Gulf,Delma,1,None,2012-09,C3-C3an-C3t,Visible
+DE_CM_01,Cyphastrea microphthalma,Persian Gulf,Delma,1,None,2013-04,C3-C3an-C3t,Visible
+DE_CM_01,Cyphastrea microphthalma,Persian Gulf,Delma,1,None,2013-09,,No bar shown
+DE_CM_01,Cyphastrea microphthalma,Persian Gulf,Delma,1,None,2014-02,,No bar shown
+DE_CM_02,Cyphastrea microphthalma,Persian Gulf,Delma,2,None,2012-09,C3-C3an-C3t,Visible
+DE_CM_02,Cyphastrea microphthalma,Persian Gulf,Delma,2,None,2013-04,C3-C3an-C3t,Visible
+DE_CM_02,Cyphastrea microphthalma,Persian Gulf,Delma,2,None,2013-09,,No bar shown
+DE_CM_02,Cyphastrea microphthalma,Persian Gulf,Delma,2,None,2014-02,,No bar shown
+DE_CM_03,Cyphastrea microphthalma,Persian Gulf,Delma,3,None,2012-09,C3-C3c-C3gulf-C3bs-C3b,Visible
+DE_CM_03,Cyphastrea microphthalma,Persian Gulf,Delma,3,None,2013-04,C3-C3c-C3gulf-C3bs-C3b,Visible
+DE_CM_03,Cyphastrea microphthalma,Persian Gulf,Delma,3,None,2013-09,,No bar shown
+DE_CM_03,Cyphastrea microphthalma,Persian Gulf,Delma,3,None,2014-02,,No bar shown
+DE_CM_04,Cyphastrea microphthalma,Persian Gulf,Delma,4,None,2012-09,C3-C3an-C3t,Visible
+DE_CM_04,Cyphastrea microphthalma,Persian Gulf,Delma,4,None,2013-04,C3-C3an-C3t,Visible
+DE_CM_04,Cyphastrea microphthalma,Persian Gulf,Delma,4,None,2013-09,,No bar shown
+DE_CM_04,Cyphastrea microphthalma,Persian Gulf,Delma,4,None,2014-02,,No bar shown
+DE_CM_05,Cyphastrea microphthalma,Persian Gulf,Delma,5,None,2012-09,C3-C3c-C3gulf-C3bs-C3b,Visible
+DE_CM_05,Cyphastrea microphthalma,Persian Gulf,Delma,5,None,2013-04,C3/C3gulf/C3c-C115d,Visible
+DE_CM_05,Cyphastrea microphthalma,Persian Gulf,Delma,5,None,2013-09,,No bar shown
+DE_CM_05,Cyphastrea microphthalma,Persian Gulf,Delma,5,None,2014-02,,No bar shown
+DE_CM_06,Cyphastrea microphthalma,Persian Gulf,Delma,6,None,2012-09,C3-C3an-C3t,Visible
+DE_CM_06,Cyphastrea microphthalma,Persian Gulf,Delma,6,None,2013-04,C3/C3gulf/C3c-C115d,Visible
+DE_CM_06,Cyphastrea microphthalma,Persian Gulf,Delma,6,None,2013-09,,No bar shown
+DE_CM_06,Cyphastrea microphthalma,Persian Gulf,Delma,6,None,2014-02,,No bar shown
+DE_CM_07,Cyphastrea microphthalma,Persian Gulf,Delma,7,None,2012-09,C3/C3gulf/C3c-C115d,Visible
+DE_CM_07,Cyphastrea microphthalma,Persian Gulf,Delma,7,None,2013-04,C3-C3c-C3gulf-C3bs-C3b,Visible
+DE_CM_07,Cyphastrea microphthalma,Persian Gulf,Delma,7,None,2013-09,,No bar shown
+DE_CM_07,Cyphastrea microphthalma,Persian Gulf,Delma,7,None,2014-02,,No bar shown
+DE_CM_08,Cyphastrea microphthalma,Persian Gulf,Delma,8,None,2012-09,C3-C3an-C3t,Visible
+DE_CM_08,Cyphastrea microphthalma,Persian Gulf,Delma,8,None,2013-04,C3-C3an-C3t,Visible
+DE_CM_08,Cyphastrea microphthalma,Persian Gulf,Delma,8,None,2013-09,,No bar shown
+DE_CM_08,Cyphastrea microphthalma,Persian Gulf,Delma,8,None,2014-02,,No bar shown
+DE_CM_09,Cyphastrea microphthalma,Persian Gulf,Delma,9,None,2012-09,C3/C3c/C3bs-C3gulf,Visible
+DE_CM_09,Cyphastrea microphthalma,Persian Gulf,Delma,9,None,2013-04,C3/C3c/C3bs-C3gulf,Visible
+DE_CM_09,Cyphastrea microphthalma,Persian Gulf,Delma,9,None,2013-09,,No bar shown
+DE_CM_09,Cyphastrea microphthalma,Persian Gulf,Delma,9,None,2014-02,,No bar shown
+DE_CM_10,Cyphastrea microphthalma,Persian Gulf,Delma,10,None,2012-09,C3/C3gulf/C3c-C115d,Visible
+DE_CM_10,Cyphastrea microphthalma,Persian Gulf,Delma,10,None,2013-04,C3/C3gulf/C3c-C115d,Visible
+DE_CM_10,Cyphastrea microphthalma,Persian Gulf,Delma,10,None,2013-09,,No bar shown
+DE_CM_10,Cyphastrea microphthalma,Persian Gulf,Delma,10,None,2014-02,,No bar shown
+DE_CM_11,Cyphastrea microphthalma,Persian Gulf,Delma,11,None,2012-09,C3-C3an-C3t,Visible
+DE_CM_11,Cyphastrea microphthalma,Persian Gulf,Delma,11,None,2013-04,C3/C3gulf/C3c-C115d,Visible
+DE_CM_11,Cyphastrea microphthalma,Persian Gulf,Delma,11,None,2013-09,,No bar shown
+DE_CM_11,Cyphastrea microphthalma,Persian Gulf,Delma,11,None,2014-02,,No bar shown
+DE_CM_12,Cyphastrea microphthalma,Persian Gulf,Delma,12,None,2012-09,C3-C3an-C3t,Visible
+DE_CM_12,Cyphastrea microphthalma,Persian Gulf,Delma,12,None,2013-04,C3-C3an-C3t,Visible
+DE_CM_12,Cyphastrea microphthalma,Persian Gulf,Delma,12,None,2013-09,,No bar shown
+DE_CM_12,Cyphastrea microphthalma,Persian Gulf,Delma,12,None,2014-02,,No bar shown
+SA_CM_01,Cyphastrea microphthalma,Persian Gulf,Saadiyat,1,None,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_01,Cyphastrea microphthalma,Persian Gulf,Saadiyat,1,None,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_01,Cyphastrea microphthalma,Persian Gulf,Saadiyat,1,None,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_01,Cyphastrea microphthalma,Persian Gulf,Saadiyat,1,None,2014-02,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_02,Cyphastrea microphthalma,Persian Gulf,Saadiyat,2,None,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_02,Cyphastrea microphthalma,Persian Gulf,Saadiyat,2,None,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_02,Cyphastrea microphthalma,Persian Gulf,Saadiyat,2,None,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_02,Cyphastrea microphthalma,Persian Gulf,Saadiyat,2,None,2014-02,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_03,Cyphastrea microphthalma,Persian Gulf,Saadiyat,3,Moderate,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_03,Cyphastrea microphthalma,Persian Gulf,Saadiyat,3,Moderate,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_03,Cyphastrea microphthalma,Persian Gulf,Saadiyat,3,Moderate,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_03,Cyphastrea microphthalma,Persian Gulf,Saadiyat,3,Moderate,2014-02,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_04,Cyphastrea microphthalma,Persian Gulf,Saadiyat,4,Moderate,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_04,Cyphastrea microphthalma,Persian Gulf,Saadiyat,4,Moderate,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_04,Cyphastrea microphthalma,Persian Gulf,Saadiyat,4,Moderate,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_04,Cyphastrea microphthalma,Persian Gulf,Saadiyat,4,Moderate,2014-02,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_05,Cyphastrea microphthalma,Persian Gulf,Saadiyat,5,Moderate,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_05,Cyphastrea microphthalma,Persian Gulf,Saadiyat,5,Moderate,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_05,Cyphastrea microphthalma,Persian Gulf,Saadiyat,5,Moderate,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_05,Cyphastrea microphthalma,Persian Gulf,Saadiyat,5,Moderate,2014-02,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_06,Cyphastrea microphthalma,Persian Gulf,Saadiyat,6,Moderate,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_06,Cyphastrea microphthalma,Persian Gulf,Saadiyat,6,Moderate,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_06,Cyphastrea microphthalma,Persian Gulf,Saadiyat,6,Moderate,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_06,Cyphastrea microphthalma,Persian Gulf,Saadiyat,6,Moderate,2014-02,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_07,Cyphastrea microphthalma,Persian Gulf,Saadiyat,7,Moderate,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_07,Cyphastrea microphthalma,Persian Gulf,Saadiyat,7,Moderate,2013-04,C3/C3gulf/C3c-C115d,Visible
+SA_CM_07,Cyphastrea microphthalma,Persian Gulf,Saadiyat,7,Moderate,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_07,Cyphastrea microphthalma,Persian Gulf,Saadiyat,7,Moderate,2014-02,C3/C3c/C3bs-C3gulf,Visible
+SA_CM_08,Cyphastrea microphthalma,Persian Gulf,Saadiyat,8,Moderate,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_08,Cyphastrea microphthalma,Persian Gulf,Saadiyat,8,Moderate,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_08,Cyphastrea microphthalma,Persian Gulf,Saadiyat,8,Moderate,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_08,Cyphastrea microphthalma,Persian Gulf,Saadiyat,8,Moderate,2014-02,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_09,Cyphastrea microphthalma,Persian Gulf,Saadiyat,9,Severe,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_09,Cyphastrea microphthalma,Persian Gulf,Saadiyat,9,Severe,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_09,Cyphastrea microphthalma,Persian Gulf,Saadiyat,9,Severe,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_09,Cyphastrea microphthalma,Persian Gulf,Saadiyat,9,Severe,2014-02,,No bar shown
+SA_CM_10,Cyphastrea microphthalma,Persian Gulf,Saadiyat,10,Severe,2012-09,C3-C3gulf,Visible
+SA_CM_10,Cyphastrea microphthalma,Persian Gulf,Saadiyat,10,Severe,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+SA_CM_10,Cyphastrea microphthalma,Persian Gulf,Saadiyat,10,Severe,2013-09,C3/C3gulf/C3c-C115d,Visible
+SA_CM_10,Cyphastrea microphthalma,Persian Gulf,Saadiyat,10,Severe,2014-02,C3-C3gulf,Visible
+RG_CM_01,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,1,None,2012-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_01,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,1,None,2013-04,,No bar shown
+RG_CM_01,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,1,None,2013-09,,No bar shown
+RG_CM_01,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,1,None,2014-02,,No bar shown
+RG_CM_02,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,2,None,2012-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_02,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,2,None,2013-04,,No bar shown
+RG_CM_02,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,2,None,2013-09,,No bar shown
+RG_CM_02,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,2,None,2014-02,,No bar shown
+RG_CM_03,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,3,None,2012-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_03,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,3,None,2013-04,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_03,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,3,None,2013-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_03,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,3,None,2014-02,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_04,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,4,None,2012-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_04,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,4,None,2013-04,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_04,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,4,None,2013-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_04,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,4,None,2014-02,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible
+RG_CM_05,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,5,Moderate,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_05,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,5,Moderate,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_05,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,5,Moderate,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_05,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,5,Moderate,2014-02,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_06,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,6,Moderate,2012-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_06,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,6,Moderate,2013-04,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_06,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,6,Moderate,2013-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_06,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,6,Moderate,2014-02,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_07,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,7,Moderate,2012-09,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible
+RG_CM_07,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,7,Moderate,2013-04,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible
+RG_CM_07,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,7,Moderate,2013-09,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible
+RG_CM_07,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,7,Moderate,2014-02,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible
+RG_CM_08,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,8,Moderate,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_08,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,8,Moderate,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_08,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,8,Moderate,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_08,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,8,Moderate,2014-02,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_09,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,9,Moderate,2012-09,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible
+RG_CM_09,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,9,Moderate,2013-04,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible
+RG_CM_09,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,9,Moderate,2013-09,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible
+RG_CM_09,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,9,Moderate,2014-02,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible
+RG_CM_10,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,10,Moderate,2012-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_10,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,10,Moderate,2013-04,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_10,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,10,Moderate,2013-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_10,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,10,Moderate,2014-02,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_11,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,11,Moderate,2012-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_11,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,11,Moderate,2013-04,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_11,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,11,Moderate,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_11,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,11,Moderate,2014-02,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_12,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,12,Severe,2012-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_12,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,12,Severe,2013-04,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_12,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,12,Severe,2013-09,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_12,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,12,Severe,2014-02,,No bar shown
+RG_CM_13,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,13,Severe,2012-09,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible
+RG_CM_13,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,13,Severe,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_13,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,13,Severe,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_13,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,13,Severe,2014-02,,No bar shown
+RG_CM_14,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,14,Severe,2012-09,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible
+RG_CM_14,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,14,Severe,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_14,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,14,Severe,2013-09,C3-C3gulf-C3c-C3l-C83-C3bs,Visible
+RG_CM_14,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,14,Severe,2014-02,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_15,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,15,Severe,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_15,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,15,Severe,2013-04,,No bar shown
+RG_CM_15,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,15,Severe,2013-09,,No bar shown
+RG_CM_15,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,15,Severe,2014-02,,No bar shown
+RG_CM_16,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,16,Severe,2012-09,C3-C3gulf-C3c-C3l-C83-C3bs,Visible
+RG_CM_16,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,16,Severe,2013-04,C3-C3gulf-C3c-C3l-C83-C3bs,Visible
+RG_CM_16,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,16,Severe,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_16,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,16,Severe,2014-02,,No bar shown
+RG_CM_17,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,17,Severe,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_17,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,17,Severe,2013-04,C3-C3gulf-C3c-C3l-C83-C3bs,Visible
+RG_CM_17,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,17,Severe,2013-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_17,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,17,Severe,2014-02,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_18,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,18,Severe,2012-09,C3-C3gulf-C3c-C3l-C3m-C3r-C3ao-C83,Visible
+RG_CM_18,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,18,Severe,2013-04,C3/C3c-C3gulf-C3m-C3l-C3r-C3bs,Visible
+RG_CM_18,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,18,Severe,2013-09,,No bar shown
+RG_CM_18,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,18,Severe,2014-02,,No bar shown
+RG_CM_19,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,19,Severe,2012-09,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_19,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,19,Severe,2013-04,C3-C3gulf-C3c-C3am-C3aj,Visible
+RG_CM_19,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,19,Severe,2013-09,,No bar shown
+RG_CM_19,Cyphastrea microphthalma,Persian Gulf,Ras Ghanada,19,Severe,2014-02,,No bar shown
+DE_PD_01,Platygyra daedalea,Persian Gulf,Delma,1,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_01,Platygyra daedalea,Persian Gulf,Delma,1,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_01,Platygyra daedalea,Persian Gulf,Delma,1,None,2013-09,,No bar shown
+DE_PD_01,Platygyra daedalea,Persian Gulf,Delma,1,None,2014-02,,No bar shown
+DE_PD_02,Platygyra daedalea,Persian Gulf,Delma,2,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_02,Platygyra daedalea,Persian Gulf,Delma,2,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_02,Platygyra daedalea,Persian Gulf,Delma,2,None,2013-09,,No bar shown
+DE_PD_02,Platygyra daedalea,Persian Gulf,Delma,2,None,2014-02,,No bar shown
+DE_PD_03,Platygyra daedalea,Persian Gulf,Delma,3,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_03,Platygyra daedalea,Persian Gulf,Delma,3,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_03,Platygyra daedalea,Persian Gulf,Delma,3,None,2013-09,,No bar shown
+DE_PD_03,Platygyra daedalea,Persian Gulf,Delma,3,None,2014-02,,No bar shown
+DE_PD_04,Platygyra daedalea,Persian Gulf,Delma,4,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_04,Platygyra daedalea,Persian Gulf,Delma,4,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_04,Platygyra daedalea,Persian Gulf,Delma,4,None,2013-09,,No bar shown
+DE_PD_04,Platygyra daedalea,Persian Gulf,Delma,4,None,2014-02,,No bar shown
+DE_PD_05,Platygyra daedalea,Persian Gulf,Delma,5,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_05,Platygyra daedalea,Persian Gulf,Delma,5,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_05,Platygyra daedalea,Persian Gulf,Delma,5,None,2013-09,,No bar shown
+DE_PD_05,Platygyra daedalea,Persian Gulf,Delma,5,None,2014-02,,No bar shown
+DE_PD_06,Platygyra daedalea,Persian Gulf,Delma,6,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_06,Platygyra daedalea,Persian Gulf,Delma,6,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_06,Platygyra daedalea,Persian Gulf,Delma,6,None,2013-09,,No bar shown
+DE_PD_06,Platygyra daedalea,Persian Gulf,Delma,6,None,2014-02,,No bar shown
+DE_PD_07,Platygyra daedalea,Persian Gulf,Delma,7,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_07,Platygyra daedalea,Persian Gulf,Delma,7,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_07,Platygyra daedalea,Persian Gulf,Delma,7,None,2013-09,,No bar shown
+DE_PD_07,Platygyra daedalea,Persian Gulf,Delma,7,None,2014-02,,No bar shown
+DE_PD_08,Platygyra daedalea,Persian Gulf,Delma,8,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_08,Platygyra daedalea,Persian Gulf,Delma,8,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_08,Platygyra daedalea,Persian Gulf,Delma,8,None,2013-09,,No bar shown
+DE_PD_08,Platygyra daedalea,Persian Gulf,Delma,8,None,2014-02,,No bar shown
+DE_PD_09,Platygyra daedalea,Persian Gulf,Delma,9,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_09,Platygyra daedalea,Persian Gulf,Delma,9,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_09,Platygyra daedalea,Persian Gulf,Delma,9,None,2013-09,,No bar shown
+DE_PD_09,Platygyra daedalea,Persian Gulf,Delma,9,None,2014-02,,No bar shown
+DE_PD_10,Platygyra daedalea,Persian Gulf,Delma,10,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_10,Platygyra daedalea,Persian Gulf,Delma,10,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_10,Platygyra daedalea,Persian Gulf,Delma,10,None,2013-09,,No bar shown
+DE_PD_10,Platygyra daedalea,Persian Gulf,Delma,10,None,2014-02,,No bar shown
+DE_PD_11,Platygyra daedalea,Persian Gulf,Delma,11,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_11,Platygyra daedalea,Persian Gulf,Delma,11,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_11,Platygyra daedalea,Persian Gulf,Delma,11,None,2013-09,,No bar shown
+DE_PD_11,Platygyra daedalea,Persian Gulf,Delma,11,None,2014-02,,No bar shown
+DE_PD_12,Platygyra daedalea,Persian Gulf,Delma,12,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_12,Platygyra daedalea,Persian Gulf,Delma,12,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_12,Platygyra daedalea,Persian Gulf,Delma,12,None,2013-09,,No bar shown
+DE_PD_12,Platygyra daedalea,Persian Gulf,Delma,12,None,2014-02,,No bar shown
+DE_PD_13,Platygyra daedalea,Persian Gulf,Delma,13,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_13,Platygyra daedalea,Persian Gulf,Delma,13,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_13,Platygyra daedalea,Persian Gulf,Delma,13,None,2013-09,,No bar shown
+DE_PD_13,Platygyra daedalea,Persian Gulf,Delma,13,None,2014-02,,No bar shown
+DE_PD_14,Platygyra daedalea,Persian Gulf,Delma,14,None,2012-09,C3/C3u-C3gulf-C3c,Visible
+DE_PD_14,Platygyra daedalea,Persian Gulf,Delma,14,None,2013-04,C3/C3u-C3gulf-C3c,Visible
+DE_PD_14,Platygyra daedalea,Persian Gulf,Delma,14,None,2013-09,,No bar shown
+DE_PD_14,Platygyra daedalea,Persian Gulf,Delma,14,None,2014-02,,No bar shown
+SA_PD_01,Platygyra daedalea,Persian Gulf,Saadiyat,1,None,2012-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_01,Platygyra daedalea,Persian Gulf,Saadiyat,1,None,2013-04,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_01,Platygyra daedalea,Persian Gulf,Saadiyat,1,None,2013-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_01,Platygyra daedalea,Persian Gulf,Saadiyat,1,None,2014-02,,No bar shown
+SA_PD_02,Platygyra daedalea,Persian Gulf,Saadiyat,2,Moderate,2012-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_02,Platygyra daedalea,Persian Gulf,Saadiyat,2,Moderate,2013-04,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_02,Platygyra daedalea,Persian Gulf,Saadiyat,2,Moderate,2013-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_02,Platygyra daedalea,Persian Gulf,Saadiyat,2,Moderate,2014-02,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_03,Platygyra daedalea,Persian Gulf,Saadiyat,3,Moderate,2012-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_03,Platygyra daedalea,Persian Gulf,Saadiyat,3,Moderate,2013-04,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_03,Platygyra daedalea,Persian Gulf,Saadiyat,3,Moderate,2013-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_03,Platygyra daedalea,Persian Gulf,Saadiyat,3,Moderate,2014-02,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_04,Platygyra daedalea,Persian Gulf,Saadiyat,4,Moderate,2012-09,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_04,Platygyra daedalea,Persian Gulf,Saadiyat,4,Moderate,2013-04,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_04,Platygyra daedalea,Persian Gulf,Saadiyat,4,Moderate,2013-09,,No bar shown
+SA_PD_04,Platygyra daedalea,Persian Gulf,Saadiyat,4,Moderate,2014-02,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_05,Platygyra daedalea,Persian Gulf,Saadiyat,5,Moderate,2012-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_05,Platygyra daedalea,Persian Gulf,Saadiyat,5,Moderate,2013-04,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_05,Platygyra daedalea,Persian Gulf,Saadiyat,5,Moderate,2013-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_05,Platygyra daedalea,Persian Gulf,Saadiyat,5,Moderate,2014-02,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_06,Platygyra daedalea,Persian Gulf,Saadiyat,6,Moderate,2012-09,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_06,Platygyra daedalea,Persian Gulf,Saadiyat,6,Moderate,2013-04,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_06,Platygyra daedalea,Persian Gulf,Saadiyat,6,Moderate,2013-09,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_06,Platygyra daedalea,Persian Gulf,Saadiyat,6,Moderate,2014-02,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_07,Platygyra daedalea,Persian Gulf,Saadiyat,7,Severe,2012-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_07,Platygyra daedalea,Persian Gulf,Saadiyat,7,Severe,2013-04,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_07,Platygyra daedalea,Persian Gulf,Saadiyat,7,Severe,2013-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_07,Platygyra daedalea,Persian Gulf,Saadiyat,7,Severe,2014-02,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_08,Platygyra daedalea,Persian Gulf,Saadiyat,8,Severe,2012-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_08,Platygyra daedalea,Persian Gulf,Saadiyat,8,Severe,2013-04,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_08,Platygyra daedalea,Persian Gulf,Saadiyat,8,Severe,2013-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_08,Platygyra daedalea,Persian Gulf,Saadiyat,8,Severe,2014-02,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_09,Platygyra daedalea,Persian Gulf,Saadiyat,9,Severe,2012-09,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_09,Platygyra daedalea,Persian Gulf,Saadiyat,9,Severe,2013-04,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_09,Platygyra daedalea,Persian Gulf,Saadiyat,9,Severe,2013-09,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_09,Platygyra daedalea,Persian Gulf,Saadiyat,9,Severe,2014-02,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_10,Platygyra daedalea,Persian Gulf,Saadiyat,10,Severe,2012-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_10,Platygyra daedalea,Persian Gulf,Saadiyat,10,Severe,2013-04,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_10,Platygyra daedalea,Persian Gulf,Saadiyat,10,Severe,2013-09,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_10,Platygyra daedalea,Persian Gulf,Saadiyat,10,Severe,2014-02,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_11,Platygyra daedalea,Persian Gulf,Saadiyat,11,Severe,2012-09,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_11,Platygyra daedalea,Persian Gulf,Saadiyat,11,Severe,2013-04,C3-C3gulf-C3d-C3i-C115c-C3ak-C3al-C3c,Visible
+SA_PD_11,Platygyra daedalea,Persian Gulf,Saadiyat,11,Severe,2013-09,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_11,Platygyra daedalea,Persian Gulf,Saadiyat,11,Severe,2014-02,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_12,Platygyra daedalea,Persian Gulf,Saadiyat,12,Severe,2012-09,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_12,Platygyra daedalea,Persian Gulf,Saadiyat,12,Severe,2013-04,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_12,Platygyra daedalea,Persian Gulf,Saadiyat,12,Severe,2013-09,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+SA_PD_12,Platygyra daedalea,Persian Gulf,Saadiyat,12,Severe,2014-02,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+RG_PD_01,Platygyra daedalea,Persian Gulf,Ras Ghanada,1,Moderate,2012-09,C3-C3gulf-C115b-C3ai-C3d-C18a,Visible
+RG_PD_01,Platygyra daedalea,Persian Gulf,Ras Ghanada,1,Moderate,2013-04,C3-C3gulf-C115b-C3ai-C3d-C18a,Visible
+RG_PD_01,Platygyra daedalea,Persian Gulf,Ras Ghanada,1,Moderate,2013-09,C3-C3gulf-C3d-C3i-C115b-C115c-C3ai-C18a,Visible
+RG_PD_01,Platygyra daedalea,Persian Gulf,Ras Ghanada,1,Moderate,2014-02,C3-C3gulf-C115b-C3ai-C3d-C18a,Visible
+RG_PD_02,Platygyra daedalea,Persian Gulf,Ras Ghanada,2,Moderate,2012-09,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_02,Platygyra daedalea,Persian Gulf,Ras Ghanada,2,Moderate,2013-04,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_02,Platygyra daedalea,Persian Gulf,Ras Ghanada,2,Moderate,2013-09,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_02,Platygyra daedalea,Persian Gulf,Ras Ghanada,2,Moderate,2014-02,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_03,Platygyra daedalea,Persian Gulf,Ras Ghanada,3,Moderate,2012-09,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_03,Platygyra daedalea,Persian Gulf,Ras Ghanada,3,Moderate,2013-04,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible
+RG_PD_03,Platygyra daedalea,Persian Gulf,Ras Ghanada,3,Moderate,2013-09,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_03,Platygyra daedalea,Persian Gulf,Ras Ghanada,3,Moderate,2014-02,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible
+RG_PD_04,Platygyra daedalea,Persian Gulf,Ras Ghanada,4,Moderate,2012-09,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_04,Platygyra daedalea,Persian Gulf,Ras Ghanada,4,Moderate,2013-04,C3-C3gulf,Visible
+RG_PD_04,Platygyra daedalea,Persian Gulf,Ras Ghanada,4,Moderate,2013-09,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_04,Platygyra daedalea,Persian Gulf,Ras Ghanada,4,Moderate,2014-02,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_05,Platygyra daedalea,Persian Gulf,Ras Ghanada,5,Moderate,2012-09,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_05,Platygyra daedalea,Persian Gulf,Ras Ghanada,5,Moderate,2013-04,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_05,Platygyra daedalea,Persian Gulf,Ras Ghanada,5,Moderate,2013-09,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_05,Platygyra daedalea,Persian Gulf,Ras Ghanada,5,Moderate,2014-02,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_06,Platygyra daedalea,Persian Gulf,Ras Ghanada,6,Moderate,2012-09,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_06,Platygyra daedalea,Persian Gulf,Ras Ghanada,6,Moderate,2013-04,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_06,Platygyra daedalea,Persian Gulf,Ras Ghanada,6,Moderate,2013-09,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_06,Platygyra daedalea,Persian Gulf,Ras Ghanada,6,Moderate,2014-02,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_07,Platygyra daedalea,Persian Gulf,Ras Ghanada,7,Severe,2012-09,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible
+RG_PD_07,Platygyra daedalea,Persian Gulf,Ras Ghanada,7,Severe,2013-04,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible
+RG_PD_07,Platygyra daedalea,Persian Gulf,Ras Ghanada,7,Severe,2013-09,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible
+RG_PD_07,Platygyra daedalea,Persian Gulf,Ras Ghanada,7,Severe,2014-02,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible
+RG_PD_08,Platygyra daedalea,Persian Gulf,Ras Ghanada,8,Severe,2012-09,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_08,Platygyra daedalea,Persian Gulf,Ras Ghanada,8,Severe,2013-04,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_08,Platygyra daedalea,Persian Gulf,Ras Ghanada,8,Severe,2013-09,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_08,Platygyra daedalea,Persian Gulf,Ras Ghanada,8,Severe,2014-02,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_09,Platygyra daedalea,Persian Gulf,Ras Ghanada,9,Severe,2012-09,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_09,Platygyra daedalea,Persian Gulf,Ras Ghanada,9,Severe,2013-04,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_09,Platygyra daedalea,Persian Gulf,Ras Ghanada,9,Severe,2013-09,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_09,Platygyra daedalea,Persian Gulf,Ras Ghanada,9,Severe,2014-02,C3-C3gulf-C3d-C115b-C3o-C18a-C3ai-C3w,Visible
+RG_PD_10,Platygyra daedalea,Persian Gulf,Ras Ghanada,10,Severe,2012-09,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible
+RG_PD_10,Platygyra daedalea,Persian Gulf,Ras Ghanada,10,Severe,2013-04,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible
+RG_PD_10,Platygyra daedalea,Persian Gulf,Ras Ghanada,10,Severe,2013-09,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible
+RG_PD_10,Platygyra daedalea,Persian Gulf,Ras Ghanada,10,Severe,2014-02,C3-C3gulf-C3ai-C3c-C3d-C3i,Visible
+RG_PD_11,Platygyra daedalea,Persian Gulf,Ras Ghanada,11,Severe,2012-09,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_11,Platygyra daedalea,Persian Gulf,Ras Ghanada,11,Severe,2013-04,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_11,Platygyra daedalea,Persian Gulf,Ras Ghanada,11,Severe,2013-09,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_11,Platygyra daedalea,Persian Gulf,Ras Ghanada,11,Severe,2014-02,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_12,Platygyra daedalea,Persian Gulf,Ras Ghanada,12,Severe,2012-09,C3-C3gulf-C115b-C3ai-C3d-C18a,Visible
+RG_PD_12,Platygyra daedalea,Persian Gulf,Ras Ghanada,12,Severe,2013-04,C3-C3gulf-C115b-C3ai-C3d-C18a,Visible
+RG_PD_12,Platygyra daedalea,Persian Gulf,Ras Ghanada,12,Severe,2013-09,C3-C3gulf-C3ap-C115b-C3ai,Visible
+RG_PD_12,Platygyra daedalea,Persian Gulf,Ras Ghanada,12,Severe,2014-02,C3-C3gulf-C115b-C3ai-C3d-C18a,Visible
+DA_AD_01,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2012-09,D5-D4a-D4-D2-D5d,Visible
+DA_AD_02,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2012-09,D5-D4-D4a-D2-D5d-D5g-D5h,Visible
+DA_AD_03,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2012-09,D5-D5a-D4-D4a,Visible
+DA_AD_04,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2012-09,D5-D4a-D4-D2-D5d,Visible
+DA_AD_05,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2012-09,D5-D4-D4a-D2-D5d-D5g-D5h,Visible
+DA_AD_06,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2012-09,D5-D5a-D4-D4a,Visible
+DA_AD_07,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2012-09,D5-D4-D4a-D2-D5d-D5g-D5h,Visible
+DA_AD_08,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2012-09,D5-D4-D4a-D2-D5d-D5g-D5h,Visible
+DA_AD_09,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2012-09,D5-D4-D4a-D2-D5d-D5g-D5h,Visible
+DA_AD_10,Acropora downingi,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2012-09,D5-D5a-D4-D4a,Visible
+DA_CM_01,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2012-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_01,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2013-04,D1/D17a-D4-D17-D1g,Visible
+DA_CM_01,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2013-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_01,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2014-02,D1/D17a-D4-D17-D1g,Visible
+DA_CM_02,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2012-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_02,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2013-04,D1/D17a-D4-D17-D1g,Visible
+DA_CM_02,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2013-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_02,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2014-02,D1/D17a-D4-D17-D1g,Visible
+DA_CM_03,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2012-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_03,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2013-04,D1/D17a-D4-D17-D1g,Visible
+DA_CM_03,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2013-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_03,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2014-02,D1/D17a-D4-D17-D1g,Visible
+DA_CM_04,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2012-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_04,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2013-04,D1/D17a-D4-D17-D1g,Visible
+DA_CM_04,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2013-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_04,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2014-02,D1/D17a-D4-D17-D1g,Visible
+DA_CM_05,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2012-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_05,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2013-04,D1/D17a-D4-D17-D1g,Visible
+DA_CM_05,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2013-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_05,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2014-02,D1/D17a-D4-D17-D1g,Visible
+DA_CM_06,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2012-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_06,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2013-04,D1/D17a-D4-D17-D1g,Visible
+DA_CM_06,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2013-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_06,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2014-02,D1/D17a-D4-D17-D1g,Visible
+DA_CM_07,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2012-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_07,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2013-04,D1/D17a-D4-D17-D1g,Visible
+DA_CM_07,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2013-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_07,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2014-02,D1/D17a-D4-D17-D1g,Visible
+DA_CM_08,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2012-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_08,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2013-04,D1/D17a-D4-D17-D1g,Visible
+DA_CM_08,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2013-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_08,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2014-02,D1/D17a-D4-D17-D1g,Visible
+DA_CM_09,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2012-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_09,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2013-04,D1/D17a-D4-D17-D1g,Visible
+DA_CM_09,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2013-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_09,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2014-02,D1/D17a-D4-D17-D1g,Visible
+DA_CM_10,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2012-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_10,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2013-04,D1/D17a-D4-D17-D1g,Visible
+DA_CM_10,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2013-09,D5/D1/D4-D5a,Visible
+DA_CM_10,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2013-09,D17a,Visible
+DA_CM_10,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2014-02,D1/D17a-D4-D17-D1g,Visible
+DA_CM_11,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2012-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_11,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2013-04,D1/D17a-D4-D17-D1g,Visible
+DA_CM_11,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2013-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_11,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2014-02,D1/D17a-D4-D17-D1g,Visible
+DA_CM_12,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2012-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_12,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2013-04,D1/D17a-D4-D17-D1g,Visible
+DA_CM_12,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2013-09,D1/D17a-D4-D17-D1g,Visible
+DA_CM_12,Cyphastrea microphthalma,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2014-02,D1/D17a-D4-D17-D1g,Visible
+DA_PD_01,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2012-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_01,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2013-04,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_01,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2013-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_01,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),1,Not reported,2014-02,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_02,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2012-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_02,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2013-04,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_02,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2013-09,,No bar shown
+DA_PD_02,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),2,Not reported,2014-02,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_03,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2012-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_03,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2013-04,D5-D5c-D4a-D5b-D4-D5j,Visible
+DA_PD_03,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2013-09,,No bar shown
+DA_PD_03,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),3,Not reported,2014-02,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_04,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2012-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_04,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2013-04,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_04,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2013-09,,No bar shown
+DA_PD_04,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),4,Not reported,2014-02,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_05,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2012-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_05,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2013-04,D5-D5c-D4a-D5b-D4-D5j,Visible
+DA_PD_05,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2013-09,D5-D5c-D4a-D5b-D4-D5j,Visible
+DA_PD_05,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),5,Not reported,2014-02,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_06,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2012-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_06,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2013-04,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_06,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2013-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_06,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),6,Not reported,2014-02,D5-D5c-D4a-D5b-D4-D5j,Visible
+DA_PD_07,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2012-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_07,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2013-04,,No bar shown
+DA_PD_07,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2013-09,,No bar shown
+DA_PD_07,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),7,Not reported,2014-02,,No bar shown
+DA_PD_08,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2012-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_08,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2013-04,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_08,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2013-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_08,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),8,Not reported,2014-02,,No bar shown
+DA_PD_09,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2012-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_09,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2013-04,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_09,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2013-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_09,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),9,Not reported,2014-02,,No bar shown
+DA_PD_10,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2012-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_10,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2013-04,,No bar shown
+DA_PD_10,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2013-09,,No bar shown
+DA_PD_10,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),10,Not reported,2014-02,,No bar shown
+DA_PD_11,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2012-09,D5-D5a-D4-D5f-D4a,Visible
+DA_PD_11,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2013-04,,No bar shown
+DA_PD_11,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2013-09,,No bar shown
+DA_PD_11,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),11,Not reported,2014-02,,No bar shown
+DA_PD_12,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2012-09,D5-D5c-D4a-D5b-D4-D5j,Visible
+DA_PD_12,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2013-04,,No bar shown
+DA_PD_12,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2013-09,D5-D5c-D4a-D5b-D4-D5j,Visible
+DA_PD_12,Platygyra daedalea,Oman Sea,Dibba - Al Aqah (combined),12,Not reported,2014-02,,No bar shown

@@ -1,0 +1,202 @@
+Tagged colony,Sample number,Genus,...4,Sampling locality,Sampling time in 2016,Bleaching prevalence
+,,,Species,,,
+PBBD01,FH-16Z-071,Porites,cylindrica,Baie des Citrons,February,NB
+PBBD01,FH-16Z-372,Porites,cylindrica,Baie des Citrons,April,NB
+PBBD01,FH-16Z-D-005,Porites,cylindrica,Baie des Citrons,December,NB
+PBBD02,FH-16Z-072,Porites,cylindrica,Baie des Citrons,February,NB
+PBBD02,FH-16Z-389,Porites,cylindrica,Baie des Citrons,April,NB
+PBBD02,FH-16Z-D-009,Porites,cylindrica,Baie des Citrons,December,NB
+PBBD03,FH-16Z-073,Porites,cylindrica,Baie des Citrons,February,NB
+PBBD03,FH-16Z-393,Porites,cylindrica,Baie des Citrons,April,NB
+PBBD03,FH-16Z-D-007,Porites,cylindrica,Baie des Citrons,December,NB
+PBBD04,FH-16Z-074,Porites,cylindrica,Baie des Citrons,February,NB
+PBBD04,FH-16Z-398,Porites,cylindrica,Baie des Citrons,April,NB
+PBBD04,FH-16Z-D-015,Porites,cylindrica,Baie des Citrons,December,NB
+PBBD06,FH-16Z-076,Porites,cylindrica,Baie des Citrons,February,NB
+PBBD06,FH-16Z-383,Porites,cylindrica,Baie des Citrons,April,NB
+PBBD06,FH-16Z-D-001,Porites,cylindrica,Baie des Citrons,December,NB
+PBBD09,FH-16Z-371,Porites,cylindrica,Baie des Citrons,April,NB
+PBBD09,FH-16Z-D-013,Porites,cylindrica,Baie des Citrons,December,NB
+PCAM01,FH-16Z-151,Pocillopora,acuta,Amédée,February,NB
+PCAM01,FH-16Z-434,Pocillopora,acuta,Amédée,April,NB
+PCAM01,FH-16Z-583,Pocillopora,acuta,Amédée,July,NB
+PCAM01,FH-16Z-D-105,Pocillopora,acuta,Amédée,December,NB
+PCAM02,FH-16Z-152,Pocillopora,damicornis,Amédée,February,PB
+PCAM02,FH-16Z-D-097,Pocillopora,damicornis,Amédée,December,PB
+PCAM03,FH-16Z-153,Pocillopora,acuta,Amédée,February,PB
+PCAM03,FH-16Z-412,Pocillopora,acuta,Amédée,April,NB
+PCAM03,FH-16Z-560,Pocillopora,acuta,Amédée,July,-
+PCAM04,FH-16Z-154,Pocillopora,acuta,Amédée,February,PB
+PCAM04,FH-16Z-408,Pocillopora,acuta,Amédée,April,NB
+PCAM04,FH-16Z-D-083,Pocillopora,acuta,Amédée,December,NB
+PCAM05,FH-16Z-155,Pocillopora,acuta,Amédée,February,B
+PCAM05,FH-16Z-403,Pocillopora,acuta,Amédée,April,NB
+PCAM06,FH-16Z-156,Pocillopora,acuta,Amédée,February,PB
+PCAM06,FH-16Z-401,Pocillopora,acuta,Amédée,April,PB
+PCAM06,FH-16Z-552,Pocillopora,acuta,Amédée,July,_
+PCAM06,-,Pocillopora,acuta,Amédée,December,DEAD
+PCAM07,FH-16Z-157,Pocillopora,acuta,Amédée,February,NB
+PCAM07,FH-16Z-551,Pocillopora,acuta,Amédée,July,NB
+PCAM07,FH-16Z-D-109,Pocillopora,acuta,Amédée,December,DEAD
+PCAM08,FH-16Z-158,Pocillopora,acuta,Amédée,February,B
+PCAM08,FH-16Z-545,Pocillopora,acuta,Amédée,July,_
+PCAM08,-,Pocillopora,acuta,Amédée,December,DEAD
+PCAM09,FH-16Z-159,Pocillopora,acuta,Amédée,February,PB
+PCAM09,FH-16Z-542,Pocillopora,acuta,Amédée,July,PB
+PCAM09,-,Pocillopora,acuta,Amédée,December,DEAD
+PCAM10,FH-16Z-160,Pocillopora,damicornis,Amédée,February,B
+PCAM10,FH-16Z-543,Pocillopora,damicornis,Amédée,July,_
+PCAM10,-,Pocillopora,damicornis,Amédée,December,DEAD
+PCBD01,FH-16Z-091,Pocillopora,damicornis,Baie des Citrons,February,NB
+PCBD01,FH-16Z-361,Pocillopora,damicornis,Baie des Citrons,April,NB
+PCBD02,FH-16Z-092,Pocillopora,damicornis,Baie des Citrons,February,B
+PCBD02,FH-16Z-397,Pocillopora,damicornis,Baie des Citrons,April,NB
+PCBD02,FH-16Z-524,Pocillopora,damicornis,Baie des Citrons,July,_
+PCBD02,FH-16Z-D-014,Pocillopora,damicornis,Baie des Citrons,December,NB
+PCBD03,FH-16Z-093,Pocillopora,acuta,Baie des Citrons,February,B
+PCBD03,FH-16Z-377,Pocillopora,acuta,Baie des Citrons,April,NB
+PCBD03,FH-16Z-519,Pocillopora,acuta,Baie des Citrons,July,_
+PCBD04,FH-16Z-094,Pocillopora,acuta,Baie des Citrons,February,B
+PCBD04,FH-16Z-363,Pocillopora,acuta,Baie des Citrons,April,PB
+PCBD04,FH-16Z-527,Pocillopora,acuta,Baie des Citrons,July,_
+PCBD04,FH-16Z-D-025,Pocillopora,acuta,Baie des Citrons,December,NB
+PCBD05,FH-16Z-095,Pocillopora,acuta,Baie des Citrons,February,NB
+PCBD05,FH-16Z-501,Pocillopora,acuta,Baie des Citrons,July,NB
+PCBD06,FH-16Z-096,Pocillopora,damicornis,Baie des Citrons,February,NB
+PCBD06,FH-16Z-526,Pocillopora,damicornis,Baie des Citrons,July,NB
+PCBD06,FH-16Z-D-026,Pocillopora,damicornis,Baie des Citrons,December,NB
+PCBD07,FH-16Z-097,Pocillopora,damicornis,Baie des Citrons,February,B
+PCBD07,FH-16Z-400,Pocillopora,damicornis,Baie des Citrons,April,B
+PCBD07,-,Pocillopora,damicornis,Baie des Citrons,July,DEAD
+PCBD08,FH-16Z-098,Pocillopora,acuta,Baie des Citrons,February,B
+PCBD08,FH-16Z-369,Pocillopora,acuta,Baie des Citrons,April,B
+PCBD08,-,Pocillopora,acuta,Baie des Citrons,July,DEAD
+PCBD09,FH-16Z-099,Pocillopora,acuta,Baie des Citrons,February,B
+PCBD09,FH-16Z-387,Pocillopora,acuta,Baie des Citrons,April,NB
+PCBD09,FH-16Z-517,Pocillopora,acuta,Baie des Citrons,July,_
+PCBD09,FH-16Z-D-002,Pocillopora,acuta,Baie des Citrons,December,PB
+PCBD10,FH-16Z-100,Pocillopora,damicornis,Baie des Citrons,February,B
+PCBD10,FH-16Z-379,Pocillopora,damicornis,Baie des Citrons,April,PB
+PCBD10,FH-16Z-512,Pocillopora,damicornis,Baie des Citrons,July,_
+PCBD10,-,Pocillopora,damicornis,Baie des Citrons,December,DEAD
+PCIC01,FH-16Z-001,Pocillopora,damicornis,Ile Aux Canard,February,B
+PCIC01,FH-16Z-329,Pocillopora,damicornis,Ile Aux Canard,April,NB
+PCIC01,FH-16Z-487,Pocillopora,damicornis,Ile Aux Canard,July,NB
+PCIC01,FH-16Z-D-058,Pocillopora,damicornis,Ile Aux Canard,December,NB
+PCIC02,FH-16Z-002,Pocillopora,damicornis,Ile Aux Canard,February,PB
+PCIC02,FH-16Z-D-050,Pocillopora,damicornis,Ile Aux Canard,December,NB
+PCIC03,FH-16Z-003,Pocillopora,damicornis,Ile Aux Canard,February,B
+PCIC03,FH-16Z-330,Pocillopora,damicornis,Ile Aux Canard,April,NB
+PCIC03,FH-16Z-D-045,Pocillopora,damicornis,Ile Aux Canard,December,NB
+PCIC04,FH-16Z-004,Pocillopora,damicornis,Ile Aux Canard,February,B
+PCIC04,FH-16Z-483,Pocillopora,damicornis,Ile Aux Canard,July,NB
+PCIC04,FH-16Z-D-047,Pocillopora,damicornis,Ile Aux Canard,December,NB
+PCIC05,FH-16Z-005,Pocillopora,damicornis,Ile Aux Canard,February,PB
+PCIC05,FH-16Z-332,Pocillopora,damicornis,Ile Aux Canard,April,NB
+PCIC05,FH-16Z-D-033,Pocillopora,damicornis,Ile Aux Canard,December,NB
+PCIC06,FH-16Z-006,Pocillopora,acuta,Ile Aux Canard,February,B
+PCIC06,FH-16Z-354,Pocillopora,acuta,Ile Aux Canard,April,NB
+PCIC06,FH-16Z-490,Pocillopora,acuta,Ile Aux Canard,July,NB
+PCIC06,FH-16Z-D-034,Pocillopora,acuta,Ile Aux Canard,December,NB
+PCIC07,FH-16Z-007,Pocillopora,damicornis,Ile Aux Canard,February,B
+PCIC07,-,Pocillopora,damicornis,Ile Aux Canard,April,DEAD
+PCIC08,FH-16Z-008,Pocillopora,acuta,Ile Aux Canard,February,B
+PCIC08,FH-16Z-348,Pocillopora,acuta,Ile Aux Canard,April,NB
+PCIC08,FH-16Z-488,Pocillopora,acuta,Ile Aux Canard,July,NB
+PCIC08,FH-16Z-D-059,Pocillopora,acuta,Ile Aux Canard,December,NB
+PCIC09,FH-16Z-009,Pocillopora,damicornis,Ile Aux Canard,February,NB
+PCIC09,FH-16Z-335,Pocillopora,damicornis,Ile Aux Canard,April,NB
+PCIC09,FH-16Z-493,Pocillopora,damicornis,Ile Aux Canard,July,NB
+PCIC10,FH-16Z-010,Pocillopora,damicornis,Ile Aux Canard,February,PB
+PCIC10,FH-16Z-337,Pocillopora,damicornis,Ile Aux Canard,April,NB
+PCIC10,FH-16Z-494,Pocillopora,damicornis,Ile Aux Canard,July,_
+PCIC10,-,Pocillopora,damicornis,Ile Aux Canard,December,DEAD
+PMAM01,FH-16Z-121,Porites,sp.,Amédée,February,NB
+PMAM01,FH-16Z-432,Porites,sp.,Amédée,April,NB
+PMAM01,FH-16Z-D-102,Porites,sp.,Amédée,December,NB
+PMAM02,FH-16Z-122,Porites,sp.,Amédée,February,NB
+PMAM02,FH-16Z-582,Porites,sp.,Amédée,July,PB
+PMAM03,FH-16Z-123,Porites,sp.,Amédée,February,PB
+PMAM03,FH-16Z-D-099,Porites,sp.,Amédée,December,NB
+PMAM04,FH-16Z-124,Porites,sp.,Amédée,February,PB
+PMAM04,FH-16Z-D-110,Porites,sp.,Amédée,December,PB
+PMAM05,FH-16Z-125,Porites,sp.,Amédée,February,PB
+PMAM05,FH-16Z-541,Porites,sp.,Amédée,July,NB
+PMAM07,FH-16Z-127,Porites,sp.,Amédée,February,B
+PMAM07,,Porites,sp.,Amédée,April,DEAD
+PMAM08,FH-16Z-128,Porites,sp.,Amédée,February,PB
+PMAM08,FH-16Z-547,Porites,sp.,Amédée,July,PB
+PMAM08,FH-16Z-D-113,Porites,sp.,Amédée,December,NB
+PMAM09,FH-16Z-129,Porites,sp.,Amédée,February,PB
+PMAM09,FH-16Z-548,Porites,sp.,Amédée,July,PB
+PMAM09,FH-16Z-D-112,Porites,sp.,Amédée,December,B
+PMAM10,FH-16Z-130,Porites,sp.,Amédée,February,NB
+PMAM10,FH-16Z-546,Porites,sp.,Amédée,July,PB
+PMBD01,FH-16Z-081,Porites,sp.,Baie des Citrons,February,NB
+PMBD01,FH-16Z-374,Porites,sp.,Baie des Citrons,April,NB
+PMBD02,FH-16Z-082,Porites,sp.,Baie des Citrons,February,B
+PMBD02,FH-16Z-375,Porites,sp.,Baie des Citrons,April,PB
+PMBD03,FH-16Z-083,Porites,sp.,Baie des Citrons,February,B
+PMBD03,FH-16Z-388,Porites,sp.,Baie des Citrons,April,PB
+PMBD03,FH-16Z-502,Porites,sp.,Baie des Citrons,July,NB
+PMBD03,FH-16Z-D-008,Porites,sp.,Baie des Citrons,December,NB
+PMBD04,FH-16Z-084,Porites,sp.,Baie des Citrons,February,PB
+PMBD04,FH-16Z-391,Porites,sp.,Baie des Citrons,April,PB
+PMBD04,FH-16Z-506,Porites,sp.,Baie des Citrons,July,NB
+PMBD04,FH-16Z-D-012,Porites,sp.,Baie des Citrons,December,NB
+PMBD05,FH-16Z-085,Porites,sp.,Baie des Citrons,February,B
+PMBD05,FH-16Z-384,Porites,sp.,Baie des Citrons,April,PB
+PMBD05,FH-16Z-D-016,Porites,sp.,Baie des Citrons,December,NB
+PMBD06,FH-16Z-086,Porites,sp.,Baie des Citrons,February,NB
+PMBD06,FH-16Z-090,Porites,sp.,Baie des Citrons,February,PB
+PMBD06,FH-16Z-520,Porites,sp.,Baie des Citrons,July,_
+PMBD07,FH-16Z-087,Porites,sp.,Baie des Citrons,February,NB
+PMBD07,FH-16Z-367,Porites,sp.,Baie des Citrons,April,NB
+PMBD07,FH-16Z-D-024,Porites,sp.,Baie des Citrons,December,NB
+PMBD08,FH-16Z-088,Porites,sp.,Baie des Citrons,February,NB
+PMBD08,FH-16Z-322,Porites,sp.,Baie des Citrons,April,NB
+PMBD08,FH-16Z-D-021,Porites,sp.,Baie des Citrons,December,NB
+PMBD09,FH-16Z-089,Porites,sp.,Baie des Citrons,February,PB
+PMBD09,FH-16Z-396,Porites,sp.,Baie des Citrons,April,PB
+PMBD09,FH-16Z-516,Porites,sp.,Baie des Citrons,July,_
+PMBD09,FH-16Z-D-003,Porites,sp.,Baie des Citrons,December,NB
+PMBD10,FH-16Z-511,Porites,sp.,Baie des Citrons,July,NB
+PMIC01,FH-16Z-021,Porites,sp.,Ile Aux Canard,February,NB
+PMIC01,FH-16Z-347,Porites,sp.,Ile Aux Canard,April,NB
+PMIC01,FH-16Z-485,Porites,sp.,Ile Aux Canard,July,_
+PMIC01,FH-16Z-D-051,Porites,sp.,Ile Aux Canard,December,NB
+PMIC02,FH-16Z-022,Porites,sp.,Ile Aux Canard,February,NB
+PMIC02,FH-16Z-328,Porites,sp.,Ile Aux Canard,April,NB
+PMIC02,FH-16Z-D-049,Porites,sp.,Ile Aux Canard,December,NB
+PMIC03,FH-16Z-023,Porites,sp.,Ile Aux Canard,February,NB
+PMIC03,FH-16Z-351,Porites,sp.,Ile Aux Canard,April,NB
+PMIC03,FH-16Z-473,Porites,sp.,Ile Aux Canard,July,­
+PMIC03,FH-16Z-D-042,Porites,sp.,Ile Aux Canard,December,NB
+PMIC04,FH-16Z-024,Porites,sp.,Ile Aux Canard,February,NB
+PMIC04,FH-16Z-327,Porites,sp.,Ile Aux Canard,April,NB
+PMIC04,FH-16Z-496,Porites,sp.,Ile Aux Canard,July,_
+PMIC04,FH-16Z-D-048,Porites,sp.,Ile Aux Canard,December,NB
+PMIC04,FH-16Z-D-038,Porites,sp.,Ile Aux Canard,December,NB
+PMIC05,FH-16Z-025,Porites,sp.,Ile Aux Canard,February,NB
+PMIC06,FH-16Z-333,Porites,sp.,Ile Aux Canard,April,NB
+PMIC07,FH-16Z-027,Porites,sp.,Ile Aux Canard,February,NB
+PMIC08,FH-16Z-028,Porites,sp.,Ile Aux Canard,February,NB
+PMIC08,FH-16Z-341,Porites,sp.,Ile Aux Canard,April,NB
+PMIC08,FH-16Z-495,Porites,sp.,Ile Aux Canard,July,NB
+PMIC08,FH-16Z-D-036,Porites,sp.,Ile Aux Canard,December,NB
+PMIC09,FH-16Z-029,Porites,sp.,Ile Aux Canard,February,NB
+PMIC09,FH-16Z-344,Porites,sp.,Ile Aux Canard,April,NB
+PMIC09,FH-16Z-498,Porites,sp.,Ile Aux Canard,July,_
+PMIC09,FH-16Z-D-037,Porites,sp.,Ile Aux Canard,December,NB
+PMOU01,FH-16Z-181,Porites,sp.,Fausse Passe de Uitoé,February,NB
+PMOU01,FH-16Z-D-075,Porites,sp.,Fausse passe de Uitoé,December,PB
+PMOU02,FH-16Z-182,Porites,sp.,Fausse Passe de Uitoé,February,NB
+PMOU03,FH-16Z-183,Porites,sp.,Fausse Passe de Uitoé,February,NB
+PMOU04,FH-16Z-184,Porites,sp.,Fausse Passe de Uitoé,February,NB
+PMOU05,FH-16Z-185,Porites,sp.,Fausse Passe de Uitoé,February,NB
+PMOU05,FH-16Z-D-073,Porites,sp.,Fausse Passe de Uitoé,December,NB
+PMOU06,FH-16Z-186,Porites,sp.,Fausse passe de Uitoé,February,NB
+PMOU07,FH-16Z-187,Porites,sp.,Fausse Passe de Uitoé,February,NB
+PMOU07,FH-16Z-D-068,Porites,sp.,Fausse passe de Uitoé,December,NB
+PMOU08,FH-16Z-188,Porites,sp.,Fausse Passe de Uitoé,February,NB
+PMOU08,FH-16Z-D-071,Porites,sp.,Fausse Passe de Uitoé,December,PB

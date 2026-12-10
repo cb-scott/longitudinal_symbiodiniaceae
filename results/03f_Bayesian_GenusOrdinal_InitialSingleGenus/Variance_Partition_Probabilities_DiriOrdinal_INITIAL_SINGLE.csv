@@ -1,0 +1,5 @@
+coefficient,p_phylo_above_third,p_trait_above_third,p_resid_above_third,p_phylo_leads,p_trait_leads,p_resid_leads
+Baseline rate,0.39825,0.36475,0.603,0.2645,0.27425,0.46125
+PC1 sensitivity,0.434,0.61975,0.2325,0.3235,0.51975,0.15675
+PC2 sensitivity,0.56625,0.57125,0.14725,0.45275,0.45475,0.0925
+PC3 sensitivity,0.50175,0.50425,0.31,0.403,0.3825,0.2145
