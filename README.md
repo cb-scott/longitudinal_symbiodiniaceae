@@ -12,8 +12,9 @@ traits. The analyses operate at two complementary resolutions:
 
 Contact: Carly Scott, cabscott@unc.edu
 
-Did I miss your data? If you’d like to see it included in this database,
-please [email me](mailto:cabscott@unc.edu).
+> [!NOTE]
+> Did I miss your data? If you’d like to see it included in this database,
+> please [email me](mailto:cabscott@unc.edu).
 
 ## Analysis overview
 
@@ -60,9 +61,6 @@ species, and 42 study labels, spanning August 1998 through April 2024.
 The dated genus-level database release is in `db/`. The analysis reads
 `raw_data/Long_Symbiont_Manual.csv`, which is equivalent to `db/LongitudinalSymbiontDB_Nov172026.csv`.
 
-RData objects are provided for intermediate analysis steps for ease of use, alongside CSV
-versions for long-term access. The scripts identify the location of CSV versions of data contained in RData objects. 
-
 ### Genus-level Database Description
 
 | Column | Type | Description |
@@ -105,9 +103,11 @@ Script `00c` produces both files.
 
 Genus codes are `A` (Symbiodinium), `B` (Breviolum), `C` (Cladocopium), and
 `D` (Durusdinium). Co-dominant genera are joined with underscores, as in `A_C`.
-The RData object stores both sampling-date columns as R dates.
 
 ## Pipeline order
+
+To reproduce the analyses using the supplied cleaned and processed data,
+start at **step `03`**.
 
 Scripts are numbered by analysis stage. Letter suffixes indicate execution
 order within a stage.
@@ -124,6 +124,9 @@ Open the numbered R scripts in RStudio and use the repository root as the
 working directory. The supplied curated data and intermediates let readers
 start with the analysis stages. Script `01a` uses the supplied satellite cache.
 CmdStan compiles the Stan models locally when a fit is needed.
+
+RData objects are provided for intermediate analysis steps for ease of use, alongside CSV
+versions for long-term access. The scripts identify the location of CSV versions of data contained in RData objects.
 
 | Script | Main inputs | Main outputs |
 |---|---|---|
