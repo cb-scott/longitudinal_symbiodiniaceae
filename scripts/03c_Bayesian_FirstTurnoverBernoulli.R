@@ -235,7 +235,7 @@ stan_dat.ber.first$prior_only <- 0L
 #-------- Load the saved model or sample it when absent ------------
 model_file <- "intermediate_data/03c_Bayesian_FirstTurnoverBernoulli/stan_dirichlet_explicit_bernoulli_first.RDS"
 
-if (file.exists(model_file) && Sys.getenv("REFIT_MODELS") != "1") {
+if (file.exists(model_file)) {
   fit_dirichlet_partition_ber_first <- readRDS(model_file)
 } else {
   mod.ber <- cmdstan_model("scripts/coral_dirichlet_partition_bernoulli_site.stan", dir = "intermediate_data/03c_Bayesian_FirstTurnoverBernoulli")

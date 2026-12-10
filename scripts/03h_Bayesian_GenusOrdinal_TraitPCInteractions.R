@@ -248,7 +248,7 @@ stan_dat_trait$prior_only <- 0L
 #-------- Load the saved model or sample it when absent ------------
 model_file <- "intermediate_data/03h_Bayesian_GenusOrdinal_TraitPCInteractions/stan_dirichlet_traitpc_interactions_ordinal.RDS"
 
-if (file.exists(model_file) && Sys.getenv("REFIT_MODELS") != "1") {
+if (file.exists(model_file)) {
   fit_traitpc_interactions <- readRDS(model_file)
 } else {
   mod_trait <- cmdstan_model("scripts/coral_traitpc_interactions_ordinal.stan", dir = "intermediate_data/03h_Bayesian_GenusOrdinal_TraitPCInteractions")

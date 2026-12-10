@@ -61,61 +61,12 @@ The database has one row per coral-colony observation at a sampling time. The
 current release contains 10,398 observations from 2,995 colonies, 67 coral
 species, and 42 study labels, spanning August 1998 through April 2024.
 
-Two equivalent copies are provided for different purposes:
+The dated database release is in `db/`. The analysis reads
+`raw_data/Long_Symbiont_Manual.csv`.
 
-- `db/LongitudinalSymbiontDB_Nov172026.xlsx` is the dated version of the database which was used in this
-  analysis (current release). A stable CSV version is also provided in the 'db' directory.
-- `raw_data/Long_Symbiont_Manual.xlsx` is equivalent to `db/LongitudinalSymbiontDB_Nov172026.xlsx` and is used as the input for the analysis. A stable CSV version is provided in, `raw_data/Long_Symbiont_Manual.csv`.
-
-### Saved R objects and source inputs
-
-CSV exports sit beside their RData archive in the producing script folder.
-CSV exports for supplied archives in `raw_data/` also sit beside their
-archives. Archive paths below are relative to the repository
-root, and CSV paths are relative to their archive. CSV row labels are
-stored in `.row_name` where applicable. Each script lists the export paths
-next to its archive load. Use the CSVs to access the data if an archive cannot
-be opened. The scripts load the archives to preserve R types, grouping and
-phyloseq structure.
-
-| R archive | Object CSV paths | Source data |
-| --- | --- | --- |
-| `intermediate_data/00a_RawReads_SymPortal_Preprocessing/get.taxa.nunez.Rdata` | `get.taxa.csv` | Taxonomy matrix assigned from ITS2 sequences. See `remote_run_resources/Nunez_2023asstax.ITS2.R`. Downstream joins use `intermediate_data/00a_RawReads_SymPortal_Preprocessing/PRJNA794042_meta.csv` and `raw_data/00b_00c_Study_Source_Data/NunezMeta.tsv`. |
-| `intermediate_data/00a_RawReads_SymPortal_Preprocessing/Nunez_OTUtable.ITS2.Rdata` | `seqtab.nochim.csv` | Sample-by-sequence count matrix derived from PRJNA794042 FASTQ reads. See `remote_run_resources/Nunez_2023.ITS2.R` and the metadata paths above. |
-| `raw_data/00b_00c_Study_Source_Data/clones_meta_me6.RData` | `Manzello_clones_meta_me6.csv` | Supplied Manzello metadata. No source CSV for this object is identified in the repository. |
-| `raw_data/00b_00c_Study_Source_Data/Starko_Porites_DIV.RData` | `Porites_DIV__otu_table.csv` and `Porites_DIV__sam_data.csv` | Supplied phyloseq object. `raw_data/00b_00c_Study_Source_Data/2015_Starko_Mortality_and_bleaching.csv` and `raw_data/00b_00c_Study_Source_Data/2016_Starko_Mortality_and_bleaching.csv` are separate inputs joined by script 00b. |
-| `raw_data/reference/Starko_Porites_Profiles2.RData` | `Porites_Profiles2__otu_table.csv` and `Porites_Profiles2__sam_data.csv` | Supplied phyloseq profile object. The current scripts do not load this archive. |
-| `intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata` | `all.colonydists.csv`, `alpha.csv`, `method.summary.csv`, `all.taxonchanges.csv`, `turnover.dat.csv`, and `turnover.partition.csv`. | Derived by script 00c from its study inputs, including the abundance and metadata CSVs listed below. |
-| `intermediate_data/01a_EnvironmentalData_Extraction_PCA/EnvData_PCs.Rdata` | `env.data.final.csv` | Derived from `raw_data/Long_Symbiont_Manual.csv`, the colony distances archive above, and the `sst_v2_*.csv`, `color_v2_*.csv`, and `precip_v2_*.csv` extractions in `intermediate_data/01a_EnvironmentalData_Extraction_PCA/envdata/`. |
-| `intermediate_data/02a_AnalysisDataset_Cleaning/LongZooxInputData_wEnv.Rdata` | `genlevel.csv` and `all_datapoints.csv` | Derived from `raw_data/Long_Symbiont_Manual.csv` joined to the environmental PCA archive above. |
-| `intermediate_data/McWilliam_2018_Trait_PCA/McWilliam_2018_coral_trait_PCA_scores.RData` | `McWilliam_2018_coral_trait_PCA_scores.csv` | Trait scores derived from `raw_data/McWilliam_2018_coral_traits_and_biogeography.csv` by the historical `McWilliam_2018/analysis.R`. |
-
-The historical `archive_unused/data/McWilliam_2018/analysis.R` in Git
-(commit `bdc14de`) produced the McWilliam trait PCA archive from the coral
-traits and biogeography CSV. Each Bayesian script from `03a` through `03h`
-loads the shared scores. Script `03h` also writes its analysis-specific
-standardized scores to
-`results/03h_Bayesian_GenusOrdinal_TraitPCInteractions/McWilliam_2018_standardized_trait_PC_scores.csv`.
-
-Script 00c reads these CSVs in addition to the Nunez-Pons metadata listed above:
-
-- `raw_data/00b_00c_Study_Source_Data/Lee_Symportal_Metadata__table.csv`,
-  `raw_data/00b_00c_Study_Source_Data/Terraneo_SymPortal_Metadata__table.csv`,
-  and `raw_data/00b_00c_Study_Source_Data/Tarraneo_Meta.csv`.
-- `raw_data/00b_00c_Study_Source_Data/Buzzoni2026_DIVs.csv`,
-  `raw_data/00b_00c_Study_Source_Data/Buzzoni2026_metadata.csv`,
-  and `raw_data/00b_00c_Study_Source_Data/Claar_Symportal_BioPRJ_Meta__table.csv`.
-- `raw_data/00b_00c_Study_Source_Data/van_nynatten_sample_metadata.csv`,
-  `raw_data/00b_00c_Study_Source_Data/van_nynatten_survey_metadata.csv`, and
-  `raw_data/00b_00c_Study_Source_Data/van_nynatten_expeditions.csv`.
-- `raw_data/00b_00c_Study_Source_Data/Leinbach_profs.csv`,
-  `raw_data/00b_00c_Study_Source_Data/Howells_DIVs_Meta__table.csv`,
-  `raw_data/00b_00c_Study_Source_Data/Jung_2021_Symportal_post_med_absolut abundances_meta.csv`,
-  `raw_data/00b_00c_Study_Source_Data/Alessi_ITS2_results.csv`, and
-  `raw_data/00b_00c_Study_Source_Data/Glass_2026_PostMED_relative_abundance.csv`.
-- `raw_data/00b_00c_Study_Source_Data/Powell_DIVs.csv`,
-  `raw_data/00b_00c_Study_Source_Data/Powell_sample_info_curacao_2020.csv`,
-  and `raw_data/00b_00c_Study_Source_Data/deSouza_Symportal.csv`.
+RData objects are provided for intermediate analysis steps, alongside CSV
+versions for long-term access. The scripts identify the intermediate files
+and their CSV counterparts.
 
 ### Genus-level database columns
 
@@ -124,7 +75,7 @@ Script 00c reads these CSVs in addition to the Nunez-Pons metadata listed above:
 | `SPECIES` | character | Host coral species in uppercase `GENUS_SPECIES` format, for example `PORITES_LOBATA`. |
 | `COLONY_ID` | character | Unique colony identifier, generally prefixed by a study code. |
 | `STUDY` | character | Source-study citation or study identifier. |
-| `DATE` | ISO 8601 timestamp in CSV | Sampling date. Exact dates are retained when reported; month-only observations use the first of the month, and approximate mid- or end-of-month observations use the 15th or 30th. |
+| `DATE` | character (`YYYY-MM-DD`) | Sampling date. Exact dates are retained when reported; month-only observations use the first of the month, and approximate mid- or end-of-month observations use the 15th or 30th. |
 | `GENUS` | character | Dominant Symbiodiniaceae genus. Co-dominant genera are joined with underscores and sorted alphabetically. |
 | `SUBTYPE` | character | Legacy dominant species/type label retained for provenance and backward compatibility; see the note below. |
 | `BLEACHING_OBS` | character | Observed bleaching status (`Y`, `N`, or blank/not reported). |
@@ -154,45 +105,10 @@ DIV relative-abundance data using Bray-Curtis and weighted UniFrac distances.
 
 ## DIV-level database
 
-`intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata` is a second data product for
-analyses on finer-scale Symbiodiniaceae community turnover. Its
-primary object, `all.colonydists`, contains 3,127 sequential colony intervals
-and includes the following columns:
-
-### DIV-level database columns
-
-| Column | Type | Description |
-|---|---|---|
-| `STUDY` | character | Short study identifier used to link the interval to its source dataset. |
-| `COLONY_ID` | character | Unique coral-colony identifier. |
-| `SPECIES` | character | Host coral species in uppercase `GENUS_SPECIES` format. |
-| `FROM_DATE` | date | Starting date of the sequential sampling interval. |
-| `TO_DATE` | date | Ending date of the sequential sampling interval. |
-| `FROM_DOM_DIV` | character | Dominant DIV at the start of the interval. |
-| `FROM_DOM_DIV_RA` | numeric | Relative abundance of the starting dominant DIV at `FROM_DATE`. |
-| `TO_DOM_DIV` | character | Dominant DIV at the end of the interval. |
-| `TO_DOM_DIV_RA` | numeric | Relative abundance of the ending dominant DIV at `TO_DATE`. |
-| `TO_DIV` | character | Ending dominant DIV retained as the lookup key for its abundance at the start of the interval. |
-| `TO_DIV_FROM_RA` | numeric | Relative abundance at `FROM_DATE` of the DIV that is dominant at `TO_DATE`; zero indicates that it was not detected initially. |
-| `DIST` | numeric | Bray-Curtis distance between the sequential `FROM_DATE` and `TO_DATE` communities. |
-| `DIST_INITIAL` | numeric | Bray-Curtis distance between the colony's initial community and the community at `TO_DATE`. |
-| `UNIFRAC` | numeric | Weighted UniFrac distance between the sequential `FROM_DATE` and `TO_DATE` communities. |
-| `UNIFRAC_INITIAL` | numeric | Weighted UniFrac distance between the colony's initial community and the community at `TO_DATE`. |
-| `UNIFRAC_METHOD` | character | Method used for the sequential UniFrac value: sequence-based calculation or calibrated hybrid proxy. |
-| `UNIFRAC_INITIAL_METHOD` | character | Method used for the initial-reference UniFrac value: sequence-based calculation or calibrated hybrid proxy. |
-| `last_genus` | character | Dominant or co-dominant genus state at the start of the sequential interval. |
-| `initial_genus` | character | Dominant or co-dominant genus state at the colony's first observation. |
-| `LATITUDE` | numeric | Sampling latitude in decimal degrees. |
-| `LONGITUDE` | numeric | Sampling longitude in decimal degrees. |
-
-The starting and ending DIV identities are finer-resolution observations that
-are not converted into discrete DIV-switch calls by this pipeline. The current
-models use the continuous Bray-Curtis and weighted UniFrac distance columns,
-while the retained DIV identities allow other researchers to ask taxon-specific
-questions that were outside the scope of this analysis.
-
-The file also contains long-format taxon-change, turnover, turnover-partition,
-and method-summary objects generated during DIV harmonization.
+The DIV dataset contains 3,127 intervals between consecutive observations of
+the same coral colony. It includes Bray-Curtis and weighted UniFrac distances,
+sampling dates and coordinates, study and colony identifiers, host species, and
+the dominant symbiont genus state at the start of each interval.
 
 ## Pipeline order
 
@@ -207,37 +123,10 @@ order within a stage.
 | `03` | Bayesian hierarchical models |
 | `04` | Multistate Markov models |
 
-Run the numbered R scripts from the repository root. They write data products
-to their matching `intermediate_data/` folders and figures and tables to their
-matching `results/` folders. The two preprocessing stages can be skipped when
-using the supplied curated database and colony distances. Script `00a` records
-site-specific Longleaf and SymPortal commands for rebuilding the raw-read
-products.
-
-To rebuild the environmental PCs from the supplied satellite CSVs without
-refreshing them, run
-`REFRESH_ENV_DATA=0 Rscript scripts/01a_EnvironmentalData_Extraction_PCA.R`.
-To use the supplied environmental PCs, start at `02a`. Script `04a` and the
-genus-based `03` stages use the analysis dataset produced by `02a`. The two
-DIV-distance models use the `00c` and `01a` archives directly.
-
-Stan sources live in `scripts/`. CmdStan compiles them on the machine
-running the model. Compiled binaries and saved fits go in the matching
-`intermediate_data/` stage. The local fit RDS files are
-Git-ignored. Scripts `03c`, `03f`, `03g`, and `03h` reuse compatible files
-at their configured model paths when present. Set `REFIT_MODELS=1` when
-running these scripts against rebuilt or changed analysis inputs. The other
-Bayesian scripts refit on a normal run. A fresh checkout therefore needs CmdStan and its
-compiler toolchain to regenerate Bayesian fits. The repository does not
-currently pin R package versions.
-
-A rebuild of `02a` from the supplied curated CSV and environmental archive
-produces the same number of transition rows as the supplied `02a` archive.
-The rebuilt dataset has environmental PC values for 10,305 of 10,361
-transition rows, compared with all 10,361 in the supplied archive. The PC
-values also differ where both are present. Keep the supplied archive with
-its genus-model fits when reproducing existing model summaries. Refit those
-models when working from the rebuilt dataset.
+Open the numbered R scripts in RStudio and use the repository root as the
+working directory. The supplied curated data and intermediates let readers
+start with the analysis stages. Script `01a` uses the supplied satellite cache.
+CmdStan compiles the Stan models locally when a fit is needed.
 
 | Script | Main inputs | Main outputs |
 |---|---|---|
@@ -283,9 +172,8 @@ R dependencies: `tidyverse`, `readr`, `phyloseq`,
 
 Combines DIV-level SymPortal outputs across studies, assigns DIVs to genera,
 checks phylogenetic coverage, identifies sequential samples from the same
-colony, and computes Bray-Curtis and weighted UniFrac community distances. It
-also retains the underlying start/end DIV identities and relative abundances in
-`intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata`.
+colony, and computes the Bray-Curtis and weighted UniFrac distances used in
+the analysis.
 
 R dependencies: `tidyverse`, `readr`, `phyloseq`, `ape`, `phangorn`,
 `vegan`, and `janitor`.

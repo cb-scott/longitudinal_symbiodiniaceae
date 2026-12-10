@@ -2168,38 +2168,28 @@ stopifnot(
 )
 
 
-# 4. Retain final variables
+# 4. Report the distance estimation methods as a processing diagnostic.
+all.colonydists %>%
+  count(STUDY, UNIFRAC_METHOD) %>%
+  group_by(STUDY) %>%
+  mutate(proportion = n / sum(n)) %>%
+  ungroup() %>%
+  print(n = Inf)
+
+# 5. Save the interval fields used by the environmental and DIV analyses.
 all.colonydists <- all.colonydists %>%
   select(
-    STUDY, COLONY_ID, SPECIES,
-    FROM_DATE, TO_DATE,
-    DIST, DIST_INITIAL,
-    UNIFRAC, UNIFRAC_INITIAL,
-    UNIFRAC_METHOD, UNIFRAC_INITIAL_METHOD,
-    last_genus, initial_genus,
-    LATITUDE, LONGITUDE
+    STUDY, COLONY_ID, SPECIES, FROM_DATE, TO_DATE,
+    DIST, UNIFRAC, last_genus, LATITUDE, LONGITUDE
   ) %>%
   arrange(STUDY, COLONY_ID, FROM_DATE)
 
-
-# 5. Inspect distance estimation methods
-method.summary <- all.colonydists %>%
-  count(STUDY, UNIFRAC_METHOD) %>%
-  group_by(STUDY) %>%
-  mutate(
-    proportion = n / sum(n)
-  ) %>%
-  ungroup()
-
-print(method.summary, n = Inf)
-
-
-# 6. Save results
 save(
   all.colonydists,
-  alpha,
-  method.summary,
   file = "intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata"
 )
-
-ggplot(all.colonydists, aes(x=DIST, y=UNIFRAC, color= UNIFRAC_METHOD)) + geom_point()
+readr::write_csv(
+  all.colonydists,
+  "intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/all.colonydists.csv",
+  na = ""
+)

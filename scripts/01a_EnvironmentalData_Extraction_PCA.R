@@ -14,6 +14,10 @@ library(tidyverse)
 library(lubridate)
 library(missForest)
 
+# Use the supplied satellite cache for the analysis. Change to TRUE only
+# when intentionally refreshing the satellite extractions.
+refresh_environment <- FALSE
+
 # Create the script-specific results directory before writing outputs.
 dir.create("results/01a_EnvironmentalData_Extraction_PCA", recursive = TRUE, showWarnings = FALSE)
 source("scripts/helpers.R")
@@ -28,17 +32,11 @@ set_script_plot_device("results/01a_EnvironmentalData_Extraction_PCA")
 all_datapoints = readr::read_csv(
   "raw_data/Long_Symbiont_Manual.csv",
   na = "", guess_max = 100000, show_col_types = FALSE,
-  col_types = readr::cols(DATE = readr::col_datetime(), NOTES2 = readr::col_character())
-) %>%
-  mutate(DATE = as.Date(DATE))
+  col_types = readr::cols(DATE = readr::col_date(format = "%Y-%m-%d"), NOTES2 = readr::col_character())
+)
 
 # CSV data exports (repository-relative):
 #   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/all.colonydists.csv
-#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/alpha.csv
-#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/method.summary.csv
-#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/all.taxonchanges.csv
-#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/turnover.dat.csv
-#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/turnover.partition.csv
 load("intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata")
 
 bray_datapoints = all.colonydists %>%
@@ -208,8 +206,6 @@ make_id = function(i) {
 #if your final data has many NAs, it's worth reruning this script 2-3 times to see if they fill
 #the script includes a check to make sure you only rerun it for lon/lat/date combos that do not yet exist in the data
 #(this will make subsequent runs much faster)
-refresh_environment <- Sys.getenv("REFRESH_ENV_DATA", unset = "1") != "0"
-
 if (refresh_environment) future::plan(future::multisession, workers = 11)
 
 if (refresh_environment) furrr::future_map(seq_len(nrow(to_grab)), function(row) {

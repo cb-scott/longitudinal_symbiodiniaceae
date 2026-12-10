@@ -30,7 +30,7 @@ load("intermediate_data/01a_EnvironmentalData_Extraction_PCA/EnvData_PCs.Rdata")
 all_datapoints = readr::read_csv(
   "raw_data/Long_Symbiont_Manual.csv",
   na = "", guess_max = 100000, show_col_types = FALSE,
-  col_types = readr::cols(DATE = readr::col_datetime(), NOTES2 = readr::col_character())
+  col_types = readr::cols(DATE = readr::col_date(format = "%Y-%m-%d"), NOTES2 = readr::col_character())
 )
 
 # Report core dataset dimensions before applying analysis-specific cleaning.

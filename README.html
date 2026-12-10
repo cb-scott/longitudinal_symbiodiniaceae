@@ -416,15 +416,11 @@ supplemental_litsearchlogs/ search strategies and records from the literature re
 time. The current release contains 10,398 observations from 2,995
 colonies, 67 coral species, and 42 study labels, spanning August 1998
 through April 2024.</p>
-<p>Two equivalent copies are provided for different purposes:</p>
-<ul>
-<li><code>db/LongitudinalSymbiontDB_Nov172026.xlsx</code> is the dated
-version of the database which was used in this analysis (current
-release).</li>
-<li><code>raw_data/Long_Symbiont_Manual.xlsx</code> is the curated working copy.
-The analysis reads <code>raw_data/Long_Symbiont_Manual.csv</code>.</li>
-</ul>
-<p>See the <a href="README.md#csv-inputs-and-outputs">current repository layout, CSV inputs and outputs, and saved R object reference</a> for input paths and provenance.</p>
+<p>The dated database release is in <code>db/</code>. The analysis reads
+<code>raw_data/Long_Symbiont_Manual.csv</code>.</p>
+<p>RData objects are provided for intermediate analysis steps, alongside CSV
+versions for long-term access. The scripts identify the intermediate files
+and their CSV counterparts.</p>
 <div id="genus-level-database-columns" class="section level3">
 <h3>Genus-level database columns</h3>
 <table>
@@ -459,7 +455,7 @@ for example <code>PORITES_LOBATA</code>.</td>
 </tr>
 <tr class="even">
 <td><code>DATE</code></td>
-<td>ISO 8601 timestamp in CSV</td>
+<td>character (<code>YYYY-MM-DD</code>)</td>
 <td>Sampling date. Exact dates are retained when reported; month-only
 observations use the first of the month, and approximate mid- or
 end-of-month observations use the 15th or 30th.</td>
@@ -537,158 +533,10 @@ Bray-Curtis and weighted UniFrac distances.</p>
 </div>
 <div id="div-level-database" class="section level2">
 <h2>DIV-level database</h2>
-<p><code>intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata</code> is a second data product for
-analyses on finer-scale Symbiodiniaceae community turnover. Its primary
-object, <code>all.colonydists</code>, contains 3,127 sequential colony
-intervals and includes the following columns:</p>
-<div id="div-level-database-columns" class="section level3">
-<h3>DIV-level database columns</h3>
-<table>
-<colgroup>
-<col width="33%" />
-<col width="33%" />
-<col width="33%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Column</th>
-<th>Type</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><code>STUDY</code></td>
-<td>character</td>
-<td>Short study identifier used to link the interval to its source
-dataset.</td>
-</tr>
-<tr class="even">
-<td><code>COLONY_ID</code></td>
-<td>character</td>
-<td>Unique coral-colony identifier.</td>
-</tr>
-<tr class="odd">
-<td><code>SPECIES</code></td>
-<td>character</td>
-<td>Host coral species in uppercase <code>GENUS_SPECIES</code>
-format.</td>
-</tr>
-<tr class="even">
-<td><code>FROM_DATE</code></td>
-<td>date</td>
-<td>Starting date of the sequential sampling interval.</td>
-</tr>
-<tr class="odd">
-<td><code>TO_DATE</code></td>
-<td>date</td>
-<td>Ending date of the sequential sampling interval.</td>
-</tr>
-<tr class="even">
-<td><code>FROM_DOM_DIV</code></td>
-<td>character</td>
-<td>Dominant DIV at the start of the interval.</td>
-</tr>
-<tr class="odd">
-<td><code>FROM_DOM_DIV_RA</code></td>
-<td>numeric</td>
-<td>Relative abundance of the starting dominant DIV at
-<code>FROM_DATE</code>.</td>
-</tr>
-<tr class="even">
-<td><code>TO_DOM_DIV</code></td>
-<td>character</td>
-<td>Dominant DIV at the end of the interval.</td>
-</tr>
-<tr class="odd">
-<td><code>TO_DOM_DIV_RA</code></td>
-<td>numeric</td>
-<td>Relative abundance of the ending dominant DIV at
-<code>TO_DATE</code>.</td>
-</tr>
-<tr class="even">
-<td><code>TO_DIV</code></td>
-<td>character</td>
-<td>Ending dominant DIV retained as the lookup key for its abundance at
-the start of the interval.</td>
-</tr>
-<tr class="odd">
-<td><code>TO_DIV_FROM_RA</code></td>
-<td>numeric</td>
-<td>Relative abundance at <code>FROM_DATE</code> of the DIV that is
-dominant at <code>TO_DATE</code>; zero indicates that it was not
-detected initially.</td>
-</tr>
-<tr class="even">
-<td><code>DIST</code></td>
-<td>numeric</td>
-<td>Bray-Curtis distance between the sequential <code>FROM_DATE</code>
-and <code>TO_DATE</code> communities.</td>
-</tr>
-<tr class="odd">
-<td><code>DIST_INITIAL</code></td>
-<td>numeric</td>
-<td>Bray-Curtis distance between the colony’s initial community and the
-community at <code>TO_DATE</code>.</td>
-</tr>
-<tr class="even">
-<td><code>UNIFRAC</code></td>
-<td>numeric</td>
-<td>Weighted UniFrac distance between the sequential
-<code>FROM_DATE</code> and <code>TO_DATE</code> communities.</td>
-</tr>
-<tr class="odd">
-<td><code>UNIFRAC_INITIAL</code></td>
-<td>numeric</td>
-<td>Weighted UniFrac distance between the colony’s initial community and
-the community at <code>TO_DATE</code>.</td>
-</tr>
-<tr class="even">
-<td><code>UNIFRAC_METHOD</code></td>
-<td>character</td>
-<td>Method used for the sequential UniFrac value: sequence-based
-calculation or calibrated hybrid proxy.</td>
-</tr>
-<tr class="odd">
-<td><code>UNIFRAC_INITIAL_METHOD</code></td>
-<td>character</td>
-<td>Method used for the initial-reference UniFrac value: sequence-based
-calculation or calibrated hybrid proxy.</td>
-</tr>
-<tr class="even">
-<td><code>last_genus</code></td>
-<td>character</td>
-<td>Dominant or co-dominant genus state at the start of the sequential
-interval.</td>
-</tr>
-<tr class="odd">
-<td><code>initial_genus</code></td>
-<td>character</td>
-<td>Dominant or co-dominant genus state at the colony’s first
-observation.</td>
-</tr>
-<tr class="even">
-<td><code>LATITUDE</code></td>
-<td>numeric</td>
-<td>Sampling latitude in decimal degrees.</td>
-</tr>
-<tr class="odd">
-<td><code>LONGITUDE</code></td>
-<td>numeric</td>
-<td>Sampling longitude in decimal degrees.</td>
-</tr>
-</tbody>
-</table>
-<p>The starting and ending DIV identities are finer-resolution
-observations that are not converted into discrete DIV-switch calls by
-this pipeline. The current models use the continuous Bray-Curtis and
-weighted UniFrac distance columns, while the retained DIV identities
-allow other researchers to ask taxon-specific questions that were
-outside the scope of this analysis.</p>
-<p>The file also contains long-format taxon-change, turnover,
-turnover-partition, and method-summary objects generated during DIV
-harmonization.</p>
-</div>
+<p>The DIV dataset contains 3,127 intervals between consecutive observations of
+the same coral colony. It includes Bray-Curtis and weighted UniFrac distances,
+sampling dates and coordinates, study and colony identifiers, host species, and
+the dominant symbiont genus state at the start of each interval.</p>
 </div>
 <div id="pipeline-order" class="section level2">
 <h2>Pipeline order</h2>
@@ -724,10 +572,10 @@ execution order within a stage.</p>
 </tr>
 </tbody>
 </table>
-<p>The <code>00</code> scripts document how the databases were assembled
-and generally do not need to be rerun to reproduce the analysis. Scripts
-<code>01</code> through <code>04</code> use checked-in intermediate data
-products and should be run from the repository root.</p>
+<p>Open the numbered R scripts in RStudio and use the repository root as the
+working directory. The supplied curated data and intermediates let readers
+start with the analysis stages. Script <code>01a</code> uses the supplied
+satellite cache. CmdStan compiles the Stan models locally when a fit is needed.</p>
 <table>
 <colgroup>
 <col width="33%" />
@@ -840,9 +688,8 @@ and therefore do not have a corresponding automated cleaning block.</p>
 <h3><code>00c_SymPortal_BrayCurtis_UniFrac_Distances.R</code></h3>
 <p>Combines DIV-level SymPortal outputs across studies, assigns DIVs to
 genera, checks phylogenetic coverage, identifies sequential samples from
-the same colony, and computes Bray-Curtis and weighted UniFrac community
-distances. It also retains the underlying start/end DIV identities and
-relative abundances in <code>intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata</code>.</p>
+the same colony, and computes the Bray-Curtis and weighted UniFrac distances
+used in the analysis.</p>
 <p>R dependencies: <code>tidyverse</code>, <code>readr</code>,
 <code>phyloseq</code>, <code>ape</code>, <code>phangorn</code>,
 <code>vegan</code>, and <code>janitor</code>.</p>

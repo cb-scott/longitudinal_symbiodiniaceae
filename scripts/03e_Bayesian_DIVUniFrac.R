@@ -28,11 +28,6 @@ set_script_plot_device("results/03e_Bayesian_DIVUniFrac")
 # 2012-09-01 through 2024-04-28 DIV sampling period.
 # CSV data exports (repository-relative):
 #   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/all.colonydists.csv
-#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/alpha.csv
-#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/method.summary.csv
-#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/all.taxonchanges.csv
-#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/turnover.dat.csv
-#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/turnover.partition.csv
 load("intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata")
 # CSV data exports (repository-relative):
 #   intermediate_data/01a_EnvironmentalData_Extraction_PCA/env.data.final.csv
@@ -95,7 +90,7 @@ dat = c.dists
 # Data:   https://datadryad.org/dataset/doi:10.5061/dryad.tdz08kq0p
 
 trees     <- read.nexus("raw_data/mtree.trees")
-tree      <- maxCladeCred(trees)
+tree      <- phangorn::maxCladeCred(trees)
 
 # Inspect coverage
 missing <- setdiff(unique(dat$clean.spec), tree$tip.label)

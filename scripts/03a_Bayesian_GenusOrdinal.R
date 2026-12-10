@@ -115,7 +115,7 @@ dat <- dat %>%
 # Data:   https://datadryad.org/dataset/doi:10.5061/dryad.tdz08kq0p
 
 trees     <- read.nexus("raw_data/mtree.trees")
-tree      <- maxCladeCred(trees)
+tree      <- phangorn::maxCladeCred(trees)
 
 # Inspect coverage
 missing <- setdiff(unique(dat$clean.spec), tree$tip.label)

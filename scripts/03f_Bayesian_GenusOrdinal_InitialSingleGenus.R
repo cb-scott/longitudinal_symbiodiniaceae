@@ -206,7 +206,7 @@ dat <- dat %>%
 # Data:   https://datadryad.org/dataset/doi:10.5061/dryad.tdz08kq0p
 
 trees     <- read.nexus("raw_data/mtree.trees")
-tree      <- maxCladeCred(trees)
+tree      <- phangorn::maxCladeCred(trees)
 
 # Inspect coverage
 missing <- setdiff(unique(dat$clean.spec), tree$tip.label)
@@ -325,7 +325,7 @@ stan_dat_delta$prior_only <- 0L
 model_file <- "intermediate_data/03f_Bayesian_GenusOrdinal_InitialSingleGenus/stan_dirichlet_explicit_delta_INITIAL_SINGLE.RDS"
 
 # Reuse the saved sensitivity fit when available; otherwise compile and sample.
-if (file.exists(model_file) && Sys.getenv("REFIT_MODELS") != "1") {
+if (file.exists(model_file)) {
   fit_dirichlet_partition_within <- readRDS(model_file)
 } else {
   mod_within <- cmdstan_model("scripts/coral_dirichlet_partition_site.stan", dir = "intermediate_data/03f_Bayesian_GenusOrdinal_InitialSingleGenus")

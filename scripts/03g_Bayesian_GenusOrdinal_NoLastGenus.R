@@ -240,7 +240,7 @@ stan_dat_delta$prior_only <- 0L
 model_file <- "intermediate_data/03g_Bayesian_GenusOrdinal_NoLastGenus/stan_dirichlet_explicit_delta_NO_LAST_GENUS.RDS"
 
 # Reuse the saved sensitivity fit when available; otherwise compile and sample.
-if (file.exists(model_file) && Sys.getenv("REFIT_MODELS") != "1") {
+if (file.exists(model_file)) {
   fit_dirichlet_partition_within <- readRDS(model_file)
 } else {
   mod_within <- cmdstan_model(
