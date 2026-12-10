@@ -64,32 +64,8 @@ species, and 42 study labels, spanning August 1998 through April 2024.
 Two equivalent copies are provided for different purposes:
 
 - `db/LongitudinalSymbiontDB_Nov172026.xlsx` is the dated version of the database which was used in this
-  analysis (current release).
-- `raw_data/Long_Symbiont_Manual.xlsx` is the curated working copy. The analysis
-  reads its first-sheet export, `raw_data/Long_Symbiont_Manual.csv`.
-
-### CSV inputs and outputs
-
-The R scripts read and write tables as CSV using `readr` or base R.
-Outputs that previously used multiple worksheets now produce a CSV per table.
-Original source workbooks, dated database releases, and existing result workbooks
-are retained as reference copies.
-
-Each retained workbook has a CSV for its first worksheet and a numbered,
-sheet-named CSV for each additional worksheet. The July 2026 release has a
-blank `Sheet2`, so its CSV is empty. The Nunez-Pons metadata workbook export
-ends in `__xlsx.csv` because a source CSV already has the same basename.
-Four SymPortal workbooks also have a `__table.csv` export that skips the
-preamble row used by the former Excel readers.
-
-The analysis scripts read the CSV versions of their repository workbook inputs.
-CSV stores Excel timestamps as ISO 8601 text. Scripts parse the curated
-database's `DATE` as a UTC datetime and explicitly read text-coded metadata dates
-as strings where the existing study-specific parsers expect them. The curated
-CSV also preserves text in `NOTES2` that the default Excel reader had dropped
-after guessing the column was logical. Keep the workbooks for sheet formatting,
-formulas, and metadata. Refresh the corresponding CSV whenever an input workbook
-is edited.
+  analysis (current release). A stable CSV version is also provided in the 'db' directory.
+- `raw_data/Long_Symbiont_Manual.xlsx` is equivalent to `db/LongitudinalSymbiontDB_Nov172026.xlsx` and is used as the input for the analysis. A stable CSV version is provided in, `raw_data/Long_Symbiont_Manual.csv`.
 
 ### Saved R objects and source inputs
 
