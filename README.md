@@ -61,14 +61,13 @@ The database has one row per coral-colony observation at a sampling time. The
 current release contains 10,398 observations from 2,995 colonies, 67 coral
 species, and 42 study labels, spanning August 1998 through April 2024.
 
-The dated database release is in `db/`. The analysis reads
-`raw_data/Long_Symbiont_Manual.csv`.
+The dated genus-level database release is in `db/`. The analysis reads
+`raw_data/Long_Symbiont_Manual.csv`, which is equivalent to `db/LongitudinalSymbiontDB_Nov172026.csv`.
 
-RData objects are provided for intermediate analysis steps, alongside CSV
-versions for long-term access. The scripts identify the intermediate files
-and their CSV counterparts.
+RData objects are provided for intermediate analysis steps for ease of use, alongside CSV
+versions for long-term access. The scripts identify the location of CSV versions of data contained in RData objects. 
 
-### Genus-level database columns
+### Genus-level Database Description
 
 | Column | Type | Description |
 |---|---|---|
@@ -77,7 +76,7 @@ and their CSV counterparts.
 | `STUDY` | character | Source-study citation or study identifier. |
 | `DATE` | character (`YYYY-MM-DD`) | Sampling date. Exact dates are retained when reported; month-only observations use the first of the month, and approximate mid- or end-of-month observations use the 15th or 30th. |
 | `GENUS` | character | Dominant Symbiodiniaceae genus. Co-dominant genera are joined with underscores and sorted alphabetically. |
-| `SUBTYPE` | character | Legacy dominant species/type label retained for provenance and backward compatibility; see the note below. |
+| `SUBTYPE` | character | Legacy dominant species/ITS2-profile type used in an older form of the analysis. Retained for compatibility with scripts, but has been superseded by the DIV-level database. |
 | `BLEACHING_OBS` | character | Observed bleaching status (`Y`, `N`, or blank/not reported). |
 | `DEAD` | character | Colony mortality status (`Y`, `N`, or blank/not reported). |
 | `DEPTH_M` | numeric | Sampling depth in meters. |
@@ -86,22 +85,6 @@ and their CSV counterparts.
 | `NOTES` | character | Study-design, sampling, or data-extraction notes. |
 | `NOTES2` | character | Additional notes. |
 
-### Legacy `SUBTYPE` field
-
-`SUBTYPE` records the dominant symbiont species or type labels available from
-the source studies. When relative-abundance data were available, a lineage was
-treated as dominant when it exceeded 90% of the community; samples were treated
-as co-dominant when two or more lineages each exceeded 10%. For figure-only
-datasets, the same 10% threshold was estimated from plotted proportions. Where
-possible, strain-level suffixes were removed to improve consistency among
-studies, because older ITS2 labels and newer SymPortal type-profile identifiers
-are not always directly comparable. Multiple retained labels were joined with
-underscores.
-
-This field is now considered legacy. It may remain in intermediate objects for
-consistency, but it is not used as the within-genus response in the current
-models. Within-genus community change is instead quantified from the underlying
-DIV relative-abundance data using Bray-Curtis and weighted UniFrac distances.
 
 ## DIV-level database
 
@@ -118,7 +101,7 @@ order within a stage.
 | Prefix | Stage |
 |---|---|
 | `00` | Raw-read and database preprocessing |
-| `01` | Environmental-data extraction and PCA |
+| `01` | Environmental-data extraction and PCA generation |
 | `02` | Analysis-dataset cleaning and genus-level transition calling |
 | `03` | Bayesian hierarchical models |
 | `04` | Multistate Markov models |
@@ -131,7 +114,7 @@ CmdStan compiles the Stan models locally when a fit is needed.
 | Script | Main inputs | Main outputs |
 |---|---|---|
 | `00a_RawReads_SymPortal_Preprocessing.sh` | NCBI/SRA records and raw ITS2 reads | DADA2 taxonomy objects, SymPortal outputs, and DIV phylogeny inputs |
-| `00b_RawData_Cleaning.R` | Study supplemental data and metadata | Study-specific cleaned tables used to assemble `raw_data/Long_Symbiont_Manual.xlsx` |
+| `00b_RawData_Cleaning.R` | Study supplemental data and metadata | Study-specific cleaned tables used to manually assemble `raw_data/Long_Symbiont_Manual.xlsx` |
 | `00c_SymPortal_BrayCurtis_UniFrac_Distances.R` | SymPortal abundance tables, sample metadata, and DIV phylogeny | `intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata` |
 | `01a_EnvironmentalData_Extraction_PCA.R` | Longitudinal database, DIV intervals, and satellite products | `intermediate_data/01a_EnvironmentalData_Extraction_PCA/EnvData_PCs.Rdata` and `results/01a_EnvironmentalData_Extraction_PCA/` |
 | `02a_AnalysisDataset_Cleaning.R` | Longitudinal database and environmental PCs | `intermediate_data/02a_AnalysisDataset_Cleaning/LongZooxInputData_wEnv.Rdata` and `results/02a_AnalysisDataset_Cleaning/` |
@@ -210,7 +193,7 @@ All Bayesian scripts use `brms` to prepare model data and custom Stan programs
 for fitting. Shared dependencies include `cmdstanr`, `posterior`, `ape`,
 `phangorn`, `phytools`, `Matrix`, `ggdist`, `ggtree`, `patchwork`, `Ternary`, and `viridisLite`.
 Saved model-fit objects in `intermediate_data/` allow post-processing to be
-reproduced without refitting every model.
+reproduced without refitting every model. Note -- due to the size of these model-fit objects, you may need to run the full models once before calling the intermediate products (they were generally too large to be stashed on github)
 
 #### `03a_Bayesian_GenusOrdinal.R`
 
@@ -232,9 +215,7 @@ Restricts each colony to observations through its first modeled genus-level
 turnover and fits a Bernoulli sensitivity model for comparison with annual
 transition probabilities from the Markov models. It uses the same fixed effects,
 hierarchical grouping structure, and phylogenetic, trait-associated, and residual
-species-variance partition as the ordinal model. The script loads the saved fit
-from `intermediate_data/03c_Bayesian_FirstTurnoverBernoulli/stan_dirichlet_explicit_bernoulli_first.RDS` when available, so the
-posterior summaries and figures can be reproduced without refitting the model.
+species-variance partition as the ordinal model. 
 
 #### `03d_Bayesian_DIVBrayCurtis.R`
 
