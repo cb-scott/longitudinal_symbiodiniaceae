@@ -16,6 +16,11 @@ Contact: Carly Scott, cabscott@unc.edu
 > Did I miss your data? If you’d like to see it included in this database,
 > please [email me](mailto:cabscott@unc.edu).
 
+## Citation
+This repositiory accompanies the paper:
+
+Scott, C. B. (2026). Within-host algal symbiont turnover is not a general response to environmental change in reef corals. Preprint: 10.64898/2026.07.20.739650
+
 ## Analysis overview
 
 1. Published supplemental data, figure-derived records, and raw ITS2
