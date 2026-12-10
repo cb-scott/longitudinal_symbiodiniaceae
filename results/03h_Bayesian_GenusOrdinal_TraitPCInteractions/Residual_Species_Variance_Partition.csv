@@ -1,9 +1,0 @@
-coefficient,source,median,lower,upper
-Baseline turnover,Phylogenetic,0.34657955,0.024373974625,0.784236046
-Baseline turnover,Idiosyncratic,0.65342045,0.215763954,0.9756260262500001
-Delta PC1 sensitivity,Phylogenetic,0.782380375,0.09694560860000001,0.99162449425
-Delta PC1 sensitivity,Idiosyncratic,0.217619625,0.0083755010325,0.9030543915000001
-Delta PC2 sensitivity,Phylogenetic,0.874552575,0.1989333455,0.995514033
-Delta PC2 sensitivity,Idiosyncratic,0.125447425,0.004485962345000001,0.8010666545
-Delta PC3 sensitivity,Phylogenetic,0.781608475,0.087058286275,0.992569236
-Delta PC3 sensitivity,Idiosyncratic,0.218391525,0.007430760470000001,0.9129417147500001

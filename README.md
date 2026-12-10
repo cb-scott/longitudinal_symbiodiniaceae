@@ -12,12 +12,8 @@ traits. The analyses operate at two complementary resolutions:
 
 Contact: Carly Scott, cabscott@unc.edu
 
-> [!NOTE]
-> Do you have a publication or colony-level dataset with repeated symbiont
-> observations through time? Please contact me at cabscott@unc.edu or use this
-> [data contribution form](https://forms.gle/nG9z4qEJfJ7kMbBUA). Published data
-> will be cited, and contributors of unpublished data are welcome to discuss
-> participation in future analyses.
+Did I miss your data? If you’d like to see it included in this database,
+please [email me](mailto:cabscott@unc.edu).
 
 ## Analysis overview
 
@@ -89,9 +85,27 @@ versions for long-term access. The scripts identify the location of CSV versions
 ## DIV-level database
 
 The DIV dataset contains 3,127 intervals between consecutive observations of
-the same coral colony. It includes Bray-Curtis and weighted UniFrac distances,
-sampling dates and coordinates, study and colony identifiers, host species, and
-the dominant symbiont genus state at the start of each interval.
+the same coral colony. It is available as
+[`all.colonydists.csv`](intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/all.colonydists.csv) and as the
+`all.colonydists` object in [`ColonyDistances.Rdata`](intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata).
+Script `00c` produces both files.
+
+| Column | Type | Description |
+|---|---|---|
+| `STUDY` | character | Identifier for the source study. |
+| `COLONY_ID` | character | Identifier for the coral colony sampled at both dates. |
+| `SPECIES` | character | Host coral species in uppercase `GENUS_SPECIES` format. |
+| `FROM_DATE` | character (`YYYY-MM-DD`) | Sampling date at the start of the interval. |
+| `TO_DATE` | character (`YYYY-MM-DD`) | Sampling date at the end of the interval. |
+| `DIST` | numeric | Bray-Curtis dissimilarity between the DIV communities at the two dates. |
+| `UNIFRAC` | numeric | Weighted UniFrac dissimilarity between the DIV communities at the two dates, using a calibrated approximation where applicable. Blank when unavailable. |
+| `last_genus` | character | Dominant or co-dominant symbiont genus state at `FROM_DATE`, encoded with genus letters. |
+| `LATITUDE` | numeric | Sampling latitude in decimal degrees. |
+| `LONGITUDE` | numeric | Sampling longitude in decimal degrees. |
+
+Genus codes are `A` (Symbiodinium), `B` (Breviolum), `C` (Cladocopium), and
+`D` (Durusdinium). Co-dominant genera are joined with underscores, as in `A_C`.
+The RData object stores both sampling-date columns as R dates.
 
 ## Pipeline order
 
@@ -125,7 +139,6 @@ CmdStan compiles the Stan models locally when a fit is needed.
 | `03e_Bayesian_DIVUniFrac.R` | DIV intervals, environmental PCs, host phylogeny, and traits | Weighted-UniFrac sensitivity results in `results/03e_Bayesian_DIVUniFrac/` |
 | `03f_Bayesian_GenusOrdinal_InitialSingleGenus.R` | Same inputs as `03a`, excluding colonies whose first genus state was mixed | Initial-single-genus sensitivity results in `results/03f_Bayesian_GenusOrdinal_InitialSingleGenus/` |
 | `03g_Bayesian_GenusOrdinal_NoLastGenus.R` | Same inputs as `03a`, omitting prior genus as a predictor | No-prior-genus sensitivity results in `results/03g_Bayesian_GenusOrdinal_NoLastGenus/` |
-| `03h_Bayesian_GenusOrdinal_TraitPCInteractions.R` | Genus-level intervals, TraitPC1-TraitPC3, environmental PCs, and host phylogeny | Trait-by-environment interaction results in `results/03h_Bayesian_GenusOrdinal_TraitPCInteractions/` |
 | `04a_MSM_Modeling.R` | Genus-level intervals with environmental PCs | turnover/reversion and pairwise-transition results in `results/04a_MSM_Modeling/` |
 
 ## Script details
@@ -187,7 +200,7 @@ differences are not treated as modeled turnover events.
 
 R dependencies: `tidyverse` and `readr`.
 
-### Bayesian hierarchical models (`03a`-`03h`)
+### Bayesian hierarchical models (`03a`-`03g`)
 
 All Bayesian scripts use `brms` to prepare model data and custom Stan programs
 for fitting. Shared dependencies include `cmdstanr`, `posterior`, `ape`,
@@ -243,15 +256,6 @@ Repeats the genus-level ordinal analysis while omitting previous dominant genus
 as a predictor. This tests whether prior-genus effects mask associations between
 environmental change and turnover.
 
-#### `03h_Bayesian_GenusOrdinal_TraitPCInteractions.R`
-
-Tests whether TraitPC1-TraitPC3 predict species differences in genus-level
-responses to environmental PC1-PC3. The trait PCs and all nine
-trait-by-environment interactions enter as fixed effects. Because traits are
-tested explicitly, this model omits the trait-covariance random-effect block
-used by `03a`; remaining species variation is partitioned between phylogenetic
-and idiosyncratic components.
-
 ### `04a_MSM_Modeling.R`
 
 Fits two multistate Markov analyses. The first estimates annual probabilities
@@ -279,9 +283,7 @@ The active Stan programs are:
 - `scripts/coral_dirichlet_partition_distance_beta.stan` for the Bray-Curtis
   and weighted-UniFrac distance models;
 - `scripts/coral_dirichlet_partition_site_no_last_genus.stan` for the
-  no-prior-genus sensitivity model; and
-- `scripts/coral_traitpc_interactions_ordinal.stan` for the explicit TraitPC by
-  environmental-PC interaction model.
+  no-prior-genus sensitivity model.
 
 ## Reproducing the analyses
 
