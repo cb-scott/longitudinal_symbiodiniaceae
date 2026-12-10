@@ -20,7 +20,6 @@ library(phytools)
 library(posterior)
 library(Matrix)
 library(ggdist)
-library(writexl)
 
 # Create the script-specific results directory before writing outputs.
 dir.create("results/03c_Bayesian_FirstTurnoverBernoulli", recursive = TRUE, showWarnings = FALSE)
@@ -36,7 +35,9 @@ set_script_plot_device("results/03c_Bayesian_FirstTurnoverBernoulli")
 # site, and colony identifiers required by the hierarchical model.
 
 # Load the genus-level interval dataset created by script 02a.
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   intermediate_data/02a_AnalysisDataset_Cleaning/genlevel.csv
+#   intermediate_data/02a_AnalysisDataset_Cleaning/all_datapoints.csv
 load("intermediate_data/02a_AnalysisDataset_Cleaning/LongZooxInputData_wEnv.Rdata")
 # Contains: genlevel (symbiont genus-level summary)
 #           all_datapoints (all observations with environmental merge)
@@ -149,8 +150,10 @@ plot(tree_final)
 # McWilliam, Hoogenboom & Baird (2018) trait PCs
 # Source: https://github.com/mikemcwilliam/biogeographical_disparity
 
-# Saved objects, CSV paths, and source inputs are listed in README.md.
-load("intermediate_data/McWilliam_2018_analysis/McMillianTraitPCs.Rdata")
+# PCA source: raw_data/McWilliam_2018_coral_traits_and_biogeography.csv
+# CSV data exports (repository-relative):
+#   intermediate_data/McWilliam_2018_Trait_PCA/McWilliam_2018_coral_trait_PCA_scores.csv
+load("intermediate_data/McWilliam_2018_Trait_PCA/McWilliam_2018_coral_trait_PCA_scores.RData")
 
 mcmillian.sc <- mcmillian.sc %>%
   mutate(species = gsub(" ", "_", species))
@@ -362,9 +365,10 @@ ggsave(
   device = ragg::agg_tiff
 )
 
-write_xlsx(
+readr::write_csv(
   fe_summary,
-  "results/03c_Bayesian_FirstTurnoverBernoulli/Fixed_Effects.xlsx"
+  "results/03c_Bayesian_FirstTurnoverBernoulli/Fixed_Effects.csv",
+  na = ""
 )
 
 
@@ -440,9 +444,10 @@ ggsave(
   device = ragg::agg_tiff
 )
 
-write_xlsx(
+readr::write_csv(
   re_summary,
-  "results/03c_Bayesian_FirstTurnoverBernoulli/Random_Effects.xlsx"
+  "results/03c_Bayesian_FirstTurnoverBernoulli/Random_Effects.csv",
+  na = ""
 )
 
 
@@ -641,12 +646,15 @@ if (
 }
 
 
-write_xlsx(
-  list(
-    Partition = h2_summary,
-    Probabilities = partition_probabilities
-  ),
-  "results/03c_Bayesian_FirstTurnoverBernoulli/Variance_Partition.xlsx"
+readr::write_csv(
+  h2_summary,
+  "results/03c_Bayesian_FirstTurnoverBernoulli/Variance_Partition.csv",
+  na = ""
+)
+readr::write_csv(
+  partition_probabilities,
+  "results/03c_Bayesian_FirstTurnoverBernoulli/Variance_Partition__02_Probabilities.csv",
+  na = ""
 )
 
 # Total species-level variances

@@ -52,6 +52,8 @@ seqtab <- makeSequenceTable(mergers)
 seqtab.nochim <- removeBimeraDenovo(seqtab, method="consensus", multithread=1, verbose=TRUE)
 save(seqtab.nochim, file = "Nunez_OTUtable.ITS2.Rdata")
 
+# CSV data exports (repository-relative):
+#   remote_run_resources/Nunez_OTUtable.ITS2_csv/seqtab.nochim.csv
 load("Nunez_OTUtable.ITS2.Rdata")
 library(dada2)
 

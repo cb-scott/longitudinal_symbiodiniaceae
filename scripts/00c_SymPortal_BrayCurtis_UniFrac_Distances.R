@@ -1697,7 +1697,9 @@ desouzacolonydists <- calculate_colony_distances(
 desouzacolonydists
 
 #-------- Starko et al., 2023 ------------
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   raw_data/00b_00c_Study_Source_Data/Porites_DIV__otu_table.csv
+#   raw_data/00b_00c_Study_Source_Data/Porites_DIV__sam_data.csv
 load("raw_data/00b_00c_Study_Source_Data/Starko_Porites_DIV.RData")
 
 # Extract metadata
@@ -1823,8 +1825,11 @@ starkcolonydists
 
 
 
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   intermediate_data/00a_RawReads_SymPortal_Preprocessing/get.taxa.csv
 load("intermediate_data/00a_RawReads_SymPortal_Preprocessing/get.taxa.nunez.Rdata")
+# CSV data exports (repository-relative):
+#   intermediate_data/00a_RawReads_SymPortal_Preprocessing/seqtab.nochim.csv
 load("intermediate_data/00a_RawReads_SymPortal_Preprocessing/Nunez_OTUtable.ITS2.Rdata")
 
 otus <- as.matrix(seqtab.nochim)

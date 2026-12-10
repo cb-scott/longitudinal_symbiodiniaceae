@@ -10,7 +10,7 @@
 # in raw_data/Long_Symbiont_Manual.xlsx:
 #   SPECIES, COLONY_ID, STUDY, DATE, GENUS, SUBTYPE, BLEACHING_OBS, DEAD,
 #   DEPTH_M, LATITUDE, LONGITUDE
-# Each block ends by writing a cleaned .xlsx, which then gets manually
+# Each block ends by writing a cleaned CSV, which then gets manually
 # pasted into raw_data/Long_Symbiont_Manual.xlsx.
 # NOTE: only colonies with >1 timepoint (nobs > 1) are retained because
 # repeated sampling is required to detect a switching event.
@@ -25,7 +25,6 @@
 
 #-------- Load required packages ------------
 library(tidyverse)
-library(writexl)
 library(phyloseq)
 
 dir.create("intermediate_data/00b_RawData_Cleaning", recursive = TRUE, showWarnings = FALSE)
@@ -86,7 +85,7 @@ dominance = vn.all %>%
   filter(counts > 1) %>% 
   select(SPECIES, COLONY_ID, STUDY, DATE, GENUS, SUBTYPE, BLEACHING_OBS, DEAD, DEPTH_M, LATITUDE, LONGITUDE)
 
-write_xlsx(dominance, "intermediate_data/00b_RawData_Cleaning/cleaned_vn_2025.xlsx")
+readr::write_csv(dominance, "intermediate_data/00b_RawData_Cleaning/cleaned_vn_2025.csv", na = "")
 
 
 #-------- Evaluate apparent turnover caused by profile aggregation ------------
@@ -147,9 +146,10 @@ dist.df %>%
   arrange(COLONY_ID.x, DATE.x)
 
 #Get Manzello Data -- just need teh bleaching ids
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   raw_data/00b_00c_Study_Source_Data/Manzello_clones_meta_me6.csv
 x=load("raw_data/00b_00c_Study_Source_Data/clones_meta_me6.RData")
-write_xlsx(me6 %>% select(Tag.Number, bleach) %>% mutate(BLEACH_OBS=ifelse(bleach %in% c("1","2"), "Y", "N")),path = "intermediate_data/00b_RawData_Cleaning/Manzello_BleachScores.xlsx")
+readr::write_csv(me6 %>% select(Tag.Number, bleach) %>% mutate(BLEACH_OBS=ifelse(bleach %in% c("1","2"), "Y", "N")),file = "intermediate_data/00b_RawData_Cleaning/Manzello_BleachScores.csv", na = "")
 
 
 #-------- Claar et al. 2020 ------------
@@ -185,12 +185,14 @@ filtered = zoox_in %>% group_by(sample_name) %>%
   distinct() %>% group_by(COLONY_ID) %>%
   mutate(nobs = n()) %>% filter(nobs > 1) %>% filter(SPECIES != "PLATYGYRA_SP")
 
-write_xlsx(filtered, "intermediate_data/00b_RawData_Cleaning/Claar_Cleaned.xlsx")
+readr::write_csv(filtered, "intermediate_data/00b_RawData_Cleaning/Claar_Cleaned.csv", na = "")
 
 
 #-------- Starko et al. 2023 ------------
 # Standardize host, colony, date, and symbiont fields from the study tables.
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   raw_data/00b_00c_Study_Source_Data/Porites_DIV__otu_table.csv
+#   raw_data/00b_00c_Study_Source_Data/Porites_DIV__sam_data.csv
 load("raw_data/00b_00c_Study_Source_Data/Starko_Porites_DIV.RData")
 #full metadata is included, thank you!
 meta = sample_data(Porites_DIV)
@@ -235,7 +237,7 @@ stark.out = p.wmort %>% select(host_genus, host_species, coral_tag, DATE, GENUS,
   select(!c(host_genus, host_species, coral_tag)) %>% distinct() %>%
   group_by(COLONY_ID) %>% mutate(nobs = n()) %>% filter(nobs > 1)
 
-write_xlsx(stark.out, path = "intermediate_data/00b_RawData_Cleaning/CleanedStarko2023.xlsx")
+readr::write_csv(stark.out, file = "intermediate_data/00b_RawData_Cleaning/CleanedStarko2023.csv", na = "")
 
 
 #-------- Cunning et al. 2024 ------------
@@ -271,7 +273,7 @@ cun.all = cun.sym %>% pivot_longer(A4:G3b, names_to = "zoox", values_to = "count
          SPECIES = paste(toupper(host_genus), toupper(host_species), sep="_")) %>%
   group_by(COLONY_ID) %>% mutate(nobs=n()) %>% filter(nobs > 1)
 
-write_xlsx(cun.all, path = "intermediate_data/00b_RawData_Cleaning/CleanCunning2024.xlsx")
+readr::write_csv(cun.all, file = "intermediate_data/00b_RawData_Cleaning/CleanCunning2024.csv", na = "")
 
 
 #-------- Terraneo et al. 2024 ------------
@@ -302,7 +304,7 @@ ter.out = ter.sym %>% left_join(meta, by = c("ID" = "sample_number")) %>%
   mutate(SPECIES = paste(toupper(genus), toupper(x4), sep = "_")) %>%
   group_by(COLONY_ID) %>% mutate(nobs=n()) %>% filter(nobs>1) %>% arrange(sampling_locality)
 
-write_xlsx(ter.out, "intermediate_data/00b_RawData_Cleaning/Terraneo_Clean.xlsx")
+readr::write_csv(ter.out, "intermediate_data/00b_RawData_Cleaning/Terraneo_Clean.csv", na = "")
 
 #-------- Huffmyer et al. 2025 ------------
 # Standardize the study metadata and dominant symbiont observations.
@@ -338,7 +340,7 @@ huff.proc = huff.sym %>% pivot_longer(A1ee:G3ab, names_to = "zoox", values_to="c
   filter(GENUS != "C_X") %>% ungroup() %>%
   group_by(COLONY_ID) %>% mutate(nobs = n()) %>% filter(nobs > 1)
 
-write_xlsx(huff.proc, "intermediate_data/00b_RawData_Cleaning/HuffClean.xlsx")
+readr::write_csv(huff.proc, "intermediate_data/00b_RawData_Cleaning/HuffClean.csv", na = "")
 
 
 #-------- Leinbach et al. 2023 ------------
@@ -376,14 +378,17 @@ lbach.clean = lbach %>% group_by(Sample, month) %>%
     reef_zone == "forereef" ~ -149.8176
   )) 
 
-write_xlsx(lbach.clean, path = "intermediate_data/00b_RawData_Cleaning/Lbach_clean.xlsx")
+readr::write_csv(lbach.clean, file = "intermediate_data/00b_RawData_Cleaning/Lbach_clean.csv", na = "")
 
 #-------- Nunez-Pons et al. 2023 ------------
 # Import the remotely processed DADA2/SymPortal outputs and connect them to
 # the study metadata before applying the common dominance rules.
 
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   intermediate_data/00a_RawReads_SymPortal_Preprocessing/get.taxa.csv
 load("intermediate_data/00a_RawReads_SymPortal_Preprocessing/get.taxa.nunez.Rdata")
+# CSV data exports (repository-relative):
+#   intermediate_data/00a_RawReads_SymPortal_Preprocessing/seqtab.nochim.csv
 load("intermediate_data/00a_RawReads_SymPortal_Preprocessing/Nunez_OTUtable.ITS2.Rdata")
 
 otus = seqtab.nochim
@@ -436,7 +441,7 @@ otu.meta = filt.otus %>% left_join(srr_2_samn, by = c("ID" = "Run")) %>% select(
   mutate(nobs = n()) %>%
   filter(nobs > 1)
 
-writexl::write_xlsx(otu.meta, path = "intermediate_data/00b_RawData_Cleaning/NunezClean2023.xlsx")
+readr::write_csv(otu.meta, file = "intermediate_data/00b_RawData_Cleaning/NunezClean2023.csv", na = "")
 
 
 #-------- Turnham et al. 2025 ------------
@@ -491,7 +496,7 @@ deSouza_filt = deSouza_filt %>%
          DEPTH = 3) %>% ungroup() %>%
   group_by(COLONY_ID) %>% filter(n() > 1)
 
-writexl::write_xlsx(deSouza_filt, path = "intermediate_data/00b_RawData_Cleaning/deSouzaClean.xlsx")
+readr::write_csv(deSouza_filt, file = "intermediate_data/00b_RawData_Cleaning/deSouzaClean.csv", na = "")
 
 #-------- Powell et al. 2026 ------------
 # Join sample metadata to symbiont observations and format the database fields.
@@ -521,7 +526,7 @@ powell.filt = powell26 %>% mutate(DATE = as.Date(collection_date, format = c("%m
   select(!c(short.sub, prop, zoox)) %>% distinct() %>%
   group_by(COLONY_ID) %>% mutate(nobs = n()) %>% filter(nobs > 1)
   
-writexl::write_xlsx(powell.filt, path = "intermediate_data/00b_RawData_Cleaning/PowellClean.xlsx")
+readr::write_csv(powell.filt, file = "intermediate_data/00b_RawData_Cleaning/PowellClean.csv", na = "")
 
 #-------- Glass et al. 2026 ------------
 # Convert the longitudinal community records to the common schema.
@@ -559,7 +564,7 @@ glass26 = read.csv(file = "raw_data/00b_00c_Study_Source_Data/Glass_2026_PostMED
   select(!c(short.sub, prop, zoox)) %>% distinct() %>%
   group_by(COLONY_ID) %>% mutate(nobs = n()) %>% filter(nobs > 1)
 
-writexl::write_xlsx(glass26, path = "intermediate_data/00b_RawData_Cleaning/GlassClean.xlsx")
+readr::write_csv(glass26, file = "intermediate_data/00b_RawData_Cleaning/GlassClean.csv", na = "")
 
 
 
@@ -588,7 +593,7 @@ outjung = injung %>% mutate(lat = -16.479, lon = 123.0435,
                   SPECIES = "ACROPORA_ASPERA"
 )
 
-writexl::write_xlsx(outjung, path = "intermediate_data/00b_RawData_Cleaning/JungClean.xlsx")
+readr::write_csv(outjung, file = "intermediate_data/00b_RawData_Cleaning/JungClean.csv", na = "")
 
 #-------- Alessi et al. 2024 ------------
 # Format repeated colony observations and write the cleaned study table.
@@ -610,7 +615,7 @@ inalessi <- read.csv("raw_data/00b_00c_Study_Source_Data/Alessi_ITS2_results.csv
   mutate(LAT = ifelse(Site == "Bouraké", 165.990, 165.945),
          LON = ifelse(Site == "Bouraké", -21.952, -21.965)) %>% arrange(COLONY_ID)
 
-writexl::write_xlsx(inalessi, path = "intermediate_data/00b_RawData_Cleaning/Alessi_Clean.xlsx")
+readr::write_csv(inalessi, file = "intermediate_data/00b_RawData_Cleaning/Alessi_Clean.csv", na = "")
 
 #-------- Lee et al. 2026 ------------
 # Harmonize the study's metadata and community profiles with the database schema.
@@ -658,7 +663,7 @@ lee.out <- lee.divs %>%
          SPECIES = toupper(paste(host_genus, host_species, sep = "_"))) %>%
   arrange(COLONYID, DATE) %>%
   select(COLONYID, SPECIES, DATE, GENUS, SUBTYPE, collection_latitude, collection_longitude)
-write_xlsx(lee.out, "intermediate_data/00b_RawData_Cleaning/Lee_2026_clean.xlsx")
+readr::write_csv(lee.out, "intermediate_data/00b_RawData_Cleaning/Lee_2026_clean.csv", na = "")
 
 
 #-------- Buzzoni et al. 2026 ------------
@@ -728,5 +733,5 @@ buzz.out <- buzz.divs %>%
     collection_latitude, collection_longitude
   )
 
-write_xlsx(buzz.out, "intermediate_data/00b_RawData_Cleaning/Buzzoni_2026_clean.xlsx")
+readr::write_csv(buzz.out, "intermediate_data/00b_RawData_Cleaning/Buzzoni_2026_clean.csv", na = "")
 

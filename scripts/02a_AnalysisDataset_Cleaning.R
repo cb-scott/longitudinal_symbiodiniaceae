@@ -2,7 +2,7 @@
 # PREPARE THE GENUS-LEVEL ANALYSIS DATASET #
 ############################################
 # Loads env PCs + manual symbiont data, generates basic dataset summary
-# stats and a by-study summary table (results/02a_AnalysisDataset_Cleaning/StudySummary.xlsx), collapses
+# stats and a by-study summary table (results/02a_AnalysisDataset_Cleaning/StudySummary.csv), collapses
 # select species into recognized species complexes, joins env PC data by
 # lat/lon/date, and calls genus-level symbiont switching events per colony
 # (NONE/MINOR/MAJOR/SUBTYPE_SWITCH) based on sequential sampling within
@@ -24,7 +24,8 @@ dir.create("intermediate_data/02a_AnalysisDataset_Cleaning", recursive = TRUE, s
 
 #-------- Load the curated database and environmental PCs ------------
 # Load the environmental principal components and manually curated database.
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   intermediate_data/01a_EnvironmentalData_Extraction_PCA/env.data.final.csv
 load("intermediate_data/01a_EnvironmentalData_Extraction_PCA/EnvData_PCs.Rdata")
 all_datapoints = readr::read_csv(
   "raw_data/Long_Symbiont_Manual.csv",
@@ -54,7 +55,7 @@ study_sum = all_datapoints %>% group_by(STUDY) %>%
          lon_range = ifelse(lon_min > 0, paste(lon_min, "E -", lon_max, "E", sep = " "),
                                         paste(-1*lon_min, "W -", -1*lon_max, "W", sep = " ")),
          date_range= ifelse(time_min != time_max, paste0(time_min, "-", time_max), time_min))
-writexl::write_xlsx(study_sum, path = "results/02a_AnalysisDataset_Cleaning/StudySummary.xlsx")
+readr::write_csv(study_sum, file = "results/02a_AnalysisDataset_Cleaning/StudySummary.csv", na = "")
 
 #########################################################
 # STANDARDIZE HOST TAXONOMY AND JOIN ENVIRONMENTAL DATA #

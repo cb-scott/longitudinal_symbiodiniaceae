@@ -32,7 +32,13 @@ all_datapoints = readr::read_csv(
 ) %>%
   mutate(DATE = as.Date(DATE))
 
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/all.colonydists.csv
+#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/alpha.csv
+#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/method.summary.csv
+#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/all.taxonchanges.csv
+#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/turnover.dat.csv
+#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/turnover.partition.csv
 load("intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata")
 
 bray_datapoints = all.colonydists %>%
@@ -813,5 +819,5 @@ all_datapoints <- all_datapoints %>%
 region = all_datapoints %>% mutate(site = paste(LONGITUDE, LATITUDE), year = year(DATE)) %>%
   group_by(STUDY, site_region) %>% summarise(sites = n_distinct(site), year = median(year)) %>% arrange(year)
 
-writexl::write_xlsx(region, path = "results/01a_EnvironmentalData_Extraction_PCA/Sites_per_Study.xlsx")
+readr::write_csv(region, file = "results/01a_EnvironmentalData_Extraction_PCA/Sites_per_Study.csv", na = "")
 

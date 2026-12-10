@@ -23,7 +23,6 @@ library(Matrix)
 library(ggdist)
 library(Ternary)
 library(viridisLite)
-library(writexl)
 
 # Create the script-specific results directory before writing outputs.
 dir.create("results/03a_Bayesian_GenusOrdinal", recursive = TRUE, showWarnings = FALSE)
@@ -39,7 +38,9 @@ set_script_plot_device("results/03a_Bayesian_GenusOrdinal")
 # site, and colony identifiers required by the hierarchical model.
 
 # Load the genus-level interval dataset created by script 02a.
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   intermediate_data/02a_AnalysisDataset_Cleaning/genlevel.csv
+#   intermediate_data/02a_AnalysisDataset_Cleaning/all_datapoints.csv
 load("intermediate_data/02a_AnalysisDataset_Cleaning/LongZooxInputData_wEnv.Rdata")
 # Contains: genlevel (symbiont genus-level summary)
 #           all_datapoints (all observations with environmental merge)
@@ -153,8 +154,10 @@ plot(tree_final)
 # McWilliam, Hoogenboom & Baird (2018) trait PCs
 # Source: https://github.com/mikemcwilliam/biogeographical_disparity
 
-# Saved objects, CSV paths, and source inputs are listed in README.md.
-load("intermediate_data/McWilliam_2018_analysis/McMillianTraitPCs.Rdata")
+# PCA source: raw_data/McWilliam_2018_coral_traits_and_biogeography.csv
+# CSV data exports (repository-relative):
+#   intermediate_data/McWilliam_2018_Trait_PCA/McWilliam_2018_coral_trait_PCA_scores.csv
+load("intermediate_data/McWilliam_2018_Trait_PCA/McWilliam_2018_coral_trait_PCA_scores.RData")
 
 mcmillian.sc <- mcmillian.sc %>%
   mutate(species = gsub(" ", "_", species))
@@ -322,7 +325,7 @@ threshold_summary <- intercept_draws |>
   select(term, median, q2.5, q97.5)
 
 fixed_effects_table <- bind_rows(fixed_summary, threshold_summary)
-writexl::write_xlsx(fixed_effects_table, "results/03a_Bayesian_GenusOrdinal/FE_DiriOrdinal.xlsx")
+readr::write_csv(fixed_effects_table, "results/03a_Bayesian_GenusOrdinal/FE_DiriOrdinal.csv", na = "")
 
 
 # vector-valued groups (Intercept, PC1, PC2, PC3 each)
@@ -360,7 +363,7 @@ scalar_summary <- purrr::imap_dfr(scalar_labels, function(label, sd_var) {
 })
 
 random_summary <- bind_rows(vec_summary, scalar_summary)
-writexl::write_xlsx(random_summary, "results/03a_Bayesian_GenusOrdinal/RE_DiriOrdinal.xlsx")
+readr::write_csv(random_summary, "results/03a_Bayesian_GenusOrdinal/RE_DiriOrdinal.csv", na = "")
 
 #-------- Inspect random-effect standard deviations ------------
 
@@ -509,8 +512,8 @@ partition_probabilities <- h2_wide |>
   )
 print(partition_probabilities)
 
-writexl::write_xlsx(partition_probabilities,
-                    "results/03a_Bayesian_GenusOrdinal/Variance_Partition_Probabilities_DiriOrdinal.xlsx")
+readr::write_csv(partition_probabilities,
+                    "results/03a_Bayesian_GenusOrdinal/Variance_Partition_Probabilities_DiriOrdinal.csv", na = "")
 
 
 
@@ -520,7 +523,7 @@ h2_summary <- h2_draws |>
             lower = quantile(value, 0.025),
             upper = quantile(value, 0.975), .groups = "drop")
 print(h2_summary)
-writexl::write_xlsx(h2_summary, "results/03a_Bayesian_GenusOrdinal/Variance_Partition_DiriOrdinal.xlsx")
+readr::write_csv(h2_summary, "results/03a_Bayesian_GenusOrdinal/Variance_Partition_DiriOrdinal.csv", na = "")
 
 trait_when_dominant <- h2_wide %>%
   group_by(coefficient) %>%

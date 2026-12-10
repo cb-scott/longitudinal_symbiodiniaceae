@@ -4,3 +4,5 @@
 .Ruserdata
 *.RDS
 /intermediate_data/03*/coral_*
+.DS_Store
+/Rplots.pdf

@@ -403,10 +403,10 @@ genera.</li>
 <h2>Repository structure</h2>
 <pre class="text"><code>db/                       dated releases of the longitudinal database
 raw_data/                 raw inputs grouped by the script that reads them
-intermediate_data/        generated data grouped by producing script
+intermediate_data/        generated CSV tables, R archives, caches, and model fits
 Figures/                  final figures published with the paper
 remote_run_resources/     resources used for remote preprocessing
-results/                  figures and tables grouped by producing script
+results/                  figures and CSV tables grouped by producing script
 scripts/                  numbered pipeline scripts, shared helpers, and Stan code
 supplemental_litsearchlogs/ search strategies and records from the literature review</code></pre>
 </div>
@@ -424,7 +424,7 @@ release).</li>
 <li><code>raw_data/Long_Symbiont_Manual.xlsx</code> is the curated working copy.
 The analysis reads <code>raw_data/Long_Symbiont_Manual.csv</code>.</li>
 </ul>
-<p>See the <a href="README.md#csv-exports">CSV export and saved R object reference</a> for input paths and provenance.</p>
+<p>See the <a href="README.md#csv-inputs-and-outputs">current repository layout, CSV inputs and outputs, and saved R object reference</a> for input paths and provenance.</p>
 <div id="genus-level-database-columns" class="section level3">
 <h3>Genus-level database columns</h3>
 <table>
@@ -459,7 +459,7 @@ for example <code>PORITES_LOBATA</code>.</td>
 </tr>
 <tr class="even">
 <td><code>DATE</code></td>
-<td>Excel date</td>
+<td>ISO 8601 timestamp in CSV</td>
 <td>Sampling date. Exact dates are retained when reported; month-only
 observations use the first of the month, and approximate mid- or
 end-of-month observations use the 15th or 30th.</td>
@@ -833,7 +833,7 @@ database schema. Only colonies observed more than once are retained for
 longitudinal analysis. Some studies were extracted manually from figures
 and therefore do not have a corresponding automated cleaning block.</p>
 <p>R dependencies: <code>tidyverse</code>, <code>readr</code>,
-<code>writexl</code>, <code>phyloseq</code>, <code>janitor</code>,
+<code>phyloseq</code>, <code>janitor</code>,
 <code>vegan</code>, and <code>pheatmap</code>.</p>
 </div>
 <div id="c_symportal_braycurtis_unifrac_distances.r" class="section level3">
@@ -862,7 +862,7 @@ IMERG precipitation.</p>
 <p>R dependencies: <code>tidyverse</code>, <code>lubridate</code>,
 <code>missForest</code>, <code>future</code>, <code>furrr</code>,
 <code>rerddap</code>, <code>sf</code>, <code>geosphere</code>,
-<code>pheatmap</code>, and <code>writexl</code>.</p>
+and <code>pheatmap</code>.</p>
 </div>
 <div id="a_analysisdataset_cleaning.r" class="section level3">
 <h3><code>02a_AnalysisDataset_Cleaning.R</code></h3>
@@ -872,8 +872,7 @@ constructs sequential genus-level intervals. The current switching
 outcome distinguishes no genus change, emergent co-dominance, and
 complete genus replacement; legacy subtype differences are not treated
 as modeled switching events.</p>
-<p>R dependencies: <code>tidyverse</code>, <code>readr</code>, and
-<code>writexl</code>.</p>
+<p>R dependencies: <code>tidyverse</code> and <code>readr</code>.</p>
 </div>
 <div id="bayesian-hierarchical-models-03a-03e" class="section level3">
 <h3>Bayesian hierarchical models
@@ -883,8 +882,7 @@ custom Stan programs for fitting. Shared dependencies include
 <code>cmdstanr</code>, <code>posterior</code>, <code>ape</code>,
 <code>phangorn</code>, <code>phytools</code>, <code>Matrix</code>,
 <code>ggdist</code>, <code>ggtree</code>, <code>patchwork</code>,
-<code>Ternary</code>, <code>viridisLite</code>, and
-<code>writexl</code>. Saved model-fit objects in <code>intermediate_data/</code>
+<code>Ternary</code>, and <code>viridisLite</code>. Saved model-fit objects in <code>intermediate_data/</code>
 allow post-processing to be reproduced without refitting every
 model.</p>
 <div id="a_bayesian_genusordinal.r" class="section level4">

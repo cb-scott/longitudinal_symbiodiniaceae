@@ -19,7 +19,9 @@ dir.create("results/04a_MSM_Modeling", recursive = TRUE, showWarnings = FALSE)
 
 # Load the cleaned genus-level intervals and shared plotting helpers, then set a
 # reproducible seed for model initialization and derived simulations.
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   intermediate_data/02a_AnalysisDataset_Cleaning/genlevel.csv
+#   intermediate_data/02a_AnalysisDataset_Cleaning/all_datapoints.csv
 load("intermediate_data/02a_AnalysisDataset_Cleaning/LongZooxInputData_wEnv.Rdata")
 source("scripts/helpers.R")
 set_script_plot_device("results/04a_MSM_Modeling")

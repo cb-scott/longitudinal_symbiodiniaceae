@@ -21,7 +21,6 @@ library(phytools)
 library(posterior)
 library(Matrix)
 library(ggdist)
-library(writexl)
 
 results_dir <- "results/03h_Bayesian_GenusOrdinal_TraitPCInteractions"
 dir.create(results_dir, recursive = TRUE, showWarnings = FALSE)
@@ -38,7 +37,9 @@ set_script_plot_device("results/03h_Bayesian_GenusOrdinal_TraitPCInteractions")
 # attach one standardized set of TraitPC1-TraitPC3 scores to each host species.
 
 #-------- Build sequential genus-level outcomes ------------
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   intermediate_data/02a_AnalysisDataset_Cleaning/genlevel.csv
+#   intermediate_data/02a_AnalysisDataset_Cleaning/all_datapoints.csv
 load("intermediate_data/02a_AnalysisDataset_Cleaning/LongZooxInputData_wEnv.Rdata")
 # Contains: genlevel (symbiont genus-level summary)
 #           all_datapoints (all observations with environmental merge)
@@ -134,8 +135,10 @@ tree <- bind.tip(
 #-------- Prepare equal-weighted species trait scores ------------
 # Standardize trait PCs across the modeled host species, rather than across
 # observations, so heavily sampled species do not determine the scale.
-# Saved objects, CSV paths, and source inputs are listed in README.md.
-load("intermediate_data/McWilliam_2018_analysis/McMillianTraitPCs.Rdata")
+# PCA source: raw_data/McWilliam_2018_coral_traits_and_biogeography.csv
+# CSV data exports (repository-relative):
+#   intermediate_data/McWilliam_2018_Trait_PCA/McWilliam_2018_coral_trait_PCA_scores.csv
+load("intermediate_data/McWilliam_2018_Trait_PCA/McWilliam_2018_coral_trait_PCA_scores.RData")
 
 mcmillian.sc <- mcmillian.sc |>
   mutate(species = gsub(" ", "_", species))
@@ -191,7 +194,7 @@ analysis_sample_size <- phy.dat |>
     n_intervals = n()
   )
 write_csv(analysis_sample_size, file.path(results_dir, "Analysis_Sample_Size.csv"))
-write_csv(trait_scores, file.path(results_dir, "Standardized_TraitPC_Scores.csv"))
+write_csv(trait_scores, file.path(results_dir, "McWilliam_2018_standardized_trait_PC_scores.csv"))
 
 
 ##########################################
@@ -311,9 +314,10 @@ threshold_summary <- draws_df |>
     .groups = "drop"
   )
 
-writexl::write_xlsx(
+readr::write_csv(
   bind_rows(fixed_summary, threshold_summary),
-  file.path(results_dir, "Fixed_Effects_TraitPC_Interaction_Model.xlsx")
+  file.path(results_dir, "Fixed_Effects_TraitPC_Interaction_Model.csv"),
+  na = ""
 )
 
 
@@ -346,9 +350,10 @@ interaction_summary <- b_long |>
     )
   )
 
-writexl::write_xlsx(
+readr::write_csv(
   interaction_summary,
-  file.path(results_dir, "TraitPC_by_EnvironmentalPC_Interactions.xlsx")
+  file.path(results_dir, "TraitPC_by_EnvironmentalPC_Interactions.csv"),
+  na = ""
 )
 
 interaction_plot_data <- b_long |>
@@ -416,12 +421,15 @@ h2_probabilities <- h2_draws |>
     .groups = "drop"
   )
 
-writexl::write_xlsx(
-  list(
-    variance_partition = h2_summary,
-    posterior_probabilities = h2_probabilities
-  ),
-  file.path(results_dir, "Residual_Species_Variance_Partition.xlsx")
+readr::write_csv(
+  h2_summary,
+  file.path(results_dir, "Residual_Species_Variance_Partition.csv"),
+  na = ""
+)
+readr::write_csv(
+  h2_probabilities,
+  file.path(results_dir, "Residual_Species_Variance_Partition__02_posterior_probabilities.csv"),
+  na = ""
 )
 
 
@@ -529,9 +537,10 @@ species_slope_summaries <- map_dfr(seq_len(3), function(environment_index) {
   )
 })
 
-writexl::write_xlsx(
+readr::write_csv(
   species_slope_summaries,
-  file.path(results_dir, "Species_Environmental_Slopes_with_TraitPCs.xlsx")
+  file.path(results_dir, "Species_Environmental_Slopes_with_TraitPCs.csv"),
+  na = ""
 )
 
 
@@ -569,12 +578,20 @@ ggsave(
 #-------- Save sampler diagnostics ------------
 sampler_diagnostics <- fit_traitpc_interactions$diagnostic_summary()
 
-# CmdStan returns separate tables for divergences, tree depth, and E-BFMI.
+# CmdStan returns a data frame or a named list of diagnostic results.
 if (is.data.frame(sampler_diagnostics)) {
-  sampler_diagnostics <- list(summary = sampler_diagnostics)
+  readr::write_csv(
+    sampler_diagnostics,
+    file.path(results_dir, "Sampler_Diagnostics.csv"),
+    na = ""
+  )
+} else {
+  for (diagnostic in names(sampler_diagnostics)) {
+    table <- as.data.frame(sampler_diagnostics[[diagnostic]])
+    readr::write_csv(
+      table,
+      file.path(results_dir, paste0("Sampler_Diagnostics__", diagnostic, ".csv")),
+      na = ""
+    )
+  }
 }
-
-writexl::write_xlsx(
-  lapply(sampler_diagnostics, as.data.frame),
-  file.path(results_dir, "Sampler_Diagnostics.xlsx")
-)

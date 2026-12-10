@@ -26,9 +26,16 @@ set_script_plot_device("results/03e_Bayesian_DIVUniFrac")
 # Join sequential UniFrac distances to environmental PCs and construct the hierarchical grouping variables.
 # Join environmental PCs to sequential weighted UniFrac distances for the
 # 2012-09-01 through 2024-04-28 DIV sampling period.
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/all.colonydists.csv
+#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/alpha.csv
+#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/method.summary.csv
+#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/all.taxonchanges.csv
+#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/turnover.dat.csv
+#   intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/turnover.partition.csv
 load("intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata")
-# Saved objects, CSV paths, and source inputs are listed in README.md.
+# CSV data exports (repository-relative):
+#   intermediate_data/01a_EnvironmentalData_Extraction_PCA/env.data.final.csv
 load("intermediate_data/01a_EnvironmentalData_Extraction_PCA/EnvData_PCs.Rdata")
 
 tomerge.env = env.data.final %>%
@@ -125,8 +132,10 @@ plot(tree_final)
 # McWilliam, Hoogenboom & Baird (2018) trait PCs
 # Source: https://github.com/mikemcwilliam/biogeographical_disparity
 
-# Saved objects, CSV paths, and source inputs are listed in README.md.
-load("intermediate_data/McWilliam_2018_analysis/McMillianTraitPCs.Rdata")
+# PCA source: raw_data/McWilliam_2018_coral_traits_and_biogeography.csv
+# CSV data exports (repository-relative):
+#   intermediate_data/McWilliam_2018_Trait_PCA/McWilliam_2018_coral_trait_PCA_scores.csv
+load("intermediate_data/McWilliam_2018_Trait_PCA/McWilliam_2018_coral_trait_PCA_scores.RData")
 
 mcmillian.sc <- mcmillian.sc %>%
   mutate(species = gsub(" ", "_", species))
@@ -218,7 +227,7 @@ fit_dirichlet_partition_distances$save_object(
 # Summarize the fitted beta-distance model and generate posterior diagnostics.
 # Posterior visualization for the continuous beta DIST model
 # Requires: fit_dirichlet_partition_distances, stan_dat_distances, phy.dat,
-#           tidyverse, posterior, ggdist, writexl, Ternary, viridisLite
+#           tidyverse, posterior, ggdist, readr, Ternary, viridisLite
 # Phylogeny figures use the tree_final and trait_tree objects prepared above.
 # Optional trait association: trait.sub
 
@@ -302,7 +311,7 @@ precision_summary <- summarize_params("phi") |>
 
 fixed_effects_table <- bind_rows(fixed_summary, intercept_summary,
                                  precision_summary)
-writexl::write_xlsx(fixed_effects_table, "results/03e_Bayesian_DIVUniFrac/FE_DiriBeta_UniFrac.xlsx")
+readr::write_csv(fixed_effects_table, "results/03e_Bayesian_DIVUniFrac/FE_DiriBeta_UniFrac.csv", na = "")
 
 coef_names <- c("Intercept", "PC1", "PC2", "PC3")
 sd_labels_vec <- list(
@@ -326,7 +335,7 @@ sd_lookup <- tibble(
 random_summary <- summarize_params(sd_vars) |>
   left_join(sd_lookup, by = "variable") |>
   select(term, median, q2.5, q97.5)
-writexl::write_xlsx(random_summary, "results/03e_Bayesian_DIVUniFrac/RE_DiriBeta_UniFrac.xlsx")
+readr::write_csv(random_summary, "results/03e_Bayesian_DIVUniFrac/RE_DiriBeta_UniFrac.csv", na = "")
 
 raw_draws_long <- draws_df |>
   select(.chain, .iteration, .draw, all_of(sd_vars)) |>
@@ -379,8 +388,8 @@ partition_probabilities <- h2_wide |>
   )
 print(partition_probabilities)
 
-writexl::write_xlsx(partition_probabilities,
-                    "results/03e_Bayesian_DIVUniFrac/Variance_Partition_Probabilities_Beta_UniFrac.xlsx")
+readr::write_csv(partition_probabilities,
+                    "results/03e_Bayesian_DIVUniFrac/Variance_Partition_Probabilities_Beta_UniFrac.csv", na = "")
 
 h2_summary <- h2_draws |>
   group_by(coefficient, source) |>
@@ -388,7 +397,7 @@ h2_summary <- h2_draws |>
             lower = quantile(value, 0.025),
             upper = quantile(value, 0.975), .groups = "drop")
 print(h2_summary)
-writexl::write_xlsx(h2_summary, "results/03e_Bayesian_DIVUniFrac/Variance_Partition_Beta_UniFrac.xlsx")
+readr::write_csv(h2_summary, "results/03e_Bayesian_DIVUniFrac/Variance_Partition_Beta_UniFrac.csv", na = "")
 
 total_var_vars <- grep("^total_var\\[[0-9]+\\]$", names(draws_df), value = TRUE)
 total_var_summary <- summarize_params(total_var_vars) |>
@@ -527,8 +536,16 @@ pred_pc3_summary <- bind_rows(
   predict_species_distance("delta_PC3", q90_abs_pc3) |> mutate(level = "High")
 )
 
-writexl::write_xlsx(list(PC1 = pred_pc1_summary, PC3 = pred_pc3_summary),
-                    "results/03e_Bayesian_DIVUniFrac/Species_Distance_Predictions_UniFrac.xlsx")
+readr::write_csv(
+  pred_pc1_summary,
+  "results/03e_Bayesian_DIVUniFrac/Species_Distance_Predictions_UniFrac.csv",
+  na = ""
+)
+readr::write_csv(
+  pred_pc3_summary,
+  "results/03e_Bayesian_DIVUniFrac/Species_Distance_Predictions_UniFrac__02_PC3.csv",
+  na = ""
+)
 
 # Basic visualization that does not require phylogenetic plotting helpers.
 species.p <- bind_rows(pred_pc1_summary, pred_pc3_summary) |>

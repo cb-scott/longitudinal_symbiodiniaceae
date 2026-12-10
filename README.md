@@ -42,13 +42,18 @@ Contact: Carly Scott, cabscott@unc.edu
 ```text
 db/                       dated releases of the longitudinal database
 raw_data/                 raw inputs grouped by the script that reads them
-intermediate_data/        generated data grouped by producing script
+intermediate_data/        generated CSV tables, R archives, caches, and model fits
 Figures/                  final figures published with the paper
 remote_run_resources/     resources used for remote preprocessing
-results/                  figures and tables grouped by producing script
+results/                  figures and CSV tables grouped by producing script
 scripts/                  numbered pipeline scripts, shared helpers, and Stan code
 supplemental_litsearchlogs/ search strategies and records from the literature review
 ```
+
+Study inputs used by `00b` and `00c` share a source folder under `raw_data/`.
+Inputs shared across other stages sit at the top of `raw_data/`, and supplemental
+reference files are in `raw_data/reference/`. Generated files in
+`intermediate_data/` and `results/` are grouped by producing script.
 
 ## The longitudinal genus-level database
 
@@ -63,16 +68,14 @@ Two equivalent copies are provided for different purposes:
 - `raw_data/Long_Symbiont_Manual.xlsx` is the curated working copy. The analysis
   reads its first-sheet export, `raw_data/Long_Symbiont_Manual.csv`.
 
-Scripts 00b and 00c read study inputs from `raw_data/00b_00c_Study_Source_Data/`.
-Inputs shared across other analysis stages sit at the top of `raw_data/`.
-Workbook companions and shapefile sidecars sit with their source files.
-`raw_data/reference/` holds supplemental files with no reader in the current
-pipeline. The McWilliam trait source is at the top level for the historical
-trait PCA.
+### CSV inputs and outputs
 
-### CSV exports
+The R scripts read and write tables as CSV using `readr` or base R.
+Outputs that previously used multiple worksheets now produce a CSV per table.
+Original source workbooks, dated database releases, and existing result workbooks
+are retained as reference copies.
 
-Each existing workbook has a CSV for its first worksheet and a numbered,
+Each retained workbook has a CSV for its first worksheet and a numbered,
 sheet-named CSV for each additional worksheet. The July 2026 release has a
 blank `Sheet2`, so its CSV is empty. The Nunez-Pons metadata workbook export
 ends in `__xlsx.csv` because a source CSV already has the same basename.
@@ -94,8 +97,10 @@ CSV exports sit beside their RData archive in the producing script folder.
 CSV exports for supplied archives in `raw_data/` also sit beside their
 archives. Archive paths below are relative to the repository
 root, and CSV paths are relative to their archive. CSV row labels are
-stored in `.row_name` where applicable. The scripts continue to load the R
-archives to retain R types, grouping and phyloseq structure.
+stored in `.row_name` where applicable. Each script lists the export paths
+next to its archive load. Use the CSVs to access the data if an archive cannot
+be opened. The scripts load the archives to preserve R types, grouping and
+phyloseq structure.
 
 | R archive | Object CSV paths | Source data |
 | --- | --- | --- |
@@ -107,7 +112,14 @@ archives to retain R types, grouping and phyloseq structure.
 | `intermediate_data/00c_SymPortal_BrayCurtis_UniFrac_Distances/ColonyDistances.Rdata` | `all.colonydists.csv`, `alpha.csv`, `method.summary.csv`, `all.taxonchanges.csv`, `turnover.dat.csv`, and `turnover.partition.csv`. | Derived by script 00c from its study inputs, including the abundance and metadata CSVs listed below. |
 | `intermediate_data/01a_EnvironmentalData_Extraction_PCA/EnvData_PCs.Rdata` | `env.data.final.csv` | Derived from `raw_data/Long_Symbiont_Manual.csv`, the colony distances archive above, and the `sst_v2_*.csv`, `color_v2_*.csv`, and `precip_v2_*.csv` extractions in `intermediate_data/01a_EnvironmentalData_Extraction_PCA/envdata/`. |
 | `intermediate_data/02a_AnalysisDataset_Cleaning/LongZooxInputData_wEnv.Rdata` | `genlevel.csv` and `all_datapoints.csv` | Derived from `raw_data/Long_Symbiont_Manual.csv` joined to the environmental PCA archive above. |
-| `intermediate_data/McWilliam_2018_analysis/McMillianTraitPCs.Rdata` | `mcmillian.sc.csv` | Trait scores derived from `raw_data/McWilliam_2018_traitbiogeography.csv` by the historical `McWilliam_2018/analysis.R`. |
+| `intermediate_data/McWilliam_2018_Trait_PCA/McWilliam_2018_coral_trait_PCA_scores.RData` | `McWilliam_2018_coral_trait_PCA_scores.csv` | Trait scores derived from `raw_data/McWilliam_2018_coral_traits_and_biogeography.csv` by the historical `McWilliam_2018/analysis.R`. |
+
+The historical `archive_unused/data/McWilliam_2018/analysis.R` in Git
+(commit `bdc14de`) produced the McWilliam trait PCA archive from the coral
+traits and biogeography CSV. Each Bayesian script from `03a` through `03h`
+loads the shared scores. Script `03h` also writes its analysis-specific
+standardized scores to
+`results/03h_Bayesian_GenusOrdinal_TraitPCInteractions/McWilliam_2018_standardized_trait_PC_scores.csv`.
 
 Script 00c reads these CSVs in addition to the Nunez-Pons metadata listed above:
 
@@ -136,7 +148,7 @@ Script 00c reads these CSVs in addition to the Nunez-Pons metadata listed above:
 | `SPECIES` | character | Host coral species in uppercase `GENUS_SPECIES` format, for example `PORITES_LOBATA`. |
 | `COLONY_ID` | character | Unique colony identifier, generally prefixed by a study code. |
 | `STUDY` | character | Source-study citation or study identifier. |
-| `DATE` | Excel date | Sampling date. Exact dates are retained when reported; month-only observations use the first of the month, and approximate mid- or end-of-month observations use the 15th or 30th. |
+| `DATE` | ISO 8601 timestamp in CSV | Sampling date. Exact dates are retained when reported; month-only observations use the first of the month, and approximate mid- or end-of-month observations use the 15th or 30th. |
 | `GENUS` | character | Dominant Symbiodiniaceae genus. Co-dominant genera are joined with underscores and sorted alphabetically. |
 | `SUBTYPE` | character | Legacy dominant species/type label retained for provenance and backward compatibility; see the note below. |
 | `BLEACHING_OBS` | character | Observed bleaching status (`Y`, `N`, or blank/not reported). |
@@ -233,8 +245,9 @@ To use the supplied environmental PCs, start at `02a`. Script `04a` and the
 genus-based `03` stages use the analysis dataset produced by `02a`. The two
 DIV-distance models use the `00c` and `01a` archives directly.
 
-Stan sources live in `scripts/`. Compiled model binaries and saved fits belong
-in the matching `intermediate_data/` stage. The local fit RDS files are
+Stan sources live in `scripts/`. CmdStan compiles them on the machine
+running the model. Compiled binaries and saved fits go in the matching
+`intermediate_data/` stage. The local fit RDS files are
 Git-ignored. Scripts `03c`, `03f`, `03g`, and `03h` reuse compatible files
 at their configured model paths when present. Set `REFIT_MODELS=1` when
 running these scripts against rebuilt or changed analysis inputs. The other
@@ -287,7 +300,7 @@ Only colonies observed more than once are retained for longitudinal analysis.
 Some studies were extracted manually from figures and therefore do not have a
 corresponding automated cleaning block.
 
-R dependencies: `tidyverse`, `readr`, `writexl`, `phyloseq`,
+R dependencies: `tidyverse`, `readr`, `phyloseq`,
 `janitor`, `vegan`, and `pheatmap`.
 
 ### `00c_SymPortal_BrayCurtis_UniFrac_Distances.R`
@@ -315,7 +328,7 @@ degree-heating-week products; ESA Ocean Colour Climate Change Initiative
 chlorophyll-a and light-attenuation products; and IMERG precipitation.
 
 R dependencies: `tidyverse`, `lubridate`, `missForest`, `future`,
-`furrr`, `rerddap`, `sf`, `geosphere`, `pheatmap`, and `writexl`.
+`furrr`, `rerddap`, `sf`, `geosphere`, and `pheatmap`.
 
 ### `02a_AnalysisDataset_Cleaning.R`
 
@@ -325,14 +338,14 @@ genus-level intervals. The current turnover outcome distinguishes no genus
 change, emergent co-dominance, and complete genus replacement; legacy subtype
 differences are not treated as modeled turnover events.
 
-R dependencies: `tidyverse`, `readr`, and `writexl`.
+R dependencies: `tidyverse` and `readr`.
 
 ### Bayesian hierarchical models (`03a`-`03h`)
 
 All Bayesian scripts use `brms` to prepare model data and custom Stan programs
 for fitting. Shared dependencies include `cmdstanr`, `posterior`, `ape`,
-`phangorn`, `phytools`, `Matrix`, `ggdist`, `ggtree`, `patchwork`, `Ternary`, `viridisLite`,
-and `writexl`. Saved model-fit objects in `intermediate_data/` allow post-processing to be
+`phangorn`, `phytools`, `Matrix`, `ggdist`, `ggtree`, `patchwork`, `Ternary`, and `viridisLite`.
+Saved model-fit objects in `intermediate_data/` allow post-processing to be
 reproduced without refitting every model.
 
 #### `03a_Bayesian_GenusOrdinal.R`
